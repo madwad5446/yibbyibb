@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yak Stack</title>
+<meta name="description" content="Yak Stack: draw a card, start a conversation.">
+<meta name="theme-color" content="#6E1E2A">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Yak Stack">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Playfair+Display&family=Cormorant+Garamond:wght@500&family=Libre+Baskerville&family=Cinzel&family=Abril+Fatface&family=Special+Elite&family=Great+Vibes&family=Merriweather&family=Oswald:wght@500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="mk" viewBox="36 32 168 192">
+<g fill="currentColor">
+<path d="M90 100 C72 98 58 90 52 74 C48 64 48 56 52 44 C54 60 62 72 78 78 C84 81 88 82 92 84 Z"/>
+<path d="M150 100 C168 98 182 90 188 74 C192 64 192 56 188 44 C186 60 178 72 162 78 C156 81 152 82 148 84 Z"/>
+<path d="M84 116 C72 108 60 108 50 115 C60 126 72 128 84 126 Z"/>
+<path d="M156 116 C168 108 180 108 190 115 C180 126 168 128 156 126 Z"/>
+<path d="M82 150 L82 108 C82 82 98 66 120 66 C142 66 158 82 158 108 L158 150 C158 168 148 180 136 184 L150 216 L114 186 C98 185 82 172 82 150 Z"/>
+</g>
+<g fill="none" style="stroke:var(--cut)" stroke-width="4.5" stroke-linecap="round">
+<path d="M91 130 L91 110 C91 89 104 75 120 75 C136 75 149 89 149 110 L149 130"/>
+<path d="M100 126 L100 112 C100 95 109 84 120 84 C131 84 140 95 140 112 L140 126"/>
+<path d="M109 122 L109 114 C109 102 114 93 120 93 C126 93 131 102 131 114 L131 122"/>
+</g>
+<path style="fill:var(--cut)" d="M104 134 L136 134 A12 12 0 0 1 148 146 L148 152 A12 12 0 0 1 136 164 L124 164 L103 179 L106 164 L104 164 A12 12 0 0 1 92 152 L92 146 A12 12 0 0 1 104 134 Z"/>
+<ellipse cx="110" cy="149" rx="4.5" ry="5.5" fill="currentColor"/>
+<ellipse cx="130" cy="149" rx="4.5" ry="5.5" fill="currentColor"/>
+</symbol>
+<symbol id="i-thumb" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"><path d="M2 7 H5 V14 H2 Z"/><path d="M5 7 L8 2 C9 1 10.6 2 10.1 3.6 L9.3 6 H13 C14 6 14.6 7 14.3 8 L13 13 C12.7 13.7 12.2 14 11.5 14 H5"/></g></symbol>
+<symbol id="i-skip" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8 H12 M8.5 4.5 L12 8 L8.5 11.5 M14 4 V12"/></g></symbol>
+<symbol id="i-back" viewBox="0 0 16 16"><path d="M10 3 L5 8 L10 13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-next" viewBox="0 0 16 16"><path d="M6 3 L11 8 L6 13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-gear" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></g></symbol>
+<symbol id="i-sound" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/><path d="M19 6a8.5 8.5 0 0 1 0 12"/></g></symbol>
+<symbol id="i-mute" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M17 9l5 6M22 9l-5 6"/></g></symbol>
+<symbol id="i-photo" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></g></symbol>
+<symbol id="i-check" viewBox="0 0 16 16"><path d="M3 8.5 L6.5 12 L13 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="daisy" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7" fill="none" stroke="#D4AF6A" stroke-width="9" stroke-dasharray="4.4 1.1"/><circle cx="12" cy="12" r="3.6" fill="#6E1E2A"/></symbol>
+<clipPath id="cc"><rect width="120" height="170" rx="8"/></clipPath>
+<pattern id="chk" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#F6EFDD"/><rect width="5" height="5" fill="#7A1F2B"/><rect x="5" y="5" width="5" height="5" fill="#7A1F2B"/></pattern>
+<pattern id="fan" width="20" height="12" patternUnits="userSpaceOnUse"><rect width="20" height="12" fill="#141414"/><path d="M0 12 A10 10 0 0 1 20 12 M4 12 A6 6 0 0 1 16 12 M8 12 A2 2 0 0 1 12 12" fill="none" stroke="#D4AF6A" stroke-width="1"/></pattern>
+<pattern id="plaid" width="30" height="30" patternUnits="userSpaceOnUse"><rect width="30" height="30" fill="#1F4A3A"/><rect width="30" height="10" fill="#163A2D"/><rect width="10" height="30" fill="#163A2D" opacity="0.8"/><rect y="20" width="30" height="1.2" fill="#D4AF6A" opacity="0.5"/><rect x="20" width="1.2" height="30" fill="#D4AF6A" opacity="0.5"/></pattern>
+</defs>
+</svg>
+
+<div id="app">
+
+<!-- Splash -->
+<section id="splash" class="screen active" aria-label="Yak Stack">
+  <div class="splash-frame"></div>
+  <div class="splash-logo">
+    <svg class="splash-emb" viewBox="36 32 168 192" aria-hidden="true">
+      <g fill="#D4AF6A">
+        <path d="M90 100 C72 98 58 90 52 74 C48 64 48 56 52 44 C54 60 62 72 78 78 C84 81 88 82 92 84 Z"/>
+        <path d="M150 100 C168 98 182 90 188 74 C192 64 192 56 188 44 C186 60 178 72 162 78 C156 81 152 82 148 84 Z"/>
+        <path d="M84 116 C72 108 60 108 50 115 C60 126 72 128 84 126 Z"/>
+        <path d="M156 116 C168 108 180 108 190 115 C180 126 168 128 156 126 Z"/>
+        <path d="M82 150 L82 108 C82 82 98 66 120 66 C142 66 158 82 158 108 L158 150 C158 168 148 180 136 184 L150 216 L114 186 C98 185 82 172 82 150 Z"/>
+      </g>
+      <g fill="none" stroke="#6E1E2A" stroke-width="4.5" stroke-linecap="round">
+        <path d="M91 130 L91 110 C91 89 104 75 120 75 C136 75 149 89 149 110 L149 130"/>
+        <path d="M100 126 L100 112 C100 95 109 84 120 84 C131 84 140 95 140 112 L140 126"/>
+        <path d="M109 122 L109 114 C109 102 114 93 120 93 C126 93 131 102 131 114 L131 122"/>
+      </g>
+      <path fill="#6E1E2A" d="M104 134 L136 134 A12 12 0 0 1 148 146 L148 152 A12 12 0 0 1 136 164 L124 164 L103 179 L106 164 L104 164 A12 12 0 0 1 92 152 L92 146 A12 12 0 0 1 104 134 Z"/>
+      <ellipse class="dot d1" cx="110" cy="149" rx="4.5" ry="5.5" fill="#D4AF6A"/>
+      <ellipse class="dot d2" cx="130" cy="149" rx="4.5" ry="5.5" fill="#D4AF6A"/>
+    </svg>
+    <div class="splash-word">Yak Stack</div>
+    <svg class="splash-div" viewBox="0 0 120 12" aria-hidden="true"><line x1="54" y1="6" x2="4" y2="6"/><line x1="66" y1="6" x2="116" y2="6"/><path d="M60 1 L65 6 L60 11 L55 6 Z"/></svg>
+    <div class="splash-tag">Let's yak.</div>
+  </div>
+</section>
+
+<!-- Home -->
+<section id="home" class="screen" aria-label="Home">
+  <header class="bar">
+    <span class="bar-title">Home</span>
+    <button class="icon-btn" id="btn-settings" aria-label="Settings"><svg><use href="#i-gear"/></svg></button>
+  </header>
+  <div class="home-brand">
+    <svg class="home-emb" viewBox="36 32 168 192" aria-hidden="true" style="color:#D4AF6A;--cut:#6E1E2A"><use href="#mk"/></svg>
+    <div class="home-word">Yak Stack</div>
+  </div>
+  <div class="stack">
+    <button class="row" id="row-family" role="switch" aria-checked="false">
+      <span><span class="row-t">Family Mode</span><span class="row-s">Kid-friendly topics only</span></span>
+      <span class="sw" aria-hidden="true"></span>
+    </button>
+    <button class="row" id="row-topics">
+      <span><span class="row-t">Topics</span><span class="row-s" id="topics-summary">All 25 categories</span></span>
+      <svg class="chev"><use href="#i-next"/></svg>
+    </button>
+    <label class="lbl" for="sel-order">Draw order</label>
+    <select id="sel-order" class="pick">
+      <option value="random">Random</option>
+      <option value="reviewed">Most reviewed</option>
+      <option value="liked">Most liked</option>
+      <option value="disliked">Most disliked</option>
+    </select>
+    <div class="err" id="home-err" role="alert"></div>
+  </div>
+  <button class="primary" id="btn-deal">Deal a card</button>
+</section>
+
+<!-- Topics -->
+<section id="topics" class="screen" aria-label="Topics">
+  <header class="bar">
+    <button class="text-btn" id="topics-back"><svg><use href="#i-back"/></svg> Topics</button>
+    <span class="bar-note" id="topics-count"></span>
+  </header>
+  <div class="scroll">
+    <button class="row" id="row-all" role="switch" aria-checked="true">
+      <span class="row-t">All topics</span><span class="sw" aria-hidden="true"></span>
+    </button>
+    <p class="note" id="family-note" hidden>Family Mode is on, so only kid-friendly cards are dealt from these topics.</p>
+    <div class="chips" id="chips"></div>
+  </div>
+  <div class="err" id="topics-err" role="alert"></div>
+  <button class="primary" id="topics-save">Save topics</button>
+</section>
+
+<!-- Settings -->
+<section id="settings" class="screen" aria-label="Settings">
+  <header class="bar">
+    <button class="text-btn" id="settings-back"><svg><use href="#i-back"/></svg> Settings</button>
+  </header>
+  <div class="scroll">
+    <h2 class="sec">Card back</h2>
+    <div class="designs" id="designs"></div>
+    <input type="file" id="photo-input" accept="image/*" hidden>
+    <div class="err" id="photo-err" role="alert"></div>
+
+    <h2 class="sec">Card front</h2>
+    <label class="lbl" for="sel-font">Font</label>
+    <select id="sel-font" class="pick"></select>
+    <div class="color-row">
+      <label class="lbl" for="in-text">Text color</label><input type="color" id="in-text">
+      <label class="lbl" for="in-bg">Background</label><input type="color" id="in-bg">
+    </div>
+    <div class="preview-wrap"><div class="card-front preview" id="preview"></div></div>
+    <button class="ghost" id="btn-reset-front">Reset card front to default</button>
+
+    <h2 class="sec">Sound</h2>
+    <button class="row" id="row-sound" role="switch" aria-checked="true">
+      <span class="row-t">Card shuffle sounds</span><span class="sw" aria-hidden="true"></span>
+    </button>
+
+    <p class="fine">Your likes and dislikes are shared anonymously to rate each card for every player. Your photo and settings stay on this device.</p>
+  </div>
+</section>
+
+<!-- Play -->
+<section id="play" class="screen" aria-label="Play">
+  <header class="bar">
+    <button class="text-btn" id="play-home"><svg><use href="#i-back"/></svg> Home</button>
+    <span class="chip-s" id="play-order">Random</span>
+    <button class="icon-btn" id="play-sound" aria-label="Sound on"><svg><use href="#i-sound"/></svg></button>
+  </header>
+  <div class="counter" id="counter"></div>
+  <div class="stage" id="stage">
+    <div class="deck-shadow s2"></div>
+    <div class="deck-shadow s1"></div>
+    <div class="card" id="card">
+      <div class="inner">
+        <div class="face back" id="card-back"></div>
+        <div class="face front-face"><div class="card-front" id="card-front"></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="vote" id="vote">
+    <button class="b-like" data-v="like"><svg><use href="#i-thumb"/></svg>Like</button>
+    <button class="b-dis" data-v="dis"><svg class="flip"><use href="#i-thumb"/></svg>Dislike</button>
+    <button class="b-skip" data-v="skip"><svg><use href="#i-skip"/></svg>Skip</button>
+  </div>
+  <div class="nav">
+    <button class="nb" id="btn-prev"><svg><use href="#i-back"/></svg> Previous</button>
+    <button class="nb hide" id="btn-fwd">Forward <svg><use href="#i-next"/></svg></button>
+  </div>
+
+  <div class="overlay" id="done" hidden>
+    <svg class="done-emb" viewBox="36 32 168 192" aria-hidden="true" style="color:#D4AF6A;--cut:#6E1E2A"><use href="#mk"/></svg>
+    <h2>Deck finished</h2>
+    <p>You've seen every card in this selection.</p>
+    <button class="primary" id="btn-reshuffle">Reshuffle</button>
+    <button class="secondary" id="btn-newtopics">Choose new topics</button>
+  </div>
+
+  <div class="overlay" id="tip" hidden>
+    <svg class="done-emb" viewBox="36 32 168 192" aria-hidden="true" style="color:#D4AF6A;--cut:#6E1E2A"><use href="#mk"/></svg>
+    <h2>Your votes count</h2>
+    <p>Likes and dislikes are shared anonymously with every Yak Stack player to rate each card. Skip moves on without voting.</p>
+    <button class="primary" id="btn-tip">Got it</button>
+  </div>
+</section>
+
+</div>
+
+<script src="config.js"></script>
+<script src="designs.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
