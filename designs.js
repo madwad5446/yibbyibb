@@ -1,4 +1,4 @@
-/* Yak Stack card designs. Backs use a 120 x 170 viewBox and the shared #mk emblem. */
+/* YibbYibb card designs. Backs use a 120 x 170 viewBox and the shared #mk emblem. */
 (function () {
   const G = '#D4AF6A', IV = '#F6EFDD';
   const mark = (x, y, w, h, color, cut, extra = '') =>

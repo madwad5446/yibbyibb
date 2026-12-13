@@ -1,5 +1,5 @@
-/* Yak Stack service worker: works offline after the first visit. */
-const CACHE = 'yakstack-v1';
+/* YibbYibb service worker: works offline after the first visit. */
+const CACHE = 'yibbyibb-v2';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'designs.js', 'config.js', 'prompts.json',
   'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 

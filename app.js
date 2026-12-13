@@ -1,4 +1,4 @@
-/* Yak Stack app logic */
+/* YibbYibb app logic */
 (function () {
   'use strict';
 

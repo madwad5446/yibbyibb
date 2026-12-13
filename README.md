@@ -1,6 +1,6 @@
-# Yak Stack
+# YibbYibb
 
-Draw a card, start a conversation. Yak Stack is a conversation starter card game for parties, families and teams: 10,055 prompts in 25 categories, 10 card designs, a custom photo back, and global like/dislike ratings shared by every player.
+Draw a card, start a conversation. YibbYibb is a conversation starter card game for parties, families and teams: 10,055 prompts in 25 categories, 10 card designs, a custom photo back, and global like/dislike ratings shared by every player.
 
 ## What's in this folder
 
