@@ -1,4 +1,4 @@
--- Yak Stack global ratings. Run this once in Supabase: SQL Editor > New query > Run.
+-- YibbYibb global ratings. Run this once in Supabase: SQL Editor > New query > Run.
 -- Players are anonymous: each phone has a random device id, one vote per card.
 
 create table if not exists public.votes (
