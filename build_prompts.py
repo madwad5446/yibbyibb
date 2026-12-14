@@ -1,9 +1,9 @@
 import json, re, sys, os
-CATS = ['icebreakers','wyr','hypo','tot','hot','story','nostalgia','food','travel','movies','music','sports','dreams','rel','work','tech','super','money','holidays','absurd','debate','family','couples','midwest','team']
+CATS = ['petty','food','adulting','maincharacter','office','family','guilty','questionable','wyr']
 def norm(s): return re.sub(r'[^a-z0-9 ]','',s.lower()).strip()
-seen = {}; out = []; report = []; nid = 1
+seen = {}; out = []; report = []; nid = 100001
 for ci, c in enumerate(CATS):
-    path = f'prompts/{c}.txt'
+    path = f'prompts_v2/{c}.txt'
     if not os.path.exists(path): report.append((c, 0, 0, 0)); continue
     n = dup = bad = 0
     for line in open(path, encoding='utf-8'):

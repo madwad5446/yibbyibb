@@ -3,15 +3,11 @@
   'use strict';
 
   const CATS = [
-    ['icebreakers', 'Icebreakers'], ['wyr', 'Would you rather'], ['hypo', 'Hypotheticals'],
-    ['tot', 'This or that'], ['hot', 'Hot takes'], ['story', 'Storytime'], ['nostalgia', 'Nostalgia'],
-    ['food', 'Food and drink'], ['travel', 'Travel and adventure'], ['movies', 'Movies and TV'],
-    ['music', 'Music'], ['sports', 'Sports'], ['dreams', 'Dreams and goals'], ['rel', 'Relationships'],
-    ['work', 'Work and career'], ['tech', 'Tech and the future'], ['super', 'Superpowers and fantasy'],
-    ['money', 'Money'], ['holidays', 'Holidays and traditions'], ['absurd', 'Absurd and silly'],
-    ['debate', 'Debate club'], ['family', 'Family friendly'], ['couples', 'Couples'],
-    ['midwest', 'Wisconsin and Midwest'], ['team', 'Team building']
+    ['petty', 'Petty Grievances'], ['food', 'Food Crimes'], ['adulting', 'Adulting Is a Scam'],
+    ['maincharacter', 'Main Character Energy'], ['office', 'Office Nonsense'], ['family', 'Family Group Chat'],
+    ['guilty', 'Guilty Pleasures'], ['questionable', 'Questionable Life Choices'], ['wyr', 'Would You Rather: Unhinged']
   ];
+  const DECK = 2; // bump when categories change so saved topic picks reset
   const ORDER_LABEL = { random: 'Random', reviewed: 'Most reviewed', liked: 'Most liked', disliked: 'Most disliked' };
   const DEBATE_SIDES = [
     'Youngest player argues for. Oldest argues against.',
@@ -40,6 +36,7 @@
     family: false, topics: null, order: 'random', votes: {}, synced: {}, tipShown: false, deviceId: null
   }, store.get(KEY, {}));
   if (!S.deviceId) S.deviceId = uuid();
+  if (S.deck !== DECK) { S.topics = null; S.deck = DECK; }
   const save = () => store.set(KEY, S);
   save();
 
