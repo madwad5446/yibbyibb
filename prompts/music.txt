@@ -1,0 +1,405 @@
+K|What song gets you dancing every time? Why?
+A|What was the first concert you ever went to? Why?
+A|What album would you take to a desert island? Why?
+K|What song do you sing in the shower or the car? Why?
+A|What's a song that instantly puts you in a good mood? Why that one?
+K|If you could play any instrument, which would it be? Why?
+A|What band would you bring back together for one show? Why?
+K|What's your favorite song from a movie? Why?
+A|What song reminds you of summer? Why?
+K|Who's your favorite singer right now? Why?
+A|What's your go-to karaoke song? Why?
+K|What song would you want played when you walk into a room? Why?
+A|What's a song you know every word to? Why that one?
+K|What's the best song to dance to? Why?
+A|What's a song that reminds you of high school? Why that one?
+K|What's your favorite holiday song? Why?
+A|What's the best live performance you've ever seen? Why does it stand out?
+K|What song makes you think of your family? Why?
+A|What's an artist you'd love to see live? Why that one?
+K|What's your favorite song to sing with friends? Why?
+A|What's your favorite road trip song? Why?
+K|What instrument sounds the coolest? Why?
+A|What's a song you're embarrassed to love? Why?
+K|What would your band be called?
+A|What song would be the theme for your life? Why?
+K|What's the silliest song you know? Why?
+A|What's a song that always makes you cry? Why that one?
+K|What's your favorite song from a cartoon? Why?
+A|What music genre do you secretly love? Why?
+K|What's a song you learned in school that you still remember? How has it helped you?
+A|What song would you pick for your wedding or party entrance? Why?
+K|What's your favorite song to clap along to? Why?
+A|What's the best album of all time? Why?
+K|Who is the best singer in the world? Why?
+A|What's a song you had on repeat this year? Why that one?
+K|What's a song you'd sing at a talent show? Why that one?
+A|What's your favorite song from the 80s? Why?
+K|What's your favorite song to fall asleep to? Why?
+A|What's your favorite song from the 90s? Why?
+K|What's the funniest song you've ever heard? Why does it stand out?
+A|What's your favorite song from the 2000s? Why?
+K|What's your favorite song to play loud? Why?
+A|What's a band you liked before they were famous? Why that one?
+K|What's your favorite song with an animal in it? Why?
+A|What's the best music festival you've been to or want to go to? Why does it stand out?
+K|What song would you want to hear on your birthday? Why?
+A|What song brings back a specific memory? Why?
+K|What's your favorite song for a dance party? Why?
+A|What's the best song to work out to? Why?
+K|What's your favorite drum beat to tap? Why?
+A|What's the best song to clean the house to? Why?
+K|What instrument would you want to learn first? Why?
+A|What's the most underrated band? Why?
+K|What's your favorite song to whistle? Why?
+A|What's the best cover song ever? Why?
+K|What's your favorite music video? Why?
+A|What's a song that would make a great movie? Why that one?
+K|What's a song that makes you want to jump around? Why that one?
+A|What's the best duet ever? Why?
+K|What's your favorite song with a dance move? Why?
+A|What's the best guitar solo you know? Why?
+K|What's the best kid's song ever? Why?
+A|What's a song your parents loved that you love too? Why that one?
+K|What's your favorite song your family listens to? Why?
+A|What's a song you'd want played at your retirement party? Why that one?
+K|What's your favorite song about friendship? Why?
+A|What's the best breakup song that's actually fun? Why?
+K|What's your favorite song about a place? Why?
+A|What's the best song to sing around a campfire? Why?
+K|What would you name your first album? Why that name?
+A|What's the most memorable concert crowd you've been in? Why does it stand out?
+K|What's your favorite sound an instrument makes? Why?
+A|What's a song that you think is perfect? Why that one?
+K|What's your favorite song to sing loud? Why?
+A|What's a band you'd want to tour with? Why that one?
+K|What's your favorite music to listen to while drawing? Why?
+A|What's the best country song? Why?
+K|What's your favorite song with a funny word? Why?
+A|What's the best rock song? Why?
+K|If you were a pop star, what would your stage name be? Why?
+A|What's the best hip-hop song? Why?
+K|What's your favorite theme song from a show? Why?
+A|What's the best R&B song? Why?
+K|What's a song you could listen to all day? Why that one?
+A|What's the best jazz or blues song? Why?
+K|What's your favorite song to march to? Why?
+A|What's the best classical piece you know? Why?
+K|What's your favorite song to play on a kazoo? Why?
+A|What's the best folk or Americana song? Why?
+K|What's your favorite song with a whistle in it? Why?
+A|What's the best polka you've ever danced to? Why does it stand out?
+K|What's your favorite song that makes you feel brave? Why?
+A|What's a song that sounds better live? Why that one?
+K|What's your favorite song that makes you feel calm? Why?
+A|What's the most played song in your music library? Why?
+K|What would you sing to a dog? Why?
+A|What's a song you'd want played at a backyard party? Why that one?
+K|What's your favorite song to sing with grandparents? Why?
+A|What's the best song to play at a wedding reception? Why?
+K|What's your favorite song about the weather? Why?
+A|What's the best song for a slow dance? Why?
+K|What song would a dinosaur sing? Why?
+A|What's a song that you think is underrated? Why that one?
+K|What song would a cat sing? Why?
+A|What's a song you think is overplayed? Why that one?
+K|What song would a robot sing? Why?
+A|What's the best song to play at a tailgate? Why?
+K|What would a song about your pet be called?
+A|What's the best Wisconsin band or artist? Why?
+K|What's your favorite song with a happy ending? Why?
+A|What's your favorite concert venue? Why?
+K|What's your favorite holiday song to dance to? Why?
+A|What's a song you discovered from a movie or show? Why that one?
+K|What's your favorite song to play on a tambourine? Why?
+A|What's a song you'd put on a mixtape for a friend? Why that one?
+K|What's your favorite song to sing at a birthday? Why?
+A|What's a song you'd play to introduce someone to your taste? Why that one?
+K|What's your favorite song to sing in the bath? Why?
+A|What's a song that always gets the crowd going? Why that one?
+K|What's your favorite song about the ocean? Why?
+A|What's a song that reminds you of a certain person? Why that one?
+K|What's your favorite song about the moon or stars? Why?
+A|What's a song that reminds you of a trip? Why that one?
+K|What instrument would a giraffe play? Why?
+A|What's a band you've seen more than once? Why?
+K|What's your favorite song to hum? Why?
+A|What's a song you'd want played at your next big birthday? Why that one?
+K|What's the best song to do a silly dance to? Why?
+A|What's a song you think every kid should know? Why that one?
+K|What's a song you'd teach to a friend? Why that one?
+A|What's a song you learned to play on an instrument? How has it helped you?
+K|If you could have any singer at your party, who would it be? Why?
+A|What's a song that defines your generation? Why that one?
+K|What's your favorite song with a big chorus? Why?
+A|What's the first song you remember hearing on the radio? Why?
+K|What's a song you'd sing to cheer someone up? Why that one?
+A|What's a song that's better than the movie it came from? Why that one?
+K|What's your favorite song for a rainy day? Why?
+A|What's the best one-hit wonder? Why?
+K|What's your favorite song for a sunny day? Why?
+A|What's the best song from a musical? Why?
+K|What's your favorite song for a snowy day? Why?
+A|What's a musical you'd love to see on Broadway? Why that one?
+K|What instrument would you give to a monkey? Why?
+A|What's the best song to sing with a group? Why?
+K|What would a song about your school be called?
+A|What's a song you'd love to hear an orchestra play? Why that one?
+K|What's a song that makes you want to march like a band? Why that one?
+A|What's a song that gives you goosebumps? Why that one?
+K|What's your favorite noise to make into music? Why?
+A|What's a song that sounds like a movie scene? Why that one?
+K|What's your favorite holiday parade song? Why?
+A|What's the best album to listen to start to finish? Why?
+K|What's your favorite song that has a funny voice in it? Why?
+A|What's the best song intro ever? Why?
+K|What's your favorite song to do the hokey pokey or similar dance? Why?
+A|What's the best song outro ever? Why?
+K|What's the best song for a road trip with kids? Why?
+A|What's a song you'd dance to at a wedding no matter what? Why that one?
+K|What would you name a song about pizza? Why that name?
+A|What's a song you can't stop listening to lately? Why that one?
+K|What song would you play for an alien? Why?
+A|What's a song you'd play for someone from 100 years ago? Why that one?
+K|What's your favorite song to sing as a group? Why?
+A|What's the best song from a video game? Why?
+K|What's your favorite song from a holiday movie? Why?
+A|What's a song you'd want on repeat during a long drive? Why that one?
+K|What's your favorite instrument in a marching band? Why?
+A|What's the best drummer you know of? Why?
+K|What's your favorite noise a piano can make? Why?
+A|What's the best bassist you know of? Why?
+K|What's your favorite song to play pretend to? Why?
+A|What's the best singer's voice of all time? Why?
+K|What would you sing at a school concert? Why?
+A|What's the best song to blast in the car with the windows down? Why?
+K|What's a song that you and your best friend both love? Why that one?
+A|What's a song you and your partner or best friend share? Why that one?
+K|What song would be perfect for a superhero? Why?
+A|What's a song that would be perfect for a villain? Why that one?
+K|What's your favorite song to play on drums? Why?
+A|What's a song you'd love to learn on guitar? Why that one?
+K|What's your favorite song about a car or truck? Why?
+A|What's the best song about a road? Why?
+K|What's your favorite song about a day of the week? Why?
+A|What's the best song about a city? Why?
+K|What would your theme song sound like?
+A|What's the best song about Wisconsin or the Midwest? Why?
+K|What's your favorite song with a countdown? Why?
+A|What's a song you'd perform on a game show? Why that one?
+K|What's your favorite song to sing at bedtime? Why?
+A|What's a song you'd want to hear at a baseball game? Why that one?
+K|What's the best song for playing freeze dance? Why?
+A|What's the best song for musical chairs? Why?
+K|What's your favorite song to sing with a pet? Why?
+A|What's a song you'd want played at a surprise party? Why that one?
+K|What's your favorite song that sounds like a train? Why?
+A|What's a song that sounds like a summer night? Why that one?
+K|What's your favorite song with lots of laughing? Why?
+A|What's the best acoustic song? Why?
+K|What's a song you'd want to make a music video for? Why that one?
+A|What's the best song to play at sunrise? Why?
+K|What's the best song to play at sunset? Why?
+A|What's the best song to play at a bonfire? Why?
+K|What would be the name of your dog's band? Why?
+A|What's a song you'd play at a dinner party? Why that one?
+K|What instrument would be the most fun to carry around? Why?
+A|What's a song you'd play on a jukebox? Why that one?
+K|What's your favorite song to play a game to? Why?
+A|What's your favorite jukebox memory? Why?
+K|What's your favorite song for a pool party? Why?
+A|What's a song you think would make a great commercial? Why that one?
+K|What's your favorite song for a holiday car ride? Why?
+A|What's a commercial jingle you can't forget? Why that one?
+K|What's a song that makes you feel like a hero? Why that one?
+A|What's a song that makes you feel nostalgic? Why that one?
+K|What's your favorite song to sing in a funny voice? Why?
+A|What's a song you sang in a school choir or band? Why that one?
+K|Everyone: hum a song and see who can guess it.
+A|Everyone: name a song with a color in the title.
+K|Everyone: name a song with an animal in the title.
+A|Everyone: name a song with a number in the title.
+K|Everyone: name a song with a name in the title.
+A|Everyone: name a song with a city in the title.
+K|Everyone: sing one line of your favorite song.
+A|Everyone: name a band that starts with the letter B.
+K|Everyone: name a song about weather.
+A|Everyone: name a song from the year you were born.
+K|What's your favorite song to play on a xylophone? Why?
+A|What's a song that's on your workout playlist? Why that one?
+K|What's your favorite song for jumping on the trampoline? Why?
+A|What's a song that's on your sad playlist? Why that one?
+K|What's your favorite song for doing chores? Why?
+A|What's a song that's on your party playlist? Why that one?
+K|What's your favorite song for a sleepover? Why?
+A|What's a song that's on your focus playlist? Why that one?
+K|What's the best song for building with Legos? Why?
+A|What's a song that's on your sleep playlist? Why that one?
+K|What's your favorite song that tells a story?
+A|What's the best storytelling song ever? Why?
+K|What's your favorite song that you made up? Why?
+A|What's a song lyric that you think is genius? Why that one?
+K|What would be the first song on your playlist? Why?
+A|What's a song that you'd play to get pumped up? Why that one?
+K|What instrument would you want in your bedroom? Why?
+A|What's an instrument you think is underrated? Why that one?
+K|What's your favorite song that has a guitar? Why?
+A|What's a song with a great saxophone part? Why that one?
+K|What's your favorite song that has a piano? Why?
+A|What's a song with a great harmonica part? Why that one?
+K|What's your favorite song that has drums? Why?
+A|What's a song with a great violin or fiddle part? Why that one?
+K|What's your favorite song that has a trumpet? Why?
+A|What's a song with a great banjo part? Why that one?
+K|What's your favorite song with a choir? Why?
+A|What's a song with great backup singers? Why that one?
+K|What would you play on the radio if you were a DJ? Why?
+A|What would your radio show be called?
+K|What's your favorite song to play when you're happy? Why?
+A|What's a song you'd want played at your graduation? Why that one?
+K|What's your favorite song to play when you're bored? Why?
+A|What's a song that reminds you of your first car? Why that one?
+K|What's your favorite song about a holiday? Why?
+A|What's a song that reminds you of your hometown? Why that one?
+K|What's your favorite song that your teacher plays? Why?
+A|What's a song that reminds you of college or your 20s? Why that one?
+K|What's your favorite song from a stage show? Why?
+A|What's a song you'd sing at a talent show to win? Why that one?
+K|What's your favorite song to sing really fast? Why?
+A|What's a song you'd perform at a family reunion? Why that one?
+K|What's your favorite song to sing really slow? Why?
+A|What's a song you'd never sing in front of people? Why that one?
+K|If you were in a band, what would you play? Why?
+A|What's a band you'd join if you could? Why that one?
+K|What's your favorite song to share with a friend? Why?
+A|What's a song that you think will be a classic in 50 years? Why that one?
+K|What's a song that makes you think of a color? Why that one?
+A|What's a song that you've heard at every wedding? Why?
+K|What's a song that makes you think of a food? Why that one?
+A|What's a song that you've heard at every ballgame? Why?
+K|What's your favorite song with a happy beat? Why?
+A|What's a song that makes you think of a season? Why that one?
+K|What's your favorite rhyme in a song? Why?
+A|What's a song you misheard the lyrics to for years? Why that one?
+K|What's the funniest song lyric you've misheard? Why does it stand out?
+A|What's a song lyric you've used as advice? Why?
+K|What's your favorite song to clap and stomp to? Why?
+A|What's the best song to play at a holiday party? Why?
+K|What's your favorite song to sing with a microphone? Why?
+A|What's the best song to play at a fish fry? Why?
+K|What's your favorite song from a commercial? Why?
+A|What's the best song to play at a cookout? Why?
+K|What's your favorite song that's really old? Why?
+A|What's the oldest song you love? Why?
+K|What's your favorite song that's brand new? Why?
+A|What's the newest song you love? Why?
+K|What's the best song for a parade? Why?
+A|What's the best song for a road trip across the country? Why?
+K|What would a song about you be called?
+A|What's a band name you think would be hilarious? Why that one?
+K|What's a song that makes you giggle? Why that one?
+A|What's a song with a great music video? Why that one?
+K|What's your favorite song to play pretend concert to? Why?
+A|What's the best concert merch you've bought? Why does it stand out?
+K|What's your favorite noise a guitar can make? Why?
+A|What's a musician you'd love to have dinner with? Why that one?
+K|What's your favorite song to wake up to? Why?
+A|What's a song that would make a great alarm? Why that one?
+K|What's your favorite song for a long walk? Why?
+A|What's the best song to listen to on a plane? Why?
+K|What's your favorite song to share with a grandparent? Why?
+A|What's a song you think your grandparents would love? Why that one?
+K|What would you play at a dance party for animals? Why?
+A|What's the best song to play at a holiday dinner? Why?
+K|What's your favorite song to sing with a cousin? Why?
+A|What's a song that sounds like home? Why that one?
+K|What's the best song for a snow day? Why?
+A|What's a musician whose career you've followed for years? Why?
+K|What's your favorite song with a happy dance? Why?
+A|What's a concert you regret missing? Why that one?
+K|What's your favorite song for a celebration? Why?
+A|What's a concert you'd travel far to see? Why that one?
+K|What's the best song about animals? Why?
+A|What's the best song about friendship? Why?
+K|What's a song that would be fun to sing in a cave? Why that one?
+A|What's the best song about home? Why?
+K|What's a song that would be fun to sing on a mountain? Why that one?
+A|What's the best song about growing up? Why?
+K|What instrument would you invent? Why?
+A|What's a musical instrument you'd love to own? Why that one?
+K|What's your favorite song for the last day of school? Why?
+A|What's a song that marks a big moment in your life? Why that one?
+K|What's your favorite song for the first day of summer? Why?
+A|What's a song that you associate with a sports team? Why that one?
+K|What's a song you'd want played when you score a goal? Why that one?
+A|What's your walk-up song if you were a baseball player? Why?
+K|What's your favorite song from your favorite movie? Why?
+A|What's a song you'd want for your phone ringtone? Why that one?
+K|What's your favorite song to sing in a round? Why?
+A|What's a song you'd love to hear at a supper club? Why that one?
+K|What would be your band's first song called? Why?
+A|What's a song that was everywhere one summer? Why that one?
+K|What's your favorite song for the bus or car ride? Why?
+A|What's a song you'd want to hear at an outdoor festival? Why that one?
+K|What's your favorite song to dance with your family to? Why?
+A|What's your all-time favorite music memory? Why?
+K|What's the best song to sing while doing a cartwheel? Why?
+A|What's a song you'd want played when you walk into work? Why that one?
+K|What's your favorite song that makes you want to spin around? Why?
+A|What's a song that always gets you singing along in public? Why that one?
+K|What's a song you'd sing to a baby? Why that one?
+A|What's a lullaby you remember from childhood? Why that one?
+K|What's the best sound in the world? Why?
+A|What's the best album cover art? Why?
+K|What's your favorite song to sing at the top of your lungs? Why?
+A|What's a band you'd pay anything to see reunite? Why that one?
+K|What's your favorite song with an echo? Why?
+A|What's a song that you think sounds like happiness? Why that one?
+K|What instrument would a penguin play? Why?
+A|What's a song you'd dedicate to someone in this room? Why that one?
+K|What's your favorite song to play when it's snowing? Why?
+A|What's a song that makes a boring task fun? Why that one?
+K|What's a song that makes you think of the beach? Why that one?
+A|What's a concert you went to on a whim? Why that one?
+K|What's a song you'd sing on a stage in front of everyone? Why that one?
+A|What's a musician you discovered through a friend? Why that one?
+K|What's your favorite noise to make with your mouth? Why?
+A|What's the best live album? Why?
+K|What's your favorite song to sing while swinging? Why?
+A|What's the best song from a soundtrack you own? Why?
+K|What's your favorite song with a lot of la-la-las? Why?
+A|What's your favorite music-related memory with your family? Why?
+K|What's a song your friends would say is your song? Why that one?
+A|What's a song you'd put in a time capsule? Why that one?
+K|What's a song that makes you want to hug someone? Why that one?
+A|What's a song you'd play at a block party? Why that one?
+K|What's your favorite tune to play on a recorder? Why?
+A|What's the best song you've heard at a bar band show? Why does it stand out?
+K|What's the most fun song to sing with motions? Why?
+A|What's the best local band you've seen? Why does it stand out?
+K|What's your favorite song about summer camp? Why?
+A|What's a song you'd sing at a piano bar? Why that one?
+K|What's your favorite song to make up dance moves to? Why?
+A|What's a song you'd play to calm down after a long day? Why that one?
+K|What instrument would be the loudest in your band? Why?
+A|What's the best song to hear at a county fair? Why?
+K|What's your favorite song to sing with your class? Why?
+A|What's a song that sums up your 20s or teens? Why that one?
+K|What's your favorite song for a holiday road trip? Why?
+A|What's a song you loved as a kid and still love? Why that one?
+K|What's your favorite song to sing on a hayride? Why?
+A|What's a song that you think everyone in this room knows? Why that one?
+K|What's a song you'd sing for a pet's birthday? Why that one?
+A|What's a song that always makes you think of a holiday? Why that one?
+K|What's your favorite song to play when it's your birthday? Why?
+A|What's a song that played at a big moment in your life? Why that one?
+K|What's your favorite song to sing into a hairbrush? Why?
+A|What's the best song for a first dance? Why?
+K|What's a song that would make a dragon dance? Why that one?
+A|What's a song you'd choose for a movie about your town? Why that one?
+K|What's your favorite song to sing at a holiday party? Why?
+A|What's the most surprising song on your playlist? Why?
+K|What's your favorite song to sing at a campfire? Why?
+A|What's a song you know because of a TV show? Why that one?
+K|What's a song that makes you want to skip? Why that one?
+A|What's a song that's perfect for a lazy Sunday? Why that one?

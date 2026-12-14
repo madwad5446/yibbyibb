@@ -1,0 +1,399 @@
+K|What makes someone a great friend? Why?
+A|What's the best advice you've received about relationships? Why does it stand out?
+A|How did you meet your oldest friend?
+K|What's the nicest thing a friend has done for you? Why?
+A|What's a quality you look for in a friend? Why that one?
+K|What do you like to do with your best friend? Why?
+A|What's the best way to make new friends as an adult? Why?
+K|How do you cheer up a friend who's sad?
+A|What's a friendship that surprised you? Why that one?
+K|What's the funniest thing you've done with a friend? Why does it stand out?
+A|What's the best gift a friend ever gave you? Why does it stand out?
+K|What's a fun way to say thank you to a friend? Why that one?
+A|What's the best thing about long friendships? Why?
+K|What makes a good teammate? Why?
+A|What's the most important thing in a relationship? Why?
+K|What makes a good neighbor? Why?
+A|How do you keep in touch with friends who live far away?
+K|What's a fun thing to do with your family? Why that one?
+A|What's a family tradition that brings everyone together? Why that one?
+K|What's the kindest thing someone has said to you? Why?
+A|What's a small gesture that means a lot to you? Why that one?
+K|What makes a good sibling? Why?
+A|What's the secret to a long marriage or partnership, in your opinion? Why?
+K|What's a game you love playing with friends? Why that one?
+A|What's the best date you've ever been on, or heard about? Why does it stand out?
+K|What's the best way to make someone smile? Why?
+A|What's a love story in your family you like to tell?
+K|What's something nice you can do for a friend today? Why?
+A|What's the most romantic movie ever? Why?
+K|What do you love about your grandparents? Why?
+A|What's a relationship lesson you learned the hard way, in a funny way? How has it helped you?
+K|Who makes you laugh the most? Why?
+A|What's a quality you admire in your parents? Why that one?
+K|What do you like most about your family? Why?
+A|What's the best wedding toast you've heard? Why does it stand out?
+K|What makes a great birthday party guest? Why?
+A|What's the best way to show appreciation? Why?
+K|What's a nice thing a teacher did for you? Why that one?
+A|What's a friend you've had since childhood? Why?
+K|What's a fun secret handshake idea? Why that one?
+A|What's a friend group tradition you have? Why?
+K|What would you do for a friend's birthday?
+A|What's the best way to plan a surprise for someone? Why?
+K|What makes a good listener? Why?
+A|What's a compliment you love to receive? Why that one?
+K|What's the best way to say sorry? Why?
+A|What's a love language you relate to? Why that one?
+K|What would you name a club for you and your friends? Why that name?
+A|What's a funny story about how a couple you know met?
+K|What's the best thing about having a pet as a friend? Why?
+A|What's the best thing about having a roommate? Why?
+K|What's the most fun thing to do at a friend's house? Why?
+A|What's the most fun thing to do on a double date? Why?
+K|What's a nice note you could leave for someone? Why that one?
+A|What's the sweetest note you've ever received? Why?
+K|What makes a good babysitter? Why?
+A|What makes a good mentor? Why?
+K|What's your favorite thing about your cousins? Why?
+A|What's your favorite thing about your in-laws or extended family? Why?
+K|What's the best way to welcome a new kid? Why?
+A|What's the best way to welcome a new coworker? Why?
+K|What makes a family fun? Why?
+A|What makes a household run smoothly? Why?
+K|What's a fun thing to do with a grandparent? Why that one?
+A|What's the best advice a grandparent gave you? Why?
+K|What's the best way to share? Why?
+A|What's the best way to split chores? Why?
+K|What's a great thing to do on a family night? Why that one?
+A|What's a great idea for a friends' night in? Why that one?
+K|Who is someone you look up to? Why?
+A|Who's someone who changed your life for the better? Why?
+K|What's the best thing a friend has taught you? How has it helped you?
+A|What's the best thing a partner or friend has taught you? How has it helped you?
+K|What's a fun thing to do on a playdate? Why that one?
+A|What's a fun thing to do on a first date? Why that one?
+K|What's a good way to make up after an argument? Why that one?
+A|What's a healthy way to handle disagreements? Why that one?
+K|What's your favorite memory with a friend? Why?
+A|What's your favorite memory with your partner or best friend? Why?
+K|What would you put in a friendship time capsule? Why?
+A|What's a relationship milestone you love celebrating? Why that one?
+K|How do you know someone is a good friend?
+A|How do you know a relationship is a good one?
+K|What's a fun thing to make for a friend? Why that one?
+A|What's a meaningful gift you've made for someone? Why?
+K|What's a fun thing to do with a new neighbor? Why that one?
+A|What's the best neighbor you've ever had? Why does it stand out?
+K|What's a funny nickname you have for someone in your family? Why?
+A|What's a pet name you think is cute, or cringe? Why that one?
+K|Who is the funniest person in your family? Why?
+A|Who's the glue that holds your family together? Why?
+K|What's the best part of a family vacation? Why?
+A|What's the best part of a friends' trip? Why?
+K|What makes a good pen pal? Why?
+A|What makes a good long-distance friendship? Why?
+K|What's the best way to help a friend? Why?
+A|What's the best way to support someone going through a hard time? Why?
+K|What do you like to do when friends come over? Why?
+A|What's your favorite way to host friends? Why?
+K|Who would you invite to your dream party? Why?
+A|Who would you invite to a dinner party of your favorite people? Why?
+K|What's something nice you did for someone recently? Why?
+A|What's an act of kindness you'll never forget? Why that one?
+K|What's a good thing about having brothers or sisters? Why that one?
+A|What's a good thing about being an only child, or having siblings? Why that one?
+K|What's a fun thing to do with a big group of friends? Why that one?
+A|What's the best group trip you've taken? Why does it stand out?
+K|What's the best part of having a best friend? Why?
+A|What's the best part of a lifelong friendship? Why?
+K|What would you say to make a new friend feel welcome? Why?
+A|What's a great conversation starter with someone new? Why that one?
+K|What do you love doing with your mom or dad? Why?
+A|What's a fun thing you do with your parents as an adult? Why?
+K|What's something you and your friends have in common? Why?
+A|What's an unlikely thing you and a close friend have in common? Why that one?
+K|What's a good way to cheer for a friend? Why that one?
+A|What's a good way to celebrate a friend's success? Why that one?
+K|What do you do to make your family laugh? Why?
+A|What's a joke your family always tells? Why that one?
+K|What's the best present to give a sibling? Why?
+A|What's the best present to give your partner? Why?
+K|What's a fun thing to do with a pet and a friend? Why that one?
+A|What's a relationship you think is underrated, like with a barber or a mail carrier? Why that one?
+K|What do you want to do with your friends this summer? Why?
+A|What's a plan you've been meaning to make with friends? Why?
+K|What's the best part of a sleepover with friends? Why?
+A|What's the best part of a weekend with friends? Why?
+K|What's the funniest thing your best friend has said? Why?
+A|What's the funniest thing your partner or best friend has said? Why?
+K|What's a kind word you could say to someone today? Why that one?
+A|What's a kind word you wish people said more? Why that one?
+K|What makes a great teacher? Why?
+A|What's a teacher who made a difference for you? Why that one?
+K|What makes a great coach? Why?
+A|What makes a great boss? Why?
+K|What's your favorite thing to do with your aunt or uncle? Why?
+A|What's the best thing an aunt or uncle taught you? How has it helped you?
+K|What's the best part of family dinners? Why?
+A|What's a family dinner topic that always comes up? Why that one?
+K|What makes a family holiday special? Why?
+A|What's a holiday tradition you started with your own household? Why that one?
+K|What's something you'd teach a younger kid? Why?
+A|What's something you'd teach a younger coworker? Why?
+K|What's a nice thing a stranger did for you? Why that one?
+A|What's a nice thing you did for a stranger? Why?
+K|What makes someone fun to be around? Why?
+A|What makes someone easy to talk to? Why?
+K|What's a good way to say I love you without words? Why that one?
+A|What's a little thing that says I love you? Why that one?
+K|What's the best family photo you have? Why does it stand out?
+A|What's your favorite photo with friends? Why?
+K|What would you do on a perfect day with your family?
+A|What would you do on a perfect day with your partner or best friend?
+K|What's a good rule for being a good friend? Why that one?
+A|What's an unwritten rule of friendship? Why that one?
+K|What's your favorite story about your family?
+A|What's your favorite story about your friends?
+K|What's the best thing about your town's people? Why?
+A|What's the best thing about your community? Why?
+K|Who would you call if you had great news? Why?
+A|Who's the first person you text with big news? Why?
+K|What's a fun way to make someone feel special? Why that one?
+A|What's a thoughtful way to make someone feel special? Why that one?
+K|What's a team you're proud to be on? Why?
+A|What's a team or group you're proud to belong to? Why?
+K|What's a fun thing you'd do for Mother's Day or Father's Day? Why that one?
+A|What's the best Mother's Day or Father's Day gift idea? Why?
+K|What do you love about your pet? Why?
+A|What's the best thing about life with a pet? Why?
+K|What's the best part of having a grandparent? Why?
+A|What's a lesson you learned from an older relative? How has it helped you?
+K|What's the most fun family game? Why?
+A|What's the most competitive family game? Why?
+K|What's your favorite way to spend time with a cousin? Why?
+A|What's a relative you'd love to know better? Why that one?
+K|What's a fun way to celebrate a friend's win? Why that one?
+A|What's the best way to toast a friend? Why?
+K|What's something nice you can say to a sibling? Why?
+A|What's a nice thing you've never said to a sibling or friend? Why?
+K|What's something that makes your family unique? Why?
+A|What's a quirky thing your family does? Why that one?
+K|What's the best part of making a new friend? Why?
+A|What's the best part of reconnecting with an old friend? Why?
+K|What's a fun way to meet new people? Why that one?
+A|What's an unexpected place you've made a friend? Why?
+K|What's a fun tradition with your friends? Why that one?
+A|What's a ritual you have with someone special? Why?
+K|What's a kind thing to do for a grandparent? Why that one?
+A|What's a kind thing to do for an older neighbor? Why that one?
+K|What's the best thing about your class or team? Why?
+A|What's the best thing about your work team? Why?
+K|What's a nice thing to do for a teacher? Why that one?
+A|What's a nice thing to do for a coworker? Why that one?
+K|What's a nice thing to do for a neighbor? Why that one?
+A|What's a nice thing to do for a friend going through a busy time? Why that one?
+K|What's a nice thing to do for a new kid? Why that one?
+A|What's a nice thing to do for a new parent? Why that one?
+K|What's a fun thing to send in the mail? Why that one?
+A|What's the best thing you've ever gotten in the mail from a friend? Why does it stand out?
+K|What's a fun thing to do on a video call with family? Why that one?
+A|What's a fun thing to do on a video call with friends? Why that one?
+K|What do you love about your best friend's family? Why?
+A|What's a friend's family that felt like your own? Why that one?
+K|What's the best thing to do with friends on a snow day? Why?
+A|What's the best thing to do with friends on a rainy day? Why?
+K|What's a way to show a friend you're sorry? Why?
+A|What's a way you show you care when words are hard? Why that one?
+K|What makes a good leader in a group of friends? Why?
+A|What role do you play in your friend group? Why?
+K|What's a fun thing to do with friends at the park? Why that one?
+A|What's a fun thing to do with friends that costs nothing? Why that one?
+K|What's your favorite thing about your neighbors? Why?
+A|What's the best block party or neighborhood event you've been to? Why does it stand out?
+K|What would you name a family band? Why that name?
+A|What would your family reality show be called?
+K|Who in your family is the best cook? Why?
+A|Who in your family tells the best stories? Why?
+K|Who in your family is the best at games? Why?
+A|Who in your family is the most adventurous? Why?
+K|Who in your family is the silliest? Why?
+A|Who in your family gives the best advice? Why?
+K|Who in your family is the bravest? Why?
+A|Who in your family would survive a zombie movie? Why?
+K|Everyone: say one nice thing about the person to your right.
+A|Everyone: share one thing you appreciate about someone here.
+K|Everyone: name a friend who makes you laugh.
+A|Everyone: name someone who influenced you.
+K|What's the best way to include someone who's left out? Why?
+A|What's the best way to include someone new in a group? Why?
+K|What makes a good party host? Why?
+A|What makes a great party guest? Why?
+K|What makes someone trustworthy? Why?
+A|What makes someone reliable? Why?
+K|What's a fun job to do together as a family? Why that one?
+A|What's a project you've done with a partner or friend? Why?
+K|What do you like to talk about with your friends? Why?
+A|What's a topic you could talk about with a friend for hours? Why that one?
+K|What's a fun thing to do with a friend at the beach? Why that one?
+A|What's a fun thing to do with a friend at a concert? Why that one?
+K|What's a fun thing to do with a friend at the zoo? Why that one?
+A|What's a fun thing to do with a friend at a ballgame? Why that one?
+K|What's a fun thing to do with your family at home? Why that one?
+A|What's a fun thing to do with your partner at home? Why that one?
+K|What's a fun thing to do with grandparents on a visit? Why that one?
+A|What's a fun thing to do with visiting relatives? Why that one?
+K|What's the best way to say hello to a friend? Why?
+A|What's the best greeting you've ever gotten? Why does it stand out?
+K|What's the best way to say goodbye? Why?
+A|What's the hardest goodbye that turned into a happy reunion? Why?
+K|Who's someone you'd like to thank today? Why?
+A|Who's someone you haven't thanked enough? Why?
+K|What's a nice tradition for a family birthday? Why that one?
+A|What's a birthday tradition with friends you love? Why that one?
+K|What's the best family movie night pick? Why?
+A|What's the best movie to watch with a partner? Why?
+K|What makes a family trip fun for everyone? Why?
+A|What makes a group trip go smoothly? Why?
+K|What's the funniest thing a grandparent ever said? Why does it stand out?
+A|What's the wisest thing a grandparent ever said? Why?
+K|What's a fun thing to do with your dad? Why that one?
+A|What's a fun thing your dad taught you? How has it helped you?
+K|What's a fun thing to do with your mom? Why that one?
+A|What's a fun thing your mom taught you? How has it helped you?
+K|What's a fun thing to do with a brother or sister? Why that one?
+A|What's a funny sibling rivalry story?
+K|What's a fun thing to do with a cousin at a holiday? Why that one?
+A|What's a cousin memory you love? Why that one?
+K|What makes a good friend at school? Why?
+A|What makes a good friend at work? Why?
+K|What's your favorite thing to share with a friend? Why?
+A|What's your favorite thing to share with your partner? Why?
+K|What's a fun thing to do on Valentine's Day with friends? Why that one?
+A|What's the best Valentine's Day you've had? Why does it stand out?
+K|What's the best way to make a friend laugh? Why?
+A|What's the best way to make a partner laugh? Why?
+K|What's a fun thing to do for a friend who's sick? Why that one?
+A|What's a comforting thing someone did for you when you were sick? Why that one?
+K|What's the best place to hang out with friends? Why?
+A|What's the best place to meet up with friends in town? Why?
+K|What would you do if your best friend moved away?
+A|How do you stay close with friends after a move?
+K|What's a fun thing you've learned from a friend? How has it helped you?
+A|What's a hobby a friend got you into? Why that one?
+K|What's a thing you and your family always laugh about? Why that one?
+A|What's an inside joke you share with your family? Why that one?
+K|What's a fun thing to do with your neighbors in summer? Why that one?
+A|What's a neighborhood tradition you love? Why that one?
+K|What's a fun way to celebrate your family? Why that one?
+A|What's a fun way to celebrate an anniversary? Why that one?
+K|What's a nice surprise for a parent? Why that one?
+A|What's a nice surprise for a partner? Why that one?
+K|What's a fun thing to do with a friend who has a pet? Why that one?
+A|What's a fun thing to do with a friend who has kids? Why that one?
+K|Who's someone who always helps you? Why?
+A|Who's someone you can always count on? Why?
+K|Who's someone who makes you feel brave? Why?
+A|Who's someone who makes you feel understood? Why?
+K|What's a friendship rule you'd make? Why that one?
+A|What's a friendship boundary you think is healthy? Why that one?
+K|What's a fun thing to do with a friend on a car ride? Why that one?
+A|What's a fun road trip game to play with friends? Why that one?
+K|What makes you a good friend? Why?
+A|What do you think you bring to your friendships? Why?
+K|What's your favorite thing about the people here? Why?
+A|What's something you love about the people in this room? Why?
+K|What's a fun thing your family does on weekends? Why that one?
+A|What's a fun weekend ritual you share with someone? Why that one?
+K|What's a fun thing to do with friends on a holiday? Why that one?
+A|What's a Friendsgiving or holiday party idea you love? Why that one?
+K|What's the best part of making something together? Why?
+A|What's the best thing you've built or made with someone else? Why does it stand out?
+K|What makes a good class or work party? Why?
+A|What makes a good office friendship? Why?
+K|What's a fun way to welcome someone home? Why that one?
+A|What's the best welcome home you've ever gotten? Why does it stand out?
+K|What's something your friends would say about you? Why?
+A|What's something your closest friends would say about you? Why?
+K|What's the best way to be kind online? Why?
+A|What's a good rule for group chats? Why that one?
+K|What's a fun thing to do with a friend in winter? Why that one?
+A|What's a cozy thing to do with a friend in winter? Why that one?
+K|What's a fun thing to do with a friend in summer? Why that one?
+A|What's a summer tradition you share with friends? Why that one?
+K|What's your favorite thing about your teacher or coach? Why?
+A|What's a mentor relationship that shaped you? Why that one?
+K|What's the best thing about family reunions? Why?
+A|What's the best family reunion story you have?
+K|What's a fun way to remember a friend's birthday? Why that one?
+A|What's the most creative birthday gift you've given a friend? Why?
+K|Who's someone you'd like to get to know better? Why?
+A|Who's someone in this room you'd like to know better? Why?
+K|What's a fun question to ask a new friend? Why that one?
+A|What's a great question to ask on a first date? Why that one?
+K|What makes a great hug? Why?
+A|What makes a great handshake? Why?
+K|What's the best way to spend time with someone you love? Why?
+A|What's the best way to spend quality time with someone? Why?
+K|What's your favorite thing to do with a friend after school? Why?
+A|What's your favorite thing to do with a friend after work? Why?
+K|What's the nicest thing you've seen someone do for a friend? Why does it stand out?
+A|What's the most loyal thing a friend has done for you? Why?
+K|What makes a good friend at camp? Why?
+A|What's a friendship that started in an unusual place? Why?
+K|What's the best way to make a friend feel better? Why?
+A|What's the best thing someone said to you on a bad day? Why?
+K|What's a fun thing to do with friends in the snow? Why that one?
+A|What's a fun thing to do with friends up north? Why that one?
+K|What do you and your siblings or cousins always do together? Why?
+A|What's a tradition you have with your siblings? Why?
+K|What's a funny game your family made up? Why that one?
+A|What's a family saying that only your family understands? Why that one?
+K|What's a friend you'd want on a desert island? Why that one?
+A|Who's a friend you'd want with you in an emergency? Why?
+K|What's a nice way to remember someone's birthday? Why that one?
+A|What's a way you remember important dates? Why that one?
+K|What's a friend you made through a hobby? Why that one?
+A|What's a friendship that started over a shared interest? Why?
+K|What's a fun way to spend a day with a grandparent? Why that one?
+A|What's something you wish you'd asked a grandparent? Why?
+K|What's a nice way to be a good teammate? Why that one?
+A|What's a nice way to be a good roommate? Why that one?
+K|What's something kind you've seen online? Why?
+A|What's a heartwarming story you saw recently?
+K|What's a fun thing to do with a friend on their birthday? Why that one?
+A|What's the best birthday you've celebrated with friends? Why does it stand out?
+K|What makes a good friend for a pet? Why?
+A|What's the best pet friendship you've seen? Why does it stand out?
+K|What's a fun way to cheer up your family? Why that one?
+A|What's a little ritual that keeps your relationships strong? Why that one?
+K|Who's the best hugger you know? Why?
+A|Who's the best gift giver you know? Why?
+K|Who's the best storyteller you know? Why?
+A|Who's the best listener you know? Why?
+K|What's a fun thing to do with friends on a hot day? Why that one?
+A|What's a fun thing to do with friends on a lake? Why that one?
+K|What's a fun thing to do with friends at a sleepover? Why that one?
+A|What's a fun thing to do with friends on a road trip? Why that one?
+K|What's a fun thing to bake with a friend? Why that one?
+A|What's a fun thing to cook with a partner? Why that one?
+K|What's a way to show your family you love them? Why that one?
+A|What's a way your family shows love without saying it? Why that one?
+K|What's the best part of having friends of all ages? Why?
+A|What's the best part of having friends who are older or younger than you? Why?
+K|What would you do to make a friend's day?
+A|What's the best day a friend ever planned for you? Why does it stand out?
+K|What's a fun way to make friends at a new school? Why that one?
+A|What's a fun way to make friends in a new town? Why that one?
+K|Who would you want on your team for a game? Why?
+A|Who would you want on your team for trivia night? Why?
+K|What's a nice thing a friend says to you? Why that one?
+A|What's something a friend said that stuck with you? Why?
+K|What's a fun way to show you're a good friend? Why?
+A|What's a small habit that makes you a better friend? Why that one?
+K|What's the most fun thing you've done with your class? Why does it stand out?
+A|What's the most fun thing you've done with coworkers? Why does it stand out?
+K|What's a fun thing to do with your family on a trip? Why that one?
+A|What's a fun thing to do with your family on a holiday? Why that one?
+K|What's the best part about visiting a friend's house? Why?
+A|What's the best part about having friends over for dinner? Why?

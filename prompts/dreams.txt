@@ -1,0 +1,401 @@
+A|What's on your bucket list that would surprise people? Why?
+A|What would you do if you knew you couldn't fail?
+A|What skill do you wish you'd started learning 10 years ago? Why?
+K|What do you want to be when you grow up? Why?
+A|What's a goal you're working on right now? Why?
+K|What's something you want to learn this year? Why?
+A|Where do you see yourself in five years? Why?
+K|What's a place you dream of visiting? Why that one?
+A|What's a dream job you'd take tomorrow? Why that one?
+K|What's something you want to get really good at? Why?
+A|What's a goal you've already crossed off your list? Why?
+K|If you could have any job for one day, what would it be? Why?
+A|What's a dream you had as a kid that you still want to do? Why that one?
+K|What's a fun goal you could do this month? Why that one?
+A|What would your dream house look like?
+K|What's something brave you want to try? Why?
+A|What's a talent you want to develop? Why that one?
+K|What's a sport you'd like to get better at? Why that one?
+A|What would you do with a year off work?
+K|What would you like to build someday? Why?
+A|What's a big trip you're dreaming about? Why?
+K|What's something you'd like to invent? Why?
+A|What's a hobby you want to master? Why that one?
+K|What's a book you want to read? Why that one?
+A|What's an adventure you want to have before you're 80? Why?
+K|What's a place you want to see with your family? Why that one?
+A|What's a skill you'd love to teach someone someday? Why that one?
+K|What's a fun thing you want to do this summer? Why that one?
+A|What would you do if you won the lottery tomorrow?
+K|What's a cool animal you want to see in real life? Why that one?
+A|What's a small dream you could make happen this week? Why that one?
+K|What's something you'd like to make for someone? Why?
+A|What's your dream car? Why?
+K|What's a contest you'd like to win? Why that one?
+A|What's a dream you've given up on that you might revisit? Why?
+K|What would your dream bedroom look like?
+A|What's a business you'd love to start? Why that one?
+K|What would you do if you were the boss of the world for a day?
+A|What's a race or event you want to complete? Why that one?
+K|What's a musical instrument you'd like to learn? Why that one?
+A|What's an experience you'd pay anything for? Why that one?
+K|What's a language you'd like to speak? Why that one?
+A|What's a goal you'd like to reach by your next birthday? Why that one?
+K|What's something you want to do when you're older? Why?
+A|What would your perfect day look like a year from now?
+K|What's a team you'd like to join? Why that one?
+A|What's something you've always wanted to try but haven't? Why?
+K|What's a dream vacation for your whole family? Why that one?
+A|What's a dream that keeps coming back to you? Why that one?
+K|What's something you'd like to collect? Why?
+A|What's a famous person you'd love to meet someday? Why that one?
+K|What's something you'd like to learn from a grandparent? Why?
+A|What's a cause you'd love to dedicate time to? Why that one?
+K|What's a place you'd like to camp someday? Why that one?
+A|What's a creative project you've been meaning to start? Why?
+K|What's a show you'd like to be in someday? Why that one?
+A|What's a dream event you'd love to attend? Why that one?
+K|What would you name your dream pet? Why that name?
+A|What's a goal you'd love a friend to do with you? Why that one?
+K|What would you like to be famous for? Why?
+A|What's a dream that scares you a little? Why that one?
+K|What's something you'd like to build with your hands? Why?
+A|What would make this year your best year ever? Why?
+K|What's a fun thing you want to do this weekend? Why that one?
+A|What's a goal you want to hit this year? Why that one?
+K|What's something you'd like to try at school or work? Why?
+A|What's a home project you dream of finishing? Why that one?
+K|What would you do if you could fly for a day?
+A|What's a skill you'd like to be known for? Why that one?
+K|What's a holiday tradition you want to start? Why that one?
+A|What's a tradition you hope to pass on someday? Why that one?
+K|What's a big goal you have? Why?
+A|What's a milestone you're looking forward to? Why?
+K|What's something you'd like to grow in a garden? Why?
+A|What's a dream garden you'd love to have? Why that one?
+K|What's the best thing you'd like to do with friends? Why?
+A|What's a trip you want to take with your friends someday? Why that one?
+K|What's a fun food you'd like to learn to cook? Why that one?
+A|What's a dish you'd love to master? Why that one?
+K|What's a place you'd like to see snow? Why that one?
+A|What's a place you'd like to see the northern lights? Why that one?
+K|What's a ride you want to go on someday? Why that one?
+A|What's a thrill you want to experience once? Why that one?
+K|What's a sport you want to try for the first time? Why that one?
+A|What's a physical challenge you'd like to accomplish? Why that one?
+K|What would your dream treehouse have?
+A|What's a dream room you'd add to your house? Why that one?
+K|What's an animal you'd love to take care of? Why that one?
+A|What's a volunteer opportunity you'd love to do? Why that one?
+K|What's a museum you'd like to visit? Why that one?
+A|What's a famous building you'd love to tour? Why that one?
+K|What would you like to see in space someday? Why?
+A|What's a once-in-a-lifetime event you hope to see? Why that one?
+K|What's a cool job you'd like to try for a week? Why that one?
+A|What's a career you'd try if you could start over? Why that one?
+K|What's a talent you'd like to show off someday? Why that one?
+A|What's a talent you'd love to perform on stage? Why that one?
+K|What's a dream party you'd like to have? Why that one?
+A|What's a dream celebration you'd love to throw? Why that one?
+K|What's a fun skill you want to learn from a friend? Why that one?
+A|What's something you'd love to learn from someone in this room? Why?
+K|What's a big building you'd like to design? Why that one?
+A|What's a dream you'd love to help someone else achieve? Why that one?
+K|What's a place you want to visit when you're older? Why?
+A|What's a place you want to retire someday? Why that one?
+K|What's a game you want to get better at? Why that one?
+A|What's a game you want to win once in your life? Why that one?
+K|What's a dream you had last night that you remember? Why that one?
+A|What's a recurring dream you have? Why?
+K|What would your dream school look like?
+A|What would your dream office look like?
+K|What would your dream playground look like?
+A|What would your dream backyard look like?
+K|What's a book you'd like to write someday? Why that one?
+A|What's a story you'd love to tell in a book?
+K|What would your dream birthday be like?
+A|What would your dream retirement look like?
+K|What's a dream you want to tell your family about? Why that one?
+A|What's a dream that you think is achievable this year? Why that one?
+K|What would you do with a magic wand for your town?
+A|What's something you'd change about your community? Why?
+K|What's a place you want to see with a best friend? Why that one?
+A|What's a city you'd love to live in someday? Why that one?
+K|What's a holiday you'd like to celebrate somewhere else? Why that one?
+A|What's a dream winter getaway? Why that one?
+K|What's an amazing thing you'd like to see in nature? Why that one?
+A|What's a natural wonder on your bucket list? Why that one?
+K|What's a fun thing you'd like to make with Lego? Why that one?
+A|What's a thing you'd love to build from scratch? Why that one?
+K|What's a musical you'd like to be in? Why that one?
+A|What's a concert on your bucket list? Why that one?
+K|What would you do as the principal for a day?
+A|What would you do as CEO of your company for a day?
+K|What's a superhero skill you wish you had for real? Why that one?
+A|What's a real-life skill that feels like a superpower? Why that one?
+K|What's a dream car you'd draw? Why that one?
+A|What's a vehicle you'd love to drive once? Why that one?
+K|What would be the best day ever? Why?
+A|What would be your perfect week? Why?
+K|What's a place you want to explore underwater? Why that one?
+A|What's a dive or snorkel spot on your bucket list? Why that one?
+K|What's a mountain you'd like to climb? Why that one?
+A|What's a peak you'd love to summit? Why that one?
+K|What's a game you want to invent? Why that one?
+A|What's a product you wish existed? Why that one?
+K|What's an award you'd like to win? Why that one?
+A|What's an award you'd be proud to receive? Why that one?
+K|What would you like to be really good at drawing? Why?
+A|What's an art form you'd love to try? Why that one?
+K|What's a dream sleepover? Why that one?
+A|What's a dream weekend with your favorite people? Why that one?
+K|What's a fun job you'd like at an amusement park? Why that one?
+A|What's a fun side job you'd love to have? Why that one?
+K|What's a dream gift you'd give someone? Why that one?
+A|What's a dream gift you'd love to receive? Why that one?
+K|What's a dream day at the beach? Why that one?
+A|What's a dream day on a boat? Why that one?
+K|What's a dream field trip? Why that one?
+A|What's a dream class you'd love to take? Why that one?
+K|What's a dream snack you'd invent? Why that one?
+A|What's a dream restaurant you'd open? Why that one?
+K|What would you like your town to have? Why?
+A|What's a dream business for your hometown? Why that one?
+K|What's a dream pet you'd love? Why that one?
+A|What's a dream hobby farm or ranch? Why that one?
+K|What's a dream trip in a camper? Why that one?
+A|What's a dream road trip route? Why that one?
+K|What's a dream thing to do with your grandparents? Why that one?
+A|What's a dream thing to do with your parents? Why that one?
+K|What's a dream thing to do with your siblings? Why that one?
+A|What's a dream thing to do with your kids or future kids? Why that one?
+K|What's a dream thing to do on a rainy day? Why that one?
+A|What's a dream way to spend a snow day as an adult? Why that one?
+K|What's a dream thing to build in the backyard? Why that one?
+A|What's a dream home renovation? Why that one?
+K|What's a dream invention for helping animals? Why that one?
+A|What's a dream invention for helping people? Why that one?
+K|What would you do if you could talk to animals?
+A|What would you do if you had more free time?
+K|What would you do if you could be any age?
+A|What would you do if you had twice as much money?
+K|What would you do if you could live anywhere?
+A|What would you do if you could change careers today?
+K|What would you do if you could fly a plane?
+A|What would you do if you could take a sabbatical?
+K|What's a cool record you'd like to set? Why that one?
+A|What's a world record you'd try to break? Why that one?
+K|What's a dream cake you'd like to bake? Why that one?
+A|What's a cooking challenge you'd love to take on? Why that one?
+K|What's a dream art project? Why that one?
+A|What's a dream photography project? Why that one?
+K|What's a dream science experiment? Why that one?
+A|What's a dream research question you'd study? Why that one?
+K|What's a dream ocean adventure? Why that one?
+A|What's a dream sailing trip? Why that one?
+K|What's a dream jungle adventure? Why that one?
+A|What's a dream safari? Why that one?
+K|What's a dream space adventure? Why that one?
+A|What's a dream train trip? Why that one?
+K|What would your dream robot do?
+A|What would your dream assistant do?
+K|What would your dream vacation house have?
+A|What's a dream cabin location? Why that one?
+K|What's a dream thing to do on your birthday this year? Why that one?
+A|What's a dream way to celebrate a big birthday? Why that one?
+K|What's something you'd like to try in the kitchen? Why?
+A|What's a kitchen skill you'd love to master? Why that one?
+K|What's something you'd like to try at the playground? Why?
+A|What's an outdoor skill you'd like to master? Why that one?
+K|What's a dream thing you'd make for your family? Why that one?
+A|What's a dream gift you'd make by hand? Why that one?
+K|What's a dream thing you'd do for your teacher? Why that one?
+A|What's a dream way to thank a mentor? Why that one?
+K|What's a dream way to help your neighbors? Why that one?
+A|What's a dream way to give back to your community? Why that one?
+K|What's a dream way to spend a summer? Why that one?
+A|What's a dream summer job? Why that one?
+K|What's a dream thing you'd do in a castle? Why that one?
+A|What's a dream historical place to visit? Why that one?
+K|What's a dream thing you'd do on a farm? Why that one?
+A|What's a dream outdoor adventure? Why that one?
+K|What's a dream concert you'd put on? Why that one?
+A|What's a dream festival lineup? Why that one?
+K|What's a dream movie you'd make? Why that one?
+A|What's a dream documentary you'd film? Why that one?
+K|What would your dream sports team be?
+A|What's a dream sports experience? Why that one?
+K|What's a dream thing to see at night? Why that one?
+A|What's a dream stargazing spot? Why that one?
+K|What's a dream holiday celebration? Why that one?
+A|What's a dream New Year's Eve? Why that one?
+K|What's a dream thing to put in your room? Why that one?
+A|What's a dream piece of art for your home? Why that one?
+K|What's a dream thing to do after school? Why that one?
+A|What's a dream evening routine? Why that one?
+K|What's a dream thing to do on vacation? Why that one?
+A|What's a dream morning routine? Why that one?
+K|What's a dream food you want to taste? Why that one?
+A|What's a dream meal at a famous restaurant? Why that one?
+K|What's a dream place to swim? Why that one?
+A|What's a dream place to hike? Why that one?
+K|What's a dream thing you want to see at the zoo? Why that one?
+A|What's a dream animal encounter? Why that one?
+K|What's a dream thing you want to do with your pet? Why that one?
+A|What's a dream pet adventure? Why that one?
+K|What's a dream ride on a train? Why that one?
+A|What's a dream hot air balloon ride? Why that one?
+K|What's a dream thing to do with your best friend? Why that one?
+A|What's a dream reunion you'd love to have? Why that one?
+K|What's a dream fort you'd build? Why that one?
+A|What's a dream workshop or studio? Why that one?
+K|What's a dream thing you'd make with clay? Why that one?
+A|What's a dream craft you'd master? Why that one?
+K|What's a dream thing you'd like to see in the ocean? Why that one?
+A|What's a dream island to visit? Why that one?
+K|What's a dream thing you'd do in a big city? Why that one?
+A|What's a dream city adventure? Why that one?
+K|What's a dream thing you'd do in the snow? Why that one?
+A|What's a dream ski trip? Why that one?
+K|What's a dream goal for your team? Why that one?
+A|What's a dream team goal at work? Why that one?
+K|What's a dream kind of house? Why that one?
+A|What's a dream neighborhood? Why that one?
+K|What's a dream class pet? Why that one?
+A|What's a dream office perk? Why that one?
+K|What's a dream lunch? Why that one?
+A|What's a dream dinner party guest list? Why that one?
+K|What's something you'd like to try before next year? Why?
+A|What's a dream you want to start working toward tomorrow? Why that one?
+K|What's a dream thing to do in a library? Why that one?
+A|What's a dream reading nook? Why that one?
+K|What's a dream thing to do on a boat? Why that one?
+A|What's a dream lake house? Why that one?
+K|What's a dream thing to see in the mountains? Why that one?
+A|What's a dream mountain town? Why that one?
+K|What's a dream thing you'd do as a scientist? Why that one?
+A|What's a big question you'd love science to answer? Why that one?
+K|What's a dream thing you'd do as an artist? Why that one?
+A|What's a dream gallery you'd love your work in? Why that one?
+K|What's a dream thing you'd do as a chef? Why that one?
+A|What's a dream cookbook you'd write? Why that one?
+K|What's a dream thing you'd do as a pilot? Why that one?
+A|What's a dream place you'd fly to? Why that one?
+K|What's a dream thing you'd do as a firefighter? Why that one?
+A|What's a dream way to be a hero in real life? Why that one?
+K|What's a dream thing you'd do as a vet? Why that one?
+A|What's a dream way to help animals? Why that one?
+K|What's a dream thing you'd do as a teacher? Why that one?
+A|What's a dream class you'd teach? Why that one?
+K|What's a dream thing you'd do as a builder? Why that one?
+A|What's a dream project you'd build? Why that one?
+K|What's a dream thing you'd do as an astronaut? Why that one?
+A|What's a dream space mission? Why that one?
+K|What's a dream thing you'd do as an explorer? Why that one?
+A|What's a dream expedition? Why that one?
+K|What's a dream thing you'd do as a musician? Why that one?
+A|What's a dream stage you'd play on? Why that one?
+K|What's a dream thing you'd do as a writer? Why that one?
+A|What's a dream article or story you'd write?
+K|What's a dream thing you'd do as a coach? Why that one?
+A|What's a dream team you'd coach? Why that one?
+K|What's a dream thing you'd do as an inventor? Why that one?
+A|What's a dream invention you'd patent? Why that one?
+K|What's a dream thing you'd do as a farmer? Why that one?
+A|What's a dream farm you'd run? Why that one?
+K|What's a dream thing you'd do as a baker? Why that one?
+A|What's a dream bakery you'd open? Why that one?
+K|What's a dream thing you'd do as a zookeeper? Why that one?
+A|What's a dream animal sanctuary? Why that one?
+K|What's a dream thing you'd do as a photographer? Why that one?
+A|What's a dream photo you'd take? Why that one?
+K|What's a dream thing you'd do as a game designer? Why that one?
+A|What's a dream video game you'd make? Why that one?
+K|What's a dream thing you'd do as a fashion designer? Why that one?
+A|What's a dream clothing line you'd launch? Why that one?
+K|What's a dream thing you'd do as a dancer? Why that one?
+A|What's a dream dance you'd learn? Why that one?
+K|What's a dream thing you'd do as a magician? Why that one?
+A|What's a dream magic trick you'd master? Why that one?
+K|What's a dream thing you'd do as an actor? Why that one?
+A|What's a dream role you'd play? Why that one?
+K|What's a dream thing you'd do as a racecar driver? Why that one?
+A|What's a dream race you'd enter? Why that one?
+K|What's a dream thing you'd do as a park ranger? Why that one?
+A|What's a dream national park job? Why that one?
+K|What's a dream thing you'd do as a captain of a ship? Why that one?
+A|What's a dream voyage? Why that one?
+K|What's a dream thing you'd do as a mayor? Why that one?
+A|What's a dream thing you'd change about your city? Why that one?
+K|Everyone: share one dream in five words or less.
+A|Everyone: share one goal for this year.
+K|Everyone: name a place you want to visit.
+A|Everyone: name something you want to learn.
+K|Everyone: name a job you'd like to try.
+A|Everyone: name a bucket list item.
+K|What's a dream thing you want to see before summer ends? Why that one?
+A|What's a dream you'd share with your younger self? Why that one?
+K|What's a dream you think will come true? Why that one?
+A|What's a dream you've already made come true? Why?
+K|What's a dream that makes you smile? Why that one?
+A|What's a dream you'd love help with? Why that one?
+K|What's a dream thing to do on a holiday? Why that one?
+A|What's a dream holiday tradition? Why that one?
+K|What's a dream thing to do on a Saturday? Why that one?
+A|What's a dream Saturday morning? Why that one?
+K|What's a dream thing to do on a Sunday? Why that one?
+A|What's a dream Sunday afternoon? Why that one?
+K|What's a dream thing to do in the fall? Why that one?
+A|What's a dream fall getaway? Why that one?
+K|What's a dream thing to do in the spring? Why that one?
+A|What's a dream spring adventure? Why that one?
+K|What's a dream invention for school? Why that one?
+A|What's a dream invention for your job? Why that one?
+K|What's a dream invention for your bedroom? Why that one?
+A|What's a dream invention for your kitchen? Why that one?
+K|What's a dream invention for the car? Why that one?
+A|What's a dream invention for travel? Why that one?
+K|What's a dream invention for the beach? Why that one?
+A|What's a dream invention for the garden? Why that one?
+K|What's a dream invention for winter? Why that one?
+A|What's a dream invention for summer? Why that one?
+K|What would your dream superhero team do together?
+A|What's a dream team of people you'd love to work with? Why that one?
+K|What would your dream band play?
+A|What's a dream collaboration you'd love to see? Why that one?
+K|What's a dream way to help the planet? Why that one?
+A|What's a dream environmental project? Why that one?
+K|What's a dream thing to do in your town? Why that one?
+A|What's a dream local project you'd start? Why that one?
+K|What's something you dream about doing with your hands? Why?
+A|What's a dream you've talked about for years? Why?
+K|What's a dream that would make your family proud? Why that one?
+A|What's a dream that would make you proud of yourself? Why that one?
+K|What's the biggest dream you have? Why does it stand out?
+A|What's the smallest dream you have? Why?
+K|What's a dream thing you'd do if you were invisible for a day? Why that one?
+A|What's a dream you'd chase if you had one more hour a day? Why that one?
+K|What's a cool trick you'd love to learn? Why that one?
+A|What's a skill you'd learn if you had a free month? Why that one?
+K|What's a dream tree you'd love to climb? Why that one?
+A|What's a dream you've written down somewhere? Why?
+K|What's a dream contest you'd enter? Why that one?
+A|What's a dream competition show you'd go on? Why that one?
+K|What's a dream job for your pet? Why that one?
+A|What's a dream job you'd love for your best friend? Why that one?
+K|What's a dream thing to see in a museum? Why that one?
+A|What's a famous artwork you'd love to see in person? Why that one?
+K|What's a dream invention for bedtime? Why that one?
+A|What's a dream invention for your commute? Why that one?
+K|What's a dream place to have a picnic? Why that one?
+A|What's a dream outdoor dinner location? Why that one?
+K|What's a dream thing to win at a fair? Why that one?
+A|What's a dream prize you'd love to win? Why that one?
+K|What's a dream holiday gift? Why that one?
+A|What's a dream experience gift you'd love? Why that one?
+K|What's a dream thing to see from an airplane? Why that one?
+A|What's a dream place to see from above? Why that one?
+K|What's a dream hideout? Why that one?
+A|What's a dream getaway spot just for you? Why that one?
+K|What's a dream outfit? Why that one?
+A|What's a dream piece of clothing you'd buy? Why that one?

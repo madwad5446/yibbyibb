@@ -1,0 +1,402 @@
+A|What toy did you want most as a kid and never got? Why?
+A|What TV show did you rush home to watch? Why?
+A|What's a smell that takes you straight back to childhood? Why that one?
+K|What's your favorite memory from when you were little? Why?
+A|What was your first favorite band or singer? Why?
+A|What cartoon did you watch every Saturday morning? Why?
+A|What snack from your childhood do you miss the most? Why?
+K|What was your favorite toy when you were younger? Why?
+A|What was your first video game system? Why?
+A|What's a fad from your school days you were totally into? Why that one?
+A|What was your favorite lunchbox? Why?
+K|What game did you play most at recess? Why?
+A|What was the first movie you saw in a theater? Why?
+A|What was your favorite cereal growing up? Why?
+A|What's a toy commercial jingle you still remember? Why that one?
+K|What's a song from when you were little that you still know? Why that one?
+A|What was your favorite store at the mall? Why?
+A|What's the first CD or cassette you ever owned? Why?
+A|What did your bedroom look like as a teenager? Why?
+K|What was your favorite book when you were younger? Why?
+A|What was your go-to Halloween candy as a kid? Why?
+A|What's a TV theme song you can still sing? Why that one?
+A|What was your favorite childhood vacation spot? Why?
+K|What was your favorite birthday party when you were little? Why?
+A|What's a slang word you used to say all the time? Why that one?
+A|What was the first concert you went to? Why?
+A|What was your favorite after-school snack? Why?
+K|What was the first pet you remember? Why?
+A|What did you want to be when you grew up? Why?
+A|What's a game show you loved watching as a kid? Why that one?
+A|What was your favorite family car growing up? Why?
+K|What did you love to play with grandparents? Why?
+A|What was your favorite Saturday morning routine as a kid? Why?
+A|What fashion trend did you rock that you now regret? Why?
+A|What was your favorite school field trip? Why?
+K|What's something you used to be scared of but aren't now? What changed?
+A|What was the first phone you ever had? Why?
+A|What was your favorite fast food kids' meal toy? Why?
+A|What's a childhood TV character you had a crush on? Why that one?
+K|What's the best present you got when you were little? Why does it stand out?
+A|What was your favorite board game growing up? Why?
+A|What was your favorite summer camp memory? Why?
+A|What was the most popular toy when you were a kid? Why?
+K|What did you like to dress up as? Why?
+A|What's a commercial you still quote? Why that one?
+A|What was your favorite family tradition growing up? Why?
+A|What was your favorite candy bar as a kid? Why?
+K|What playground equipment did you love most? Why?
+A|What video game did you play for hours as a kid? Why?
+A|What was your first email address or screen name? Why?
+A|What music did your parents play in the car? Why?
+K|What was your favorite stuffed animal's name? Why?
+A|What was your favorite thing about summers as a kid? Why?
+A|What movie did you watch over and over as a kid? Why?
+A|What was the coolest thing you owned in middle school? Why?
+K|What's a game you made up when you were little? Why that one?
+A|What was your favorite holiday special on TV? Why?
+A|What did your family do on Sunday afternoons? Why?
+A|What's a store from your childhood that no longer exists? Why that one?
+K|What did you like to build when you were younger? Why?
+A|What was your favorite school lunch? Why?
+A|What was your first job and how much did it pay?
+A|What was your favorite way to spend a snow day as a kid? Why?
+K|What was your favorite cartoon when you were little? Why?
+A|What was your favorite toy that came in a cereal box? Why?
+A|What song was always playing at school dances? Why?
+A|What was your go-to outfit in high school? Why?
+K|What did you love doing at grandma's or grandpa's house? Why?
+A|What was your favorite kind of sticker to collect? Why?
+A|What did you spend your allowance on? Why?
+A|What was the first video you remember renting? Why?
+K|What's your earliest memory? Why?
+A|What was your favorite gum as a kid? Why?
+A|What was your favorite family vacation? Why?
+A|What was the hairstyle you wanted most growing up? Why?
+K|What did you name your first toy? Why?
+A|What's a childhood game you'd still play today? Why that one?
+A|What was the coolest thing on your school supplies list? Why?
+A|What was your favorite ice cream truck treat? Why?
+K|What made you laugh the most when you were little? Why?
+A|What was your favorite way to call a friend before cell phones? Why?
+A|What TV channel did you watch the most growing up? Why?
+A|What was your favorite pizza place as a kid? Why?
+K|What did you like to collect when you were little? Why?
+A|What was your first car and what was it like? Why?
+A|What did your family eat on Friday nights? Why?
+A|What was your favorite holiday as a kid and why?
+K|What was your favorite thing to do on a rainy day when you were little? Why?
+A|What's a toy you wish you never got rid of? Why that one?
+A|What did you think adults did all day when you were a kid? Why?
+A|What was the best thing about your elementary school? Why?
+K|What was your favorite song to dance to when you were little? Why?
+A|What celebrity poster was on your wall? Why?
+A|What did you do on long car rides before phones? Why?
+A|What was the most exciting gift you got as a teenager? Why?
+K|What was your favorite picture book? Why?
+A|What's a family recipe that reminds you of being a kid? Why that one?
+A|What was your favorite magazine growing up? Why?
+A|What was your favorite outdoor game in the neighborhood? Why?
+K|What was your favorite holiday treat when you were little? Why?
+A|What was your favorite movie theater snack as a kid? Why?
+A|What was the first album you bought with your own money? Why?
+A|What was your favorite school subject and teacher? Why?
+K|What did you love to watch when you were little? Why?
+A|What childhood rule did your parents have that seems funny now? Why?
+A|What's a fad toy you begged your parents for? Why that one?
+A|What did your neighborhood look like growing up? Why?
+K|What did you like to pretend to be? Why?
+A|What was your favorite thing to do at the public pool? Why?
+A|What did your family do for birthdays? Why?
+A|What was your favorite holiday decoration as a kid? Why?
+K|What do you remember about your first day of school? Why?
+A|What was your favorite childhood restaurant? Why?
+A|What's a TV commercial character you remember? Why that one?
+A|What was the coolest bike you ever had? Why does it stand out?
+K|What was your favorite thing about being five years old? Why?
+A|What did you used to argue about with your siblings? Why?
+A|What was the first computer you used? Why?
+A|What was your favorite school assembly or event? Why?
+K|What was your favorite costume as a little kid? Why?
+A|What music did you blast as a teenager? Why?
+A|What did you love about sleepovers as a kid? Why?
+A|What was the most popular thing at your school when you were 12? Why?
+K|What's a trip you remember taking with your family? Why that one?
+A|What toy from your childhood would be worth a lot now? Why?
+A|What did you do with friends on Friday nights in high school? Why?
+A|What was your favorite holiday movie growing up? Why?
+K|What did you like for breakfast when you were little? Why?
+A|What childhood game do kids today not play anymore? Why?
+A|What was your favorite candy store? Why?
+A|What did your first bedroom look like? Why?
+K|What did you play at the park? Why?
+A|What was your favorite cartoon theme song? Why?
+A|What did your family's kitchen smell like on holidays? Why?
+A|What was your favorite family board game night? Why?
+K|What was the funniest thing you did when you were little? Why does it stand out?
+A|What was the best part of summer break? Why?
+A|What was your favorite thing to watch on a sick day? Why?
+A|What was your favorite clothing brand as a teen? Why?
+K|What did you love about bedtime when you were little? Why?
+A|What was your favorite thing about the first day of summer? Why?
+A|What was the coolest field trip bus ride? Why?
+A|What did you think would be different about the future when you were a kid? Why?
+K|What's your favorite thing you still have from when you were younger? Why?
+A|What did your parents say that you now say too? Why?
+A|What was your favorite kind of fruit snack? Why?
+A|What did you love about the county fair as a kid? Why?
+K|What was your favorite game to play in the car? Why?
+A|What's a word or phrase that was popular in your teens? Why that one?
+A|What was your favorite way to spend a Saturday as a teenager? Why?
+A|What did you write in your diary or journal? Why?
+K|What's your favorite photo of yourself as a baby? Why?
+A|What did you love about your childhood best friend? Why does it stand out?
+A|What was your favorite TV family growing up? Why?
+A|What was the first big purchase you saved up for? Why?
+K|What toy did you sleep with every night? Why?
+A|What was your favorite holiday cookie growing up? Why?
+A|What was your favorite comic strip or comic book? Why?
+A|What was the first thing you cooked by yourself? Why?
+K|What was your favorite song your family sang together? Why?
+A|What was your favorite kind of party when you were a kid? Why?
+A|What do you miss about being a kid? Why?
+A|What was your favorite memory from middle school? Why?
+K|What did you like to do in the snow when you were little? Why?
+A|What childhood hobby do you wish you'd kept up? Why?
+A|What was your favorite sitcom growing up? Why?
+A|What was your favorite backyard game? Why?
+K|What was the best day of last summer? Why?
+A|What was your favorite theme park as a kid? Why?
+A|What was the coolest gadget you owned as a teen? Why?
+A|What did you think was the height of luxury as a kid? Why?
+K|What did you love to color when you were little? Why?
+A|What childhood snack would you eat right now if you could? Why?
+A|What was your favorite thing about the school library? Why?
+A|What were your favorite sneakers as a kid? Why?
+K|What do you remember about learning to swim? Why?
+A|What's a TV show you'd love to see rebooted? Why that one?
+A|What was your favorite holiday morning tradition? Why?
+A|What did your family listen to on the radio? Why?
+K|What do you remember about learning to ride a bike? Why?
+A|What was the best dance move when you were growing up? Why does it stand out?
+A|What was your favorite holiday gift as a teenager? Why?
+A|What did you do when the power went out as a kid? Why?
+K|What was your favorite thing about kindergarten? Why?
+A|What was your favorite childhood smell at home? Why?
+A|What did you do on the last day of school each year? Why?
+A|What was the first movie that scared you? Why?
+K|What did you love doing with your cousins? Why?
+A|What was the most popular toy at Christmas one year you remember? Why?
+A|What did your parents drive when you were young? Why?
+A|What was your favorite kind of soda as a kid? Why?
+K|What was the first thing you learned to cook or bake? How has it helped you?
+A|What was your favorite kids' show host? Why?
+A|What did you love about weekends as a kid? Why?
+A|What were you obsessed with in fourth grade? Why?
+K|What's a game you played with your family a lot? Why that one?
+A|What was your favorite holiday parade? Why?
+A|What did you do on your sixteenth birthday? Why?
+A|What was your favorite family pet growing up? Why?
+K|What did you like most about your first school? Why?
+A|What did you think was the coolest job when you were a kid? Why does it stand out?
+A|What toy did you get in trouble for playing with? Why?
+A|What did you spend hours doing with friends after school? Why?
+K|What was your favorite pretend game? Why?
+A|What was your favorite outfit from the 80s, 90s or 2000s? Why?
+A|What did you love about going to the video store? Why?
+A|What was the best part of school picture day? Why?
+K|What's your favorite memory with your family? Why?
+A|What was your favorite drive-in or movie night memory? Why?
+A|What did you think about your hometown when you were a kid? Why?
+A|What was your favorite holiday candy? Why?
+K|What was your favorite kind of swing set? Why?
+A|What video game soundtrack can you still hum? Why?
+A|What was your favorite thing to do at the mall? Why?
+A|What did you collect in middle school? Why?
+K|What did you love to do in the bath when you were little? Why?
+A|What childhood chore did you hate most? Why?
+A|What did you like about family road trips? Why?
+A|What was your favorite candy from the gas station? Why?
+K|What was your favorite holiday when you were three or four? Why?
+A|What was the most memorable school dance? Why?
+A|What did you want for your tenth birthday? Why?
+A|What was your favorite outdoor toy? Why?
+K|What's the best thing you remember about being a baby, according to your family? Why?
+A|What was your favorite holiday song as a kid? Why?
+A|What was your favorite thing about your childhood home? Why?
+A|What do you remember about your first sleepover? Why?
+K|What did you like to play outside? Why?
+A|What childhood snack did your parents never buy you? Why?
+A|What was the first band T-shirt you owned? Why?
+A|What childhood smell can you still remember? Why?
+K|What did you love about summer when you were little? Why?
+A|What was your favorite family restaurant on special occasions? Why?
+A|What did your family do for the Fourth of July? Why?
+A|What did you do on the bus ride to school? Why?
+K|What did you name your imaginary friend, if you had one? Why?
+A|What was your favorite piece of furniture in your childhood home? Why?
+A|What was your favorite TV show to watch with your family? Why?
+A|What was your favorite way to spend a summer night? Why?
+K|What do you remember about your first visit to the zoo? Why?
+A|What school supply did you love the most? Why?
+A|What was your favorite ride at the fair? Why?
+A|What toy did you trade with friends? Why?
+K|What's a song you sang a lot when you were little? Why that one?
+A|What did you love about getting mail as a kid? Why?
+A|What was your favorite kind of sandwich in your lunchbox? Why?
+A|What did you think was the most grown-up thing ever? Why?
+K|What did you love about your first birthday party you remember? Why?
+A|What was your favorite childhood magazine or club? Why?
+A|What phone number do you still remember from childhood? Why?
+A|What did your friends call you in school? Why?
+K|What's a cartoon character you loved when you were little? Why that one?
+A|What was your favorite holiday special or movie on TV? Why?
+A|What did you like about your first job? Why?
+A|What was your favorite late-night snack as a teen? Why?
+K|What's the funniest thing your family says you did as a baby? Why?
+A|What was your go-to dance song at parties? Why?
+A|What was your favorite place to hang out as a teen? Why?
+A|What was your favorite family meal? Why?
+K|What did you love to build with blocks? Why?
+A|What was the toy you played with until it broke? Why?
+A|What was your favorite holiday ornament? Why?
+A|What was your favorite TV channel for music videos? Why?
+K|What do you remember about your favorite teacher? Why?
+A|What did you look forward to most on summer vacation? Why?
+A|What was your favorite kids' meal? Why?
+A|What was your favorite shoe brand in school? Why?
+K|What did you love to do when you stayed home sick? Why?
+A|What did you do on a typical Saturday night at 16? Why?
+A|What were the hot toys when you were eight? Why?
+A|What was the best part of your hometown's summer festival? Why?
+K|What's a toy you loved that you'd give to a younger kid? Why that one?
+A|What was your favorite cereal mascot? Why?
+A|What did you love about going to the library? Why?
+A|What's something from your childhood that kids today wouldn't understand? Why?
+K|What did you like to do at the beach or lake as a little kid? Why?
+A|What was your favorite family dessert? Why?
+A|What did you watch on TV before school? Why?
+A|What was your favorite toy store? Why?
+K|What did you love to sing in the car? Why?
+A|What was your favorite birthday cake as a kid? Why?
+A|What did you think the year 2000 would be like? Why?
+A|What did your parents do for fun when you were young? Why?
+K|What did you love about your first pet? Why?
+A|What was your favorite thing about the first day of school? Why?
+A|What did you used to do on a summer afternoon? Why?
+A|What video game character did you always pick? Why?
+K|What did you like to do on vacation when you were little? Why?
+A|What was your favorite childhood game show prize you wanted? Why?
+A|What childhood item do you still have? Why?
+A|What was your favorite thing your grandparents cooked? Why?
+K|What do you remember about your first time at a big store? Why?
+A|What was the first thing you ever won? Why?
+A|What was your favorite school sport? Why?
+A|What was your favorite way to pass time in a waiting room as a kid? Why?
+K|What was your favorite holiday tradition when you were little? Why?
+A|What childhood movie still makes you happy? Why?
+A|What was the most popular hangout spot in your town? Why?
+A|What song reminds you of your first crush? Why?
+K|What did you love about bedtime stories? Why?
+A|What was your favorite family camping memory? Why?
+A|What toy did you think was magic? Why?
+A|What was your favorite candy necklace or ring pop moment? Why?
+K|What was your favorite rainy day game? Why?
+A|What did you watch on Friday nights as a kid? Why?
+A|What did you think was the coolest car as a kid? Why does it stand out?
+A|What do you remember about your first concert ticket? Why?
+K|What do you remember about your first big trip? Why?
+A|What was your favorite childhood park? Why?
+A|What was your favorite brand of shoes or backpack in school? Why?
+A|What was your favorite thing about being a teenager? Why?
+K|What did you love to play with water? Why?
+A|What was your favorite holiday commercial? Why?
+A|What childhood snack would you bring back if you could? Why?
+A|What was your favorite thing about your town's main street? Why?
+K|What did you love most about preschool or daycare? Why?
+A|What did your family do on rainy weekends? Why?
+A|What was your favorite part of the school year? Why?
+A|What was the first thing you remember saving money for? Why?
+K|What was your favorite toy car or doll? Why?
+A|What did you love about the arcade? Why?
+A|What childhood photo do you love most? Why?
+A|What did you used to argue about with friends? Why?
+K|What did you love about summer nights when you were little? Why?
+A|What was your favorite family hangout spot? Why?
+A|What music did you sneak-listen to as a kid? Why?
+A|What did you used to believe that turned out to be false? What changed?
+K|What was your favorite outfit when you were little? Why?
+A|What do you remember about your town's old movie theater? Why?
+A|What was your favorite thing about snow days in high school? Why?
+A|What did you do the first time you had the house to yourself? Why?
+K|What was your favorite way to play with friends? Why?
+A|What childhood TV show would you show your kids? Why?
+A|What was the best toy commercial ever? Why?
+A|What did your family do for New Year's Eve? Why?
+K|What's a memory that always makes you smile? Why that one?
+A|What was your favorite candy from the movie theater? Why?
+A|What was your favorite thing about middle school dances? Why?
+A|What did you love about your first apartment or dorm? Why?
+K|What's the best thing you remember from a holiday morning? Why?
+A|What did you love about family dinners as a kid? Why?
+A|What was your favorite toy that lit up or made noise? Why?
+A|What did you do to stay cool in summer as a kid? Why?
+K|What did you like to watch out the window? Why?
+A|What was the funniest thing a teacher said that you still remember? Why?
+A|What childhood hobby surprised your family? Why?
+A|What was your favorite thing about visiting relatives? Why?
+K|What did you play with your neighbors? Why?
+A|What do you remember about the first time you drove a car? Why?
+A|What was your favorite snack from the school vending machine? Why?
+A|What was your favorite holiday cartoon? Why?
+K|What did you love about your favorite blanket? Why?
+A|What did your family do after church or on Sunday mornings? Why?
+A|What was the coolest thing you saw on a field trip? Why does it stand out?
+A|What did you love about the school bus? Why?
+K|What was your favorite thing to do with chalk? Why?
+A|What toy did you share with a sibling? Why?
+A|What childhood game do you still remember the rules to? Why?
+A|What was your favorite family movie night? Why?
+K|What do you remember about your last birthday? Why?
+A|What did you used to be really good at as a kid? Why?
+A|What do you miss about your childhood neighborhood? Why?
+A|What was your favorite holiday store display? Why?
+K|What's your favorite story your family tells about you?
+A|What was your favorite piece of clothing growing up? Why?
+A|What was your favorite music video? Why?
+A|What's a memory from your hometown you'd love to relive? Why that one?
+A|What's a TV show intro you'd never skip as a kid? Why that one?
+A|What toy did every kid on your block have? Why?
+K|What's a game you loved when you were six? Why that one?
+A|What was the first thing you ever bought online? Why?
+A|What did you think was the best invention when you were a kid? Why does it stand out?
+K|What did you love to eat when you visited relatives? Why?
+A|What was the most exciting thing to happen in your town growing up? Why?
+A|What did your school cafeteria smell like? Why?
+K|What's a favorite song from a movie you watched as a kid? Why that one?
+A|What was your favorite way to spend a summer Saturday at 12? Why?
+A|What was your favorite brand of sneakers in elementary school? Why?
+K|What did you like to make out of paper? Why?
+A|What did you always order at the ice cream shop as a kid? Why?
+A|What was the longest car ride you remember as a kid? Why?
+K|What did you love to play in the yard? Why?
+A|What was the hardest toy to get during a holiday season you remember? Why?
+A|What did you do during summer thunderstorms as a kid? Why?
+K|What's a holiday song you loved when you were little? Why that one?
+A|What was your favorite way to decorate your school notebook? Why?
+A|What do you remember about your town's library? Why?
+K|What was the best thing in your toy box? Why?
+A|What was your favorite thing to buy at the school book fair? Why?
+A|What did your family do on the first warm day of spring? Why?
+K|What did you like about getting your picture taken when you were little? Why?
+A|What childhood treat did your grandparents always have? Why?
+A|What was your favorite game at a birthday party as a kid? Why?
+K|What do you remember about your favorite stuffed animal? Why?
+A|What childhood movie quote do you still say? Why?
+A|What was your favorite thing about the last week of school? Why?
+K|What was the best thing you ever found in a cereal box? Why does it stand out?
+A|What was your favorite outdoor spot to explore as a kid? Why?
+A|What do you remember about your first sports team? Why?
+K|What did you love to do with your family on weekends? Why?
+A|What was your favorite thing about holiday break as a kid? Why?
+A|What do you remember about your first time staying up until midnight? Why?

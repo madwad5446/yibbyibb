@@ -1,0 +1,452 @@
+K|If you could be any animal, which would you be? Why?
+K|What would you name a pet dragon? Why that name?
+K|What's the silliest face you can make? Show us!
+K|What's your favorite color? Why?
+K|What's your favorite animal? Why?
+K|What makes you happy? Why?
+K|What's your favorite toy? Why?
+K|What's your favorite song? Why?
+K|What's your favorite game? Why?
+K|What's your favorite food? Why?
+K|What's your favorite book? Why?
+K|What's your favorite movie? Why?
+K|What's your favorite thing to do outside? Why?
+K|What's your favorite thing to do inside? Why?
+K|What's your favorite holiday? Why?
+K|What's your favorite season? Why?
+K|What's your favorite day of the week? Why?
+K|What's your favorite fruit? Why?
+K|What's your favorite snack? Why?
+K|What's your favorite dessert? Why?
+K|What's your favorite drink? Why?
+K|What's your favorite breakfast? Why?
+K|What's your favorite lunch? Why?
+K|What's your favorite dinner? Why?
+K|What's your favorite smell? Why?
+K|What's your favorite sound? Why?
+K|What's your favorite shape? Why?
+K|What's your favorite number? Why?
+K|What's your favorite letter? Why?
+K|What's your favorite word? Why?
+K|What's your favorite joke? Why?
+K|What's your favorite bug? Why?
+K|What's your favorite bird? Why?
+K|What's your favorite fish? Why?
+K|What's your favorite dinosaur? Why?
+K|What's your favorite zoo animal? Why?
+K|What's your favorite farm animal? Why?
+K|What's your favorite sea animal? Why?
+K|What's your favorite jungle animal? Why?
+K|What's your favorite pet? Why?
+K|What's your favorite stuffed animal? Why?
+K|What's your favorite cartoon? Why?
+K|What's your favorite superhero? Why?
+K|What's your favorite princess or prince? Why?
+K|What's your favorite storybook character? Why?
+K|What's your favorite vehicle? Why?
+K|What's your favorite truck? Why?
+K|What's your favorite boat? Why?
+K|What's your favorite plane? Why?
+K|What's your favorite train? Why?
+K|What's your favorite ball? Why?
+K|What's your favorite sport? Why?
+K|What's your favorite playground thing? Why?
+K|What's your favorite park? Why?
+K|What's your favorite place to go? Why?
+K|What's your favorite room in your house? Why?
+K|What's your favorite thing about your family? Why?
+K|What's your favorite thing about your friends? Why?
+K|What's your favorite thing about your pet? Why?
+K|What's your favorite thing about school? Why?
+K|What's your favorite thing about weekends? Why?
+K|What's your favorite thing about summer? Why?
+K|What's your favorite thing about winter? Why?
+K|What's your favorite thing about spring? Why?
+K|What's your favorite thing about fall? Why?
+K|What's your favorite thing about rain? Why?
+K|What's your favorite thing about snow? Why?
+K|What's your favorite thing about the beach? Why?
+K|What's your favorite thing about bedtime? Why?
+K|What's your favorite thing about mornings? Why?
+K|What's your favorite thing about birthdays? Why?
+K|What's your favorite thing about holidays? Why?
+K|What's your favorite thing to draw? Why?
+K|What's your favorite thing to build? Why?
+K|What's your favorite thing to make? Why?
+K|What's your favorite thing to sing? Why?
+K|What's your favorite thing to dance to? Why?
+K|What's your favorite thing to play? Why?
+K|What's your favorite thing to eat? Why?
+K|What's your favorite thing to wear? Why?
+K|What's your favorite thing to read? Why?
+K|What's your favorite thing to watch? Why?
+K|What's your favorite thing to collect? Why?
+K|What's your favorite thing to learn about? Why?
+K|What animal sound can you make? Why?
+K|What animal would you want to be friends with? Why?
+K|What animal would you want to ride? Why?
+K|What animal would you want to talk to? Why?
+K|What animal is the funniest? Why?
+K|What animal is the cutest? Why?
+K|What animal is the biggest? Why?
+K|What animal is the smallest? Why?
+K|What animal is the fastest? Why?
+K|What animal is the slowest? Why?
+K|What animal is the loudest? Why?
+K|What animal is the quietest? Why?
+K|What animal is the silliest? Why?
+K|What animal is the bravest? Why?
+K|What animal is the smartest? Why?
+K|What animal would be the best babysitter? Why?
+K|What animal would be the best teacher? Why?
+K|What animal would be the best chef? Why?
+K|What animal would be the best dancer? Why?
+K|What animal would be the best singer? Why?
+K|What would you do if you were a bird?
+K|What would you do if you were a fish?
+K|What would you do if you were a dog?
+K|What would you do if you were a cat?
+K|What would you do if you were a bunny?
+K|What would you do if you were a lion?
+K|What would you do if you were an elephant?
+K|What would you do if you were a monkey?
+K|What would you do if you were a bear?
+K|What would you do if you were a dinosaur?
+K|What would you do if you were a butterfly?
+K|What would you do if you were a frog?
+K|What would you do if you were a turtle?
+K|What would you do if you were a penguin?
+K|What would you do if you were a giant?
+K|What would you do if you were tiny?
+K|What would you do if you could fly?
+K|What would you do if you could swim like a fish?
+K|What would you do if you could jump really high?
+K|What would you do if you could run really fast?
+K|What would you do if you had a magic wand?
+K|What would you do if you had a magic carpet?
+K|What would you do if you had a robot?
+K|What would you do if you had a pet unicorn?
+K|What would you do if you had a pet dinosaur?
+K|What would you do if you met a dragon?
+K|What would you do if you met a fairy?
+K|What would you do if you met a mermaid?
+K|What would you do if you met an alien?
+K|What would you do if you met a talking dog?
+K|What would you do if it rained candy?
+K|What would you do if it snowed in summer?
+K|What would you do if your toys could talk?
+K|What would you do if your bed could fly?
+K|What would you do if you lived in a castle?
+K|What would you do if you lived in a treehouse?
+K|What would you do if you lived on a boat?
+K|What would you do if you lived on the moon?
+K|What would you do if you lived in the ocean?
+K|What would you do if you lived on a farm?
+K|What would you do if you lived in the jungle?
+K|What would you do if you lived in a candy house?
+K|What would you name a pet fish? Why that name?
+K|What would you name a pet bunny? Why that name?
+K|What would you name a pet turtle? Why that name?
+K|What would you name a pet puppy? Why that name?
+K|What would you name a pet kitten? Why that name?
+K|What would you name a pet horse? Why that name?
+K|What would you name a pet frog? Why that name?
+K|What would you name a pet bird? Why that name?
+K|What would you name a pet robot? Why that name?
+K|What would you name a pet unicorn? Why that name?
+K|What would you name a pet monster? Why that name?
+K|What would you name a pet snail? Why that name?
+K|What would you name a teddy bear? Why that name?
+K|What would you name a snowman? Why that name?
+K|What would you name a pirate ship? Why that name?
+K|What would you name a rocket ship? Why that name?
+K|What would you name a castle? Why that name?
+K|What would you name a new color? Why that name?
+K|What would you name a new candy? Why that name?
+K|What would you name a new ice cream? Why that name?
+K|What would you name a new game? Why that name?
+K|What would you name a new holiday? Why that name?
+K|What would you name a new planet? Why that name?
+K|What would you name a new animal? Why that name?
+K|What would you name a new dinosaur? Why that name?
+K|What would you name a magic spell? Why that name?
+K|Would you rather be a cat or a dog? Why?
+K|Would you rather be a bird or a fish? Why?
+K|Would you rather be a lion or a tiger? Why?
+K|Would you rather be a bunny or a puppy? Why?
+K|Would you rather be a dinosaur or a dragon? Why?
+K|Would you rather be a superhero or a wizard? Why?
+K|Would you rather be a pirate or a princess? Why?
+K|Would you rather be a firefighter or a police officer? Why?
+K|Would you rather be a doctor or a teacher? Why?
+K|Would you rather be an astronaut or a deep sea diver? Why?
+K|Would you rather have pizza or tacos? Why?
+K|Would you rather have ice cream or cake? Why?
+K|Would you rather have cookies or candy? Why?
+K|Would you rather have apples or bananas? Why?
+K|Would you rather have pancakes or waffles? Why?
+K|Would you rather play outside or inside? Why?
+K|Would you rather go to the zoo or the beach? Why?
+K|Would you rather go to the park or the pool? Why?
+K|Would you rather swim or slide? Why?
+K|Would you rather swing or climb? Why?
+K|Would you rather draw or paint? Why?
+K|Would you rather sing or dance? Why?
+K|Would you rather read or listen to a story?
+K|Would you rather build with blocks or play with clay? Why?
+K|Would you rather play tag or hide-and-seek? Why?
+K|Would you rather have a bath or a shower? Why?
+K|Would you rather have rain or snow? Why?
+K|Would you rather have a sunny day or a cloudy day? Why?
+K|Would you rather see a rainbow or a shooting star? Why?
+K|Would you rather visit the moon or the bottom of the sea? Why?
+K|What makes you laugh? Why?
+K|What makes you feel brave? Why?
+K|What makes you feel cozy? Why?
+K|What makes you feel proud? Why?
+K|What makes you feel excited? Why?
+K|What makes a good friend? Why?
+K|What makes a good day? Why?
+K|What makes a good hug? Why?
+K|What makes a good game? Why?
+K|What makes a good story?
+K|What's something kind you did today? Why?
+K|What's something fun you did today? Why?
+K|What's something new you learned today? How has it helped you?
+K|What's something you're good at? Why?
+K|What's something you want to learn? Why?
+K|What's something you want to try? Why?
+K|What's something you're excited about? Why?
+K|What's something that made you smile today? Why?
+K|What's something you love about yourself? Why?
+K|What's something you love about someone here? Why?
+K|What's the best thing that happened this week?
+K|What's the funniest thing that happened this week?
+K|What's the coolest thing you saw this week? Why does it stand out?
+K|What's the yummiest thing you ate this week? Why?
+K|What's the best game you played this week? Why?
+K|Everyone: make your best animal noise.
+K|Everyone: make a silly face.
+K|Everyone: do a happy dance.
+K|Everyone: say your favorite color.
+K|Everyone: name an animal that starts with B.
+K|Everyone: name a food that is red.
+K|Everyone: name something that is round.
+K|Everyone: name something that is soft.
+K|Everyone: name something that is loud.
+K|Everyone: name something in the sky.
+K|Everyone: name something in the ocean.
+K|Everyone: name something that is yellow.
+K|Everyone: name something that is cold.
+K|Everyone: name something that is hot.
+K|Everyone: name something that flies.
+K|Everyone: name something with wheels.
+K|Everyone: name something that is green.
+K|Everyone: name something that is sweet.
+K|Everyone: name a fruit.
+K|Everyone: name a vegetable.
+K|Everyone: name something you see at a farm.
+K|Everyone: name something you see at the zoo.
+K|Everyone: name something you see at the beach.
+K|Everyone: name something you see in winter.
+K|Everyone: name a song you know.
+K|Everyone: act like a monkey.
+K|Everyone: act like a robot.
+K|Everyone: act like a dinosaur.
+K|Everyone: act like a cat.
+K|Everyone: act like a superhero.
+K|Everyone: hop like a bunny.
+K|Everyone: waddle like a penguin.
+K|Everyone: roar like a lion.
+K|Everyone: buzz like a bee.
+K|Everyone: flap like a bird.
+K|Everyone: swim like a fish without leaving your seat.
+K|Everyone: stomp like an elephant.
+K|Everyone: tiptoe like a mouse.
+K|Everyone: give the person next to you a high five.
+K|Everyone: say one nice thing about the person next to you.
+K|What do you think clouds are made of? Why?
+K|What do you think the moon tastes like? Why?
+K|What do you think fish dream about? Why?
+K|What do you think dogs talk about? Why?
+K|What do you think cats do at night? Why?
+K|What do you think birds sing about? Why?
+K|What do you think is at the end of a rainbow? Why?
+K|What do you think stars are? Why?
+K|What do you think is the biggest thing in the world? Why?
+K|What do you think is the smallest thing in the world? Why?
+K|What would you pack for a trip to the moon? Why?
+K|What would you pack for a picnic? Why?
+K|What would you pack for the beach? Why?
+K|What would you pack for camping? Why?
+K|What would you pack for a sleepover? Why?
+K|What would you bring to show-and-tell? Why?
+K|What would you bring to a desert island? Why?
+K|What would you put in a treasure chest? Why?
+K|What would you put in a magic box? Why?
+K|What would you put on a pizza? Why?
+K|What would you put in a sandwich? Why?
+K|What would you put in a cake? Why?
+K|What would you put on an ice cream sundae? Why?
+K|What would you build with a giant box? Why?
+K|What would you build with Legos? Why?
+K|What would you build with snow? Why?
+K|What would you build with sand? Why?
+K|What would you build with blankets? Why?
+K|What would you make with play dough? Why?
+K|What would you make with paper? Why?
+K|What would you draw on the sidewalk? Why?
+K|What would you draw on a giant wall? Why?
+K|What would you paint on a rock? Why?
+K|What's the best thing to do on a rainy day? Why?
+K|What's the best thing to do on a snowy day? Why?
+K|What's the best thing to do on a sunny day? Why?
+K|What's the best thing to do on a windy day? Why?
+K|What's the best thing to do in the car? Why?
+K|What's the best thing to do at bedtime? Why?
+K|What's the best thing to do at the park? Why?
+K|What's the best thing to do at grandma's house? Why?
+K|What's the best thing to do with a friend? Why?
+K|What's the best thing to do with a box? Why?
+K|What's a good name for a cloud? Why that one?
+K|What's a good name for a tree? Why that one?
+K|What's a good name for a star? Why that one?
+K|What's a good name for a rock? Why that one?
+K|What's a good name for a rain boot? Why that one?
+K|What's a good name for a cookie? Why that one?
+K|What's a good name for a pillow? Why that one?
+K|What's a good name for a bubble? Why that one?
+K|What's a good name for a balloon? Why that one?
+K|What's a good name for a toy car? Why that one?
+K|How many animals can you name in ten seconds?
+K|How many colors can you name in ten seconds?
+K|How many fruits can you name in ten seconds?
+K|How many things in this room can you name?
+K|How high can you count?
+K|How many jumping jacks can you do?
+K|How long can you stand on one foot?
+K|How loud can you whisper?
+K|How funny can you make your laugh?
+K|How tall do you think a giraffe is?
+K|Who is the funniest person you know? Why?
+K|Who is the kindest person you know? Why?
+K|Who is the bravest person you know? Why?
+K|Who do you love to play with? Why?
+K|Who taught you something cool? How has it helped you?
+K|Who makes the best food in your family? Why?
+K|Who gives the best hugs? Why?
+K|Who tells the best stories? Why?
+K|Who would you invite to a tea party? Why?
+K|Who would you take to the moon? Why?
+K|Where would you go on a magic carpet? Why?
+K|Where would you build a treehouse? Why?
+K|Where is the best place to hide? Why?
+K|Where is the coziest place in your house? Why?
+K|Where would you go if you could go anywhere? Why?
+K|Where do you think birds go when it rains? Why?
+K|Where would you go on a train? Why?
+K|Where would you have a picnic? Why?
+K|Where would you go in a submarine? Why?
+K|Where would you go in a hot air balloon? Why?
+K|When do you feel the happiest? Why?
+K|When do you feel the silliest? Why?
+K|When is the best time for a snack? Why?
+K|When is the best time for a story?
+K|When is the best time to play outside? Why?
+K|What is the best present you ever got? Why does it stand out?
+K|What is the best present you ever gave? Why does it stand out?
+K|What is the best trip you ever took? Why does it stand out?
+K|What is the best treat you ever had? Why does it stand out?
+K|What is the best day you ever had? Why does it stand out?
+K|What's something that's fun to share? Why?
+K|What's something that's hard to do? Why?
+K|What's something that's easy to do? Why?
+K|What's something that's fun to learn? Why?
+K|What's something that's fun to make? Why?
+K|What's something you can do by yourself now? Why?
+K|What's something you want to do when you're bigger? Why?
+K|What's something you like to help with at home? Why?
+K|What's something you'd teach a baby? Why?
+K|What's something you'd teach a puppy? Why?
+K|What color would you paint your room? Why?
+K|What color would you paint the sky? Why?
+K|What color would your dragon be? Why?
+K|What color would your car be? Why?
+K|What color would your house be? Why?
+K|What color is happy? Why?
+K|What color is silly? Why?
+K|What color is sleepy? Why?
+K|What color is brave? Why?
+K|What color is cozy? Why?
+K|What's your favorite thing to do in the bath? Why?
+K|What's your favorite bedtime song? Why?
+K|What's your favorite pajamas? Why?
+K|What's your favorite blanket? Why?
+K|What's your favorite cup? Why?
+K|What's your favorite spoon or fork? Why?
+K|What's your favorite shoes? Why?
+K|What's your favorite hat? Why?
+K|What's your favorite sticker? Why?
+K|What's your favorite crayon color? Why?
+K|What's your favorite puzzle? Why?
+K|What's your favorite noise a car makes? Why?
+K|What's your favorite cloud shape? Why?
+K|What's your favorite tree? Why?
+K|What's your favorite flower? Why?
+K|What's your favorite rock? Why?
+K|What's your favorite leaf? Why?
+K|What's your favorite cookie shape? Why?
+K|What's your favorite sandwich? Why?
+K|What's your favorite soup? Why?
+K|What's your favorite cheese? Why?
+K|What's your favorite cereal? Why?
+K|What's your favorite juice? Why?
+K|What's your favorite popsicle? Why?
+K|What's your favorite cupcake? Why?
+K|What's your favorite pie? Why?
+K|What's your favorite muffin? Why?
+K|What's your favorite pasta shape? Why?
+K|What's your favorite vegetable to crunch? Why?
+K|What's your favorite berry? Why?
+K|What's your favorite melon? Why?
+K|What's your favorite nursery rhyme? Why?
+K|What's your favorite fairy tale? Why?
+K|What's your favorite bedtime story?
+K|What's your favorite magic trick? Why?
+K|What's your favorite riddle? Why?
+K|What's your favorite tongue twister? Why?
+K|What's your favorite dance move? Why?
+K|What's your favorite yoga pose or stretch? Why?
+K|What's your favorite way to say hello? Why?
+K|What's your favorite way to say goodbye? Why?
+K|What's your favorite way to say I love you? Why?
+K|What's your favorite holiday treat? Why?
+K|What's your favorite holiday song? Why?
+K|What's your favorite holiday decoration? Why?
+K|What's your favorite Halloween costume? Why?
+K|What's your favorite birthday cake? Why?
+K|What's your favorite birthday game? Why?
+K|What's your favorite party hat? Why?
+K|What's your favorite present to give? Why?
+K|What would you do if you found a giant egg?
+K|What would you do if you found a magic shoe?
+K|What would you do if you found a talking rock?
+K|What would you do if you found a tiny door?
+K|What would you do if you found a map?
+K|What would you do if you found a lost puppy?
+K|What would you do if you found a rainbow in your room?
+K|What would you do if you found a key?
+K|What would you do if you could talk to trees?
+K|What would you do if you could shrink your family?
+K|What would you do if you had a pet cloud?
+K|What would you do if your teddy bear could walk?
+K|What would you do if you were a superhero for a day?
+K|What would you do if you could breathe underwater?
+K|What would you do if you were a king or queen?
+K|What would you do with a giant bubble?
+K|What would you do with a giant cookie?
+K|What would you do with a giant balloon?
+K|What would you do with a giant pillow?
+K|What would you do with a giant box of crayons?
+K|What would you do with a giant puddle?
+K|What would you do with a giant snowball?

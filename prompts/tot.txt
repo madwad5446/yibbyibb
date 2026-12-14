@@ -1,0 +1,408 @@
+K|Beach or mountains? Why?
+A|Early bird or night owl? Why?
+A|Text or call? Why?
+K|Cats or dogs? Why?
+K|Pizza or burgers? Why?
+A|Coffee or tea? Why?
+K|Summer or winter? Why?
+A|Books or movies? Why?
+K|Pancakes or waffles? Why?
+A|City or country? Why?
+K|Chocolate or vanilla? Why?
+A|Sweet or salty? Why?
+K|Sunrise or sunset? Why?
+A|Netflix or YouTube? Why?
+K|Ketchup or mustard? Why?
+A|Fly or drive? Why?
+K|Cake or pie? Why?
+A|Stay in or go out? Why?
+K|Superman or Batman? Why?
+A|Hot tub or pool? Why?
+K|Apples or oranges? Why?
+A|Shower in the morning or at night? Why?
+K|Crayons or markers? Why?
+A|Paper books or e-books? Why?
+K|Hot chocolate or lemonade? Why?
+A|Window seat or aisle seat? Why?
+K|Swings or slides? Why?
+A|Camping or hotel? Why?
+K|Puppies or kittens? Why?
+A|Rock or country music? Why?
+K|Ice cream cone or ice cream cup? Why?
+A|Sneakers or boots? Why?
+K|Cookies or brownies? Why?
+A|Plan everything or go with the flow? Why?
+K|Spring or fall? Why?
+A|Mac or PC? Why?
+K|Fries or tots? Why?
+A|iPhone or Android? Why?
+K|Bubbles or balloons? Why?
+A|Breakfast or dinner? Why?
+K|Snow or rain? Why?
+A|Hiking or biking? Why?
+K|Lions or tigers? Why?
+A|Board games or video games? Why?
+K|Crunchy or creamy peanut butter? Why?
+A|Hugs or handshakes? Why?
+K|Dinosaurs or dragons? Why?
+A|Movie theater or movie at home? Why?
+K|Bike or scooter? Why?
+A|Mountains or ocean view? Why?
+K|Strawberries or blueberries? Why?
+A|Sports car or truck? Why?
+K|Sandcastles or snowmen? Why?
+A|Comedy or drama? Why?
+K|Cereal or toast? Why?
+A|Fancy dinner or backyard barbecue? Why?
+K|Pirates or ninjas? Why?
+A|Cash or card? Why?
+K|Popcorn or candy? Why?
+A|Lake or ocean? Why?
+K|Lemonade or juice? Why?
+A|Sit-down restaurant or takeout? Why?
+K|Owls or eagles? Why?
+A|Long hair or short hair? Why?
+K|Hamburgers or hot dogs? Why?
+A|Podcast or music? Why?
+K|Trains or planes? Why?
+A|Small party or big party? Why?
+K|Cupcakes or donuts? Why?
+A|Ski or snowboard? Why?
+K|Forts or treehouses? Why?
+A|Spicy or mild? Why?
+K|Cartoons or live action? Why?
+A|Road trip or flight? Why?
+K|Tacos or pizza? Why?
+A|Thin crust or deep dish? Why?
+K|Frogs or turtles? Why?
+A|Bath or shower? Why?
+K|Unicorns or mermaids? Why?
+A|Morning workout or evening workout? Why?
+K|Grapes or bananas? Why?
+A|Hoodie or jacket? Why?
+K|Space or ocean? Why?
+A|Gold or silver? Why?
+K|Playground or pool? Why?
+A|Mountains or desert? Why?
+K|Bunnies or hamsters? Why?
+A|Burger or steak? Why?
+K|Ice skating or roller skating? Why?
+A|Bacon or sausage? Why?
+K|Rain boots or flip-flops? Why?
+A|Watch the game or play the game? Why?
+K|Pickles or olives? Why?
+A|Movies or TV shows? Why?
+K|Snowball fight or water fight? Why?
+A|Wine or beer? Why?
+K|Dolphins or sharks? Why?
+A|Concert or comedy show? Why?
+K|Marshmallows or chocolate chips? Why?
+A|Spontaneous or scheduled? Why?
+K|Spaghetti or mac and cheese? Why?
+A|Twin bed or king bed? Why?
+K|Robots or aliens? Why?
+A|Bagel or croissant? Why?
+K|Bears or wolves? Why?
+A|Thrift store or mall? Why?
+K|Drawing or painting? Why?
+A|Sunscreen or bug spray? Why?
+K|Teddy bear or blanket? Why?
+A|Daytime or nighttime? Why?
+K|Peanut butter or jelly? Why?
+A|Classic rock or modern pop? Why?
+K|Fire truck or police car? Why?
+A|Cooking or baking? Why?
+K|Butterflies or ladybugs? Why?
+A|Stand-up comedy or sitcom? Why?
+K|Corn dogs or chicken nuggets? Why?
+A|Sneak a peek at your gifts or wait? Why?
+K|Monkeys or elephants? Why?
+A|Cruise or road trip? Why?
+K|Hide-and-seek or tag? Why?
+A|Crossword or sudoku? Why?
+K|Watermelon or cantaloupe? Why?
+A|Garage sale or antique store? Why?
+K|Clowns or magicians? Why?
+A|Hot sauce or ranch? Why?
+K|Rocket ship or submarine? Why?
+A|Fresh flowers or potted plants? Why?
+K|Gummy bears or gummy worms? Why?
+A|Neat or messy desk? Why?
+K|Rainbow or lightning? Why?
+A|Brunch or lunch? Why?
+K|Hot dogs or corn dogs? Why?
+A|Vinyl or streaming? Why?
+K|Penguins or polar bears? Why?
+A|Front row or back row? Why?
+K|Puzzles or Legos? Why?
+A|Cabin or beach house? Why?
+K|Bowling or mini golf? Why?
+A|Netflix or nap? Why?
+K|Sprinkles or whipped cream? Why?
+A|Hot weather or cold weather? Why?
+K|Farm or zoo? Why?
+A|Gym or outdoor workout? Why?
+K|Cheese pizza or pepperoni? Why?
+A|Old movies or new movies? Why?
+K|Kites or paper airplanes? Why?
+A|Socks with sandals: yes or no? Why?
+K|Owl or cat for a pet? Why?
+A|Phone call or video call? Why?
+K|Chicken or fish? Why?
+A|Tattoos or no tattoos? Why?
+K|Stars or moon? Why?
+A|Diner breakfast or fancy brunch? Why?
+K|Mud puddles or sprinklers? Why?
+A|Ice in your drink or no ice? Why?
+K|Caterpillars or butterflies? Why?
+A|Mountains of snow or beaches of sand? Why?
+K|Rice or noodles? Why?
+A|Big dog or small dog? Why?
+K|Glitter or stickers? Why?
+A|Live music or DJ? Why?
+K|Fairy tales or adventure stories? Why?
+A|Fireplace or fire pit? Why?
+K|Corn or peas? Why?
+A|Cookies warm or cold? Why?
+K|Horses or ponies? Why?
+A|Dress up or dress down? Why?
+K|Blue or green? Why?
+A|Pizza delivery or pickup? Why?
+K|Racing cars or racing boats? Why?
+A|Instagram or TikTok? Why?
+K|Seesaw or merry-go-round? Why?
+A|Toilet paper over or under? Why?
+K|Mittens or gloves? Why?
+A|Hand wash dishes or dishwasher? Why?
+K|Cheetah or gazelle? Why?
+A|Short trip or long vacation? Why?
+K|Pumpkin pie or apple pie? Why?
+A|Movie trailers: watch or skip? Why?
+K|Waterpark or theme park? Why?
+A|First day of school or last day of school? Why?
+K|Applesauce or apple slices? Why?
+A|Fresh snow or fresh cut grass? Why?
+K|Tractor or bulldozer? Why?
+A|Silence or background noise? Why?
+K|Fish sticks or chicken fingers? Why?
+A|Rom-com or action movie? Why?
+K|Fairies or elves? Why?
+A|Pumpkin spice or peppermint? Why?
+K|Sledding or skiing? Why?
+A|Phone in pocket or bag? Why?
+K|Waffle cone or sugar cone? Why?
+A|Diner or drive-thru? Why?
+K|Jellyfish or octopus? Why?
+A|Bowling or billiards? Why?
+K|Shapes or colors? Why?
+A|Neighborhood pool or lake? Why?
+K|Superheroes or princesses? Why?
+A|Fancy coffee or gas station coffee? Why?
+K|Lemons or limes? Why?
+A|Hardcover or paperback? Why?
+K|Rollerblades or skateboard? Why?
+A|Sweater weather or shorts weather? Why?
+K|Butter or syrup? Why?
+A|Barbecue sauce or ketchup? Why?
+K|Bugs or worms? Why?
+A|Water or soda? Why?
+K|Recess or lunch? Why?
+A|Desk job or on your feet? Why?
+K|Muffin or bagel? Why?
+A|Night in or night out? Why?
+K|Fish or frogs? Why?
+A|Pen or pencil? Why?
+K|Snow cones or popsicles? Why?
+A|Electric car or gas car? Why?
+K|Trampoline or bouncy castle? Why?
+A|Tidy up now or later? Why?
+K|Goldfish crackers or animal crackers? Why?
+A|Thanksgiving or Christmas? Why?
+K|Moon boots or space helmet? Why?
+A|Small town or big city? Why?
+K|Grapes or raisins? Why?
+A|Train or bus? Why?
+K|Riddles or jokes? Why?
+A|Ketchup on eggs: yes or no? Why?
+K|Volcanoes or waterfalls? Why?
+A|Online shopping or in-store shopping? Why?
+K|Pancake syrup or powdered sugar? Why?
+A|Fire or ice? Why?
+K|Sun hat or baseball cap? Why?
+A|Burritos or tacos? Why?
+K|Squirrels or chipmunks? Why?
+A|Remote work or office? Why?
+K|Sticky notes or stickers? Why?
+A|Concerts standing or seated? Why?
+K|Toast or English muffin? Why?
+A|Clean car or clean house? Why?
+K|Snakes or lizards? Why?
+A|Hot coffee or iced coffee? Why?
+K|Rainbow sprinkles or chocolate sprinkles? Why?
+A|Paper map or GPS? Why?
+K|Bike ride or walk? Why?
+A|Mild salsa or hot salsa? Why?
+K|Blocks or puzzles? Why?
+A|Morning news or evening news? Why?
+K|Ballet or hip-hop? Why?
+A|Fiction or nonfiction? Why?
+K|Milk or chocolate milk? Why?
+A|Card games or dice games? Why?
+K|Bats or birds? Why?
+A|Hammock or hot tub? Why?
+K|Pajamas or sweats? Why?
+A|Pickup truck or SUV? Why?
+K|Pretzels or chips? Why?
+A|Disney World or Las Vegas? Why?
+K|Cowboy or astronaut? Why?
+A|Brewers or Cubs? Why?
+K|Painting or coloring? Why?
+A|Bars or restaurants? Why?
+K|Strawberry or banana smoothie? Why?
+A|Window open or closed at night? Why?
+K|Turtle or rabbit? Why?
+A|Bonfire or fireworks? Why?
+K|Hot lunch or packed lunch? Why?
+A|Scary movies or funny movies? Why?
+K|Train set or race track? Why?
+A|Ranch or blue cheese? Why?
+K|Sand or snow? Why?
+A|Live in the past or live in the future? Why?
+K|Peas or carrots? Why?
+A|Socks on or off in bed? Why?
+K|Firefly or butterfly? Why?
+A|Holiday lights: white or colored? Why?
+K|Ham or turkey? Why?
+A|Real tree or fake tree? Why?
+K|Bunny slippers or fuzzy socks? Why?
+A|Movie quote or song lyric? Why?
+K|Giraffes or zebras? Why?
+A|Shopping or sightseeing? Why?
+K|Hot cocoa with marshmallows or whipped cream? Why?
+A|Drive yourself or get driven? Why?
+K|Wizards or knights? Why?
+A|Phone face up or face down? Why?
+K|Cookies or cake? Why?
+A|Weekend trip or staycation? Why?
+K|Snowflakes or raindrops? Why?
+A|Chips and salsa or chips and dip? Why?
+K|Mermaid or shark? Why?
+A|Early or on time? Why?
+K|Rainy day inside or rainy day outside? Why?
+A|Theater or concert? Why?
+K|Chocolate chip or oatmeal raisin? Why?
+A|Lake house or cabin in the woods? Why?
+K|Sing or dance?
+A|Self-checkout or cashier? Why?
+K|Leaves or flowers? Why?
+A|Gravy or no gravy? Why?
+K|Monster trucks or race cars? Why?
+A|White bread or wheat bread? Why?
+K|Owls or bats? Why?
+A|Basketball or football? Why?
+K|Bananas or apples? Why?
+A|Baseball or hockey? Why?
+K|Ghosts or monsters? Why?
+A|Pool party or bonfire? Why?
+K|Trampolines or swing sets? Why?
+A|Morning walk or evening walk? Why?
+K|Jam or honey? Why?
+A|Beard or clean-shaven? Why?
+K|Ponies or donkeys? Why?
+A|Cold pizza or reheated pizza? Why?
+K|Shooting stars or rainbows? Why?
+A|Cheesecake or carrot cake? Why?
+K|Whales or dolphins? Why?
+A|Polka or line dancing? Why?
+K|Chicken nuggets or mac and cheese? Why?
+A|Chips or pretzels? Why?
+K|Bulldozer or crane? Why?
+A|Sundays or Saturdays? Why?
+K|Clouds or stars? Why?
+A|Car wash or hand wash? Why?
+K|Ice pops or ice cream sandwiches? Why?
+A|Dark chocolate or milk chocolate? Why?
+K|Lightning bugs or crickets? Why?
+A|Plane or train for a long trip? Why?
+K|Ocean or pool? Why?
+A|Hats or no hats? Why?
+K|Monkey bars or slides? Why?
+A|Cheddar or Swiss? Why?
+K|Sharks or crocodiles? Why?
+A|Bratwurst or burger? Why?
+K|Pumpkins or apples? Why?
+A|Mountain biking or road biking? Why?
+K|Fishing or swimming? Why?
+A|Fried or grilled? Why?
+K|Taco Tuesday or Pizza Friday? Why?
+A|Gas station snacks: sweet or salty? Why?
+K|Painting rocks or collecting rocks? Why?
+A|Dancing or karaoke? Why?
+K|Fire or water? Why?
+A|Cheese curds or onion rings? Why?
+K|Teddy bears or toy trucks? Why?
+A|Supper club or steakhouse? Why?
+K|Snow day or summer day? Why?
+A|Polo shirt or T-shirt? Why?
+K|Elephants or giraffes? Why?
+A|Long weekend or extra vacation day? Why?
+K|Ice cream or popsicle? Why?
+A|Puzzle or Lego set? Why?
+K|Goldfish or guinea pig? Why?
+A|Video chat or voice call? Why?
+K|Train ride or boat ride? Why?
+A|Deep dish or tavern-style pizza? Why?
+K|Peanut butter cookies or sugar cookies? Why?
+A|Night sky or sunrise? Why?
+K|Hula hoop or jump rope? Why?
+A|Walking or running? Why?
+K|Pears or peaches? Why?
+A|Big wedding or small wedding? Why?
+K|Tigers or leopards? Why?
+A|Hand-written notes or typed notes? Why?
+K|Treasure hunt or scavenger hunt? Why?
+A|Toast with butter or toast with jam? Why?
+K|Ladybugs or bumblebees? Why?
+A|Bowling alley or arcade? Why?
+K|Snowman or snow angel? Why?
+A|Crushed ice or cubed ice? Why?
+K|Pirate ship or castle? Why?
+A|Spring cleaning or fall cleaning? Why?
+K|Mac and cheese or grilled cheese? Why?
+A|Mountains hike or beach walk? Why?
+K|Picnic or barbecue? Why?
+A|Shower singer or car singer? Why?
+K|Dragons or unicorns? Why?
+A|Matching socks or fun socks? Why?
+K|Roller coasters or bumper cars? Why?
+A|Soup or salad? Why?
+K|Robots or dinosaurs? Why?
+A|Breakfast sandwich or breakfast burrito? Why?
+K|Bunnies or ducks? Why?
+A|Fall colors or spring blooms? Why?
+K|Kickball or dodgeball? Why?
+A|Gift cards or wrapped gifts? Why?
+K|Banana splits or sundaes? Why?
+A|Boots or sandals? Why?
+K|Ice or snow? Why?
+A|Fireworks or parades? Why?
+K|Swimming or sledding? Why?
+A|Bookstore or record store? Why?
+K|Purple or orange? Why?
+A|Steak fries or curly fries? Why?
+K|Elephant ride or camel ride? Why?
+A|Birthday cake or birthday pie? Why?
+K|Chalk drawings or finger painting? Why?
+A|Sunglasses or hat? Why?
+K|Racoons or opossums? Why?
+A|Frozen yogurt or ice cream? Why?
+K|Sleepover or campout? Why?
+A|Comfy or stylish? Why?
+K|Spiders or ants? Why?
+A|Holiday party or summer party? Why?
+K|Toy cars or toy trains? Why?
+A|Pickleball or tennis? Why?
+K|Night light or total dark? Why?
+A|Cooking at home or eating out? Why?
+K|Pizza rolls or bagel bites? Why?
+A|Group chat or one-on-one? Why?

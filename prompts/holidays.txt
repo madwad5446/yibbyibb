@@ -1,0 +1,406 @@
+K|What's a family tradition you'd never give up? Why that one?
+A|What's the best gift you've ever received? Why does it stand out?
+K|Which holiday is the most underrated? Why that one?
+K|What's your favorite holiday and why?
+A|What's a holiday tradition from your childhood you still do? Why that one?
+K|What's your favorite holiday food? Why?
+A|What's the most memorable holiday you've ever had? Why does it stand out?
+K|What's your favorite holiday decoration? Why?
+A|What's a holiday tradition you'd like to start? Why that one?
+K|What's your favorite holiday song? Why?
+A|What's the best holiday party you've been to? Why does it stand out?
+K|What's your favorite holiday movie? Why?
+A|What's a holiday you wish was a day off? Why that one?
+K|What's the best Halloween costume you've ever had? Why does it stand out?
+A|What's the best Halloween costume you've ever seen? Why does it stand out?
+K|What's your favorite Halloween candy? Why?
+A|What's your favorite Thanksgiving dish? Why?
+K|What are you thankful for this year? Why?
+A|What's a Thanksgiving tradition in your family? Why that one?
+K|What's your favorite Christmas or winter holiday tradition? Why?
+A|What's the best holiday gift you've ever given? Why does it stand out?
+K|What would you ask Santa for this year? Why?
+A|Real tree or artificial tree? Why?
+K|What's your favorite holiday cookie? Why?
+A|What's a holiday recipe that's been in your family forever? Why that one?
+K|What's your favorite thing about New Year's Eve? Why?
+A|What's a New Year's resolution you actually kept? Why that one?
+K|What's your favorite thing about the Fourth of July? Why?
+A|What's the best fireworks show you've seen? Why does it stand out?
+K|What's your favorite thing about Valentine's Day? Why?
+A|What's the best Valentine's Day gift idea? Why?
+K|What's your favorite thing about Easter or spring holidays? Why?
+A|What's a spring holiday tradition you love? Why that one?
+K|What's your favorite thing about your birthday? Why?
+A|What's the best birthday you've ever had? Why does it stand out?
+K|What would be the best birthday party ever? Why?
+A|What's a birthday tradition you love? Why that one?
+K|What's your favorite thing about Mother's Day or Father's Day? Why?
+A|What's the best Mother's Day or Father's Day you remember? Why?
+K|What's your favorite thing about Labor Day weekend? Why?
+A|What's your favorite Memorial Day tradition? Why?
+K|What's your favorite thing about St. Patrick's Day? Why?
+A|What's a fun St. Patrick's Day tradition? Why that one?
+K|What's your favorite holiday to decorate for? Why?
+A|When do you start decorating for the holidays? Why?
+K|What's your favorite holiday treat to bake? Why?
+A|What's a holiday dish you could skip? Why that one?
+K|What's the funniest holiday memory you have? Why does it stand out?
+A|What's the funniest holiday mishap in your family? Why?
+K|What's your favorite thing about snow on a holiday? Why?
+A|What's the best holiday trip you've taken? Why does it stand out?
+K|What's your favorite holiday game? Why?
+A|What's a holiday game your family plays? Why that one?
+K|What would you do on a made-up holiday?
+A|What's a holiday you'd invent? Why that one?
+K|What's your favorite thing about holiday lights? Why?
+A|What's the best holiday light display you've seen? Why does it stand out?
+K|What's your favorite holiday breakfast? Why?
+A|What's a holiday breakfast tradition you love? Why that one?
+K|What's your favorite holiday outfit? Why?
+A|What's the best ugly holiday sweater you've seen? Why does it stand out?
+K|What's the best holiday present you got as a kid? Why does it stand out?
+A|What's a gift you received that you still use? Why that one?
+K|What's your favorite thing to make for a holiday? Why?
+A|What's a homemade gift you've given? Why?
+K|What's your favorite holiday story?
+A|What's a holiday story your family loves to tell?
+K|What's your favorite holiday smell? Why?
+A|What's a holiday scent that brings back memories? Why that one?
+K|What's your favorite holiday color? Why?
+A|What's a holiday color scheme you love? Why that one?
+K|What's your favorite thing about Halloween night? Why?
+A|What's the best neighborhood for trick-or-treating? Why?
+K|What's your favorite pumpkin to carve? Why?
+A|What's the best pumpkin carving you've done? Why does it stand out?
+K|What's your favorite fall festival activity? Why?
+A|What's the best fall festival you've been to? Why does it stand out?
+K|What's your favorite thing about Thanksgiving Day? Why?
+A|What's the best Thanksgiving you remember? Why?
+K|What's your favorite pie at Thanksgiving? Why?
+A|What's the best Thanksgiving leftover? Why?
+K|What would you do on a snow day during the holidays?
+A|What's a holiday movie you watch every year? Why that one?
+K|What's your favorite winter holiday treat? Why?
+A|What's a holiday drink you look forward to? Why that one?
+K|What would you put on the perfect holiday cookie? Why?
+A|What's the best holiday cookie exchange idea? Why?
+K|What's your favorite thing about winter break? Why?
+A|What's your favorite way to spend the week between holidays? Why?
+K|What would you name a reindeer? Why that name?
+A|What would you name a holiday elf? Why that name?
+K|What would you build in the snow on a holiday? Why?
+A|What's a winter holiday activity you love outdoors? Why that one?
+K|What's your favorite holiday ornament? Why?
+A|What's an ornament with a special story?
+K|What's your favorite thing about Hanukkah, Christmas, Kwanzaa or another winter holiday you celebrate? Why?
+A|What's a holiday tradition from another culture you love? Why that one?
+K|What would you do on a holiday at the beach?
+A|What's a holiday you've spent somewhere unusual? Why?
+K|What's your favorite New Year's Day food? Why?
+A|What's a New Year's Day tradition in your family? Why that one?
+K|What's your favorite thing about counting down to midnight? Why?
+A|What's the best New Year's Eve party you've been to? Why does it stand out?
+K|What would your holiday card picture look like?
+A|What's the funniest holiday card you've received? Why does it stand out?
+K|What would you put in a holiday stocking? Why?
+A|What's the best stocking stuffer? Why?
+K|What's the best part of opening presents? Why?
+A|Do you open gifts on Christmas Eve or Christmas morning? Why?
+K|What's your favorite holiday parade? Why?
+A|What's the best holiday parade you've watched? Why does it stand out?
+K|What would you put on your own parade float? Why?
+A|What would your holiday float look like?
+K|What's your favorite thing about the Fourth of July picnic? Why?
+A|What's the best Fourth of July food? Why?
+K|What's your favorite thing about summer holidays? Why?
+A|What's the best summer holiday tradition? Why?
+K|What would you do on Groundhog Day?
+A|What's an underrated holiday you love? Why that one?
+K|What would you do on Earth Day?
+A|What's a meaningful way to celebrate Earth Day? Why that one?
+K|What would you do on April Fools' Day?
+A|What's the best April Fools' prank you've seen? Why does it stand out?
+K|What's your favorite holiday to celebrate at school? Why?
+A|What's the best holiday party at work you've been to? Why does it stand out?
+K|What's your favorite holiday to celebrate with friends? Why?
+A|What's a Friendsgiving tradition you love? Why that one?
+K|What's your favorite holiday to celebrate with family? Why?
+A|What's a holiday you'd celebrate differently if you could? Why that one?
+K|What's your favorite way to give thanks? Why?
+A|What's something you're grateful for that you rarely mention? Why?
+K|What would you do on National Pizza Day?
+A|What's a silly national day you'd actually celebrate? Why that one?
+K|What would you do on National Dog Day?
+A|What's a fun way to celebrate a pet's birthday? Why that one?
+K|What would you do on National Ice Cream Day?
+A|What's a food holiday you'd invent? Why that one?
+K|What would you do on a holiday for kids?
+A|What would you do on a holiday for grown-ups?
+K|What would you name a holiday for your family? Why that name?
+A|What would a holiday for your friend group be called?
+K|What's your favorite holiday in winter? Why?
+A|What's your favorite holiday in spring? Why?
+K|What's your favorite holiday in summer? Why?
+A|What's your favorite holiday in fall? Why?
+K|What's your favorite holiday tradition at school? Why?
+A|What's your favorite holiday tradition at work? Why?
+K|What's the best holiday gift for a teacher? Why?
+A|What's the best holiday gift for a neighbor? Why?
+K|What's the best holiday gift for a grandparent? Why?
+A|What's the best holiday gift for a host? Why?
+K|What's the best holiday gift for a pet? Why?
+A|What's the best holiday gift for someone who has everything? Why?
+K|What's the best holiday gift you ever made? Why does it stand out?
+A|What's the best handmade holiday gift you've received? Why does it stand out?
+K|What's your favorite thing to do on Christmas Eve or a holiday eve? Why?
+A|What's a holiday eve tradition in your family? Why that one?
+K|What's your favorite thing to do on a holiday morning? Why?
+A|What's a holiday morning tradition you love? Why that one?
+K|What's your favorite thing to do on a holiday night? Why?
+A|What's a holiday night tradition you love? Why that one?
+K|What's the coziest holiday activity? Why?
+A|What's the most relaxing way to spend a holiday? Why?
+K|What's the most fun holiday activity? Why?
+A|What's the most chaotic holiday activity? Why?
+K|What would you do if you were a holiday elf for a day?
+A|What would you do if you ran the North Pole?
+K|What would you do if you were the Easter Bunny for a day?
+A|What would you do if you were the Tooth Fairy for a day?
+K|What would you do if you were a turkey on Thanksgiving?
+A|What would you do if you were Cupid for a day?
+K|What would you do if you were a jack-o'-lantern?
+A|What would you do if you were a snowman on a holiday?
+K|What's a holiday song you can sing all the way through? Why that one?
+A|What's a holiday song that gets stuck in your head? Why that one?
+K|What's a holiday song that makes you dance? Why that one?
+A|What's a holiday song you'd ban? Why that one?
+K|What's a holiday movie you watch with your family? Why that one?
+A|What's a holiday movie you watch alone? Why that one?
+K|What's a holiday special you love? Why that one?
+A|What's a holiday commercial you remember? Why that one?
+K|What's the best holiday treat at school? Why?
+A|What's the best holiday treat at a party? Why?
+K|What's the best holiday candy? Why?
+A|What's a holiday candy you'd retire? Why that one?
+K|What's the best holiday sweater design? Why?
+A|What's a holiday outfit you wore that you'd never wear again? Why that one?
+K|What's the best holiday hat? Why?
+A|What's the best holiday accessory? Why?
+K|What's your favorite holiday sticker or stamp? Why?
+A|What's your favorite holiday stationery? Why?
+K|What would you write in a holiday card? Why?
+A|What's the best holiday card message? Why?
+K|What would you do if it snowed on the Fourth of July?
+A|What would you do if it were warm on New Year's Eve?
+K|What would you do if holidays came twice a year?
+A|What would you do if every weekend were a holiday?
+K|What's a holiday that should be longer? Why that one?
+A|What's a holiday that should be shorter? Why that one?
+K|What's a holiday you'd add to the calendar? Why that one?
+A|What's a holiday you'd move to a different date? Why that one?
+K|What would you do on a holiday for books?
+A|What would you do on a holiday for music?
+K|What would you do on a holiday for animals?
+A|What would you do on a holiday for teachers?
+K|What would you do on a holiday for grandparents?
+A|What would you do on a holiday for neighbors?
+K|What would you do on a holiday for kindness?
+A|What would you do on a holiday for rest?
+K|What would you do on a holiday for silly hats?
+A|What would you do on a holiday for comfort food?
+K|What's your favorite holiday tradition with grandparents? Why?
+A|What's a holiday tradition you learned from a grandparent? How has it helped you?
+K|What's your favorite holiday tradition with cousins? Why?
+A|What's a holiday tradition with your extended family? Why that one?
+K|What's your favorite holiday tradition with friends? Why?
+A|What's a holiday tradition with your neighbors? Why that one?
+K|What's your favorite holiday tradition with your pet? Why?
+A|What's a holiday tradition with your pet? Why that one?
+K|What's your favorite holiday decoration you made? Why?
+A|What's a holiday decoration you made yourself? Why that one?
+K|What's your favorite holiday window to look at? Why?
+A|What's your favorite holiday store display? Why?
+K|What's your favorite holiday outdoor activity? Why?
+A|What's a holiday outdoor tradition you love? Why that one?
+K|What's your favorite holiday indoor activity? Why?
+A|What's a holiday indoor tradition you love? Why that one?
+K|What's your favorite holiday to sleep in on? Why?
+A|What's your favorite holiday to stay up late on? Why?
+K|What's your favorite holiday to wake up early for? Why?
+A|What's a holiday you always travel for? Why that one?
+K|What's your favorite holiday to spend at home? Why?
+A|What's your favorite holiday to spend away? Why?
+K|What's a holiday you'd like to celebrate in another country? Why that one?
+A|Where in the world would you spend New Year's Eve? Why?
+K|What would you do on your half-birthday?
+A|What's a milestone birthday you're looking forward to? Why?
+K|What would you do on a birthday at the zoo?
+A|What would you do on a birthday at a fancy restaurant?
+K|What would you do on a birthday at the beach?
+A|What would you do on a birthday at a cabin?
+K|What would you do on a birthday at an amusement park?
+A|What would you do on a birthday at a concert?
+K|What's the best birthday cake flavor? Why?
+A|Birthday cake or birthday pie? Why?
+K|What's the best birthday party game? Why?
+A|What's the best birthday party theme? Why?
+K|What's the best birthday present for a friend? Why?
+A|What's the best birthday present for a sibling? Why?
+K|What's the best way to celebrate a friend's birthday at school? Why?
+A|What's the best way to celebrate a coworker's birthday? Why?
+K|What's the best birthday song? Why?
+A|What's the best birthday tradition in another culture? Why?
+K|Everyone: share your favorite holiday in one word.
+A|Everyone: share a holiday memory in one sentence.
+K|Everyone: name a holiday food.
+A|Everyone: name a holiday song.
+K|Everyone: name a holiday movie.
+A|Everyone: name a holiday tradition.
+K|What would you do on Halloween if you were a ghost?
+A|What would you do on Halloween if you were a vampire?
+K|What's the best not-scary Halloween decoration? Why?
+A|What's the best scary Halloween decoration? Why?
+K|What's the best Halloween party game? Why?
+A|What's the best Halloween party snack? Why?
+K|What's the best group Halloween costume idea? Why?
+A|What's the best couples Halloween costume? Why?
+K|What's the best pet Halloween costume? Why?
+A|What's the best homemade Halloween costume? Why?
+K|What's the funniest Halloween costume idea? Why?
+A|What's the most creative Halloween costume you've seen? Why?
+K|What's the best part of trick-or-treating? Why?
+A|What's the best treat to give trick-or-treaters? Why?
+K|What's the best Thanksgiving activity besides eating? Why?
+A|What's the best Thanksgiving football memory? Why?
+K|What's the best part of Thanksgiving dinner? Why?
+A|What's the best part of Thanksgiving weekend? Why?
+K|What's the best winter holiday activity? Why?
+A|What's the best winter holiday drink? Why?
+K|What's the best part of decorating a tree or home? Why?
+A|What's the best holiday decorating disaster story?
+K|What's the best holiday treat to leave out for Santa? Why?
+A|What's the best holiday treat to leave for a mail carrier? Why?
+K|What's the best part of a holiday concert? Why?
+A|What's the best holiday concert you've attended? Why does it stand out?
+K|What's the best part of a holiday play? Why?
+A|What's the best holiday show you've seen? Why does it stand out?
+K|What's the best part of a holiday sleepover? Why?
+A|What's the best holiday get-together idea? Why?
+K|What's the best part of a Fourth of July parade? Why?
+A|What's the best Fourth of July tradition? Why?
+K|What's the best part of a Fourth of July cookout? Why?
+A|What's the best Fourth of July location? Why?
+K|What's the best part of Valentine's Day at school? Why?
+A|What's the best Valentine's Day tradition? Why?
+K|What's the best part of making Valentine's cards? Why?
+A|What's the best Valentine's card message? Why?
+K|What's the best part of an Easter egg hunt? Why?
+A|What's the best spring holiday food? Why?
+K|What's the best place to hide an egg? Why?
+A|What's the best spring holiday tradition? Why?
+K|What's the best part of St. Patrick's Day? Why?
+A|What's the best St. Patrick's Day parade? Why?
+K|What's the best part of a birthday morning? Why?
+A|What's the best birthday breakfast? Why?
+K|What's the best part of a birthday night? Why?
+A|What's the best birthday dinner? Why?
+K|What's your favorite thing to do on Thanksgiving morning? Why?
+A|What's your Thanksgiving morning routine? Why?
+K|What's your favorite thing about Black Friday or holiday shopping? Why?
+A|Black Friday shopping: fun or nightmare? Why?
+K|What's your favorite holiday store to visit? Why?
+A|What's the best holiday market you've been to? Why does it stand out?
+K|What's your favorite thing about holiday snow? Why?
+A|What's the best snowy holiday memory? Why?
+K|What's your favorite holiday hot drink? Why?
+A|What's the best holiday cocktail or mocktail? Why?
+K|What's your favorite holiday snack to share? Why?
+A|What's the best holiday appetizer? Why?
+K|What's your favorite holiday dessert? Why?
+A|What's the best holiday dessert someone else makes? Why?
+K|What's your favorite holiday side dish? Why?
+A|What's the best holiday side dish? Why?
+K|What's your favorite holiday main dish? Why?
+A|What's the best holiday main dish? Why?
+K|What would your perfect holiday look like?
+A|What would make this year's holidays perfect? Why?
+K|What's a holiday you'd celebrate on the moon? Why that one?
+A|What's a holiday tradition you'd bring to space? Why that one?
+K|What's a holiday you'd celebrate under the sea? Why that one?
+A|What's a holiday you'd celebrate on a cruise? Why that one?
+K|What's the best present you could give for free? Why?
+A|What's the best experience gift you've given or received? Why does it stand out?
+K|What's a holiday you'd like to learn more about? Why that one?
+A|What's a holiday from your heritage you love? Why that one?
+K|What's a holiday you celebrate that others might not? Why that one?
+A|What's a unique holiday your family celebrates? Why that one?
+K|What's the best holiday tradition at your school? Why?
+A|What's the best holiday tradition in your town? Why?
+K|What's the best holiday tradition in your neighborhood? Why?
+A|What's the best holiday tradition at your church or community? Why?
+K|What's the best holiday tradition with your best friend? Why?
+A|What's the best holiday tradition with your partner? Why?
+K|What's a holiday tradition you'd like to try? Why that one?
+A|What's a holiday tradition you'd like to stop? Why that one?
+K|What's the best holiday surprise? Why?
+A|What's the best holiday surprise you've pulled off? Why does it stand out?
+K|What's your favorite holiday memory with a pet? Why?
+A|What's the funniest pet holiday moment? Why?
+K|What's your favorite holiday memory with grandparents? Why?
+A|What's your favorite holiday memory from childhood? Why?
+K|What's your favorite holiday memory from last year? Why?
+A|What's the most recent holiday memory you love? Why?
+K|What's the best thing about the last day before a holiday break? Why?
+A|What's the best thing about the first day back after a holiday? Why?
+K|What's the best holiday sound? Why?
+A|What's the most annoying holiday sound? Why?
+K|What's the best holiday sight? Why?
+A|What's the most beautiful holiday sight? Why?
+K|What's the best holiday feeling? Why?
+A|What's your favorite holiday feeling? Why?
+K|What's your favorite holiday tradition with snow? Why?
+A|What's a holiday tradition you've kept since moving out? Why?
+K|What would a holiday for dinosaurs be called?
+A|What's the funniest holiday gift you've ever opened? Why does it stand out?
+K|What's the best present to give a snowman? Why?
+A|What's the most thoughtful holiday gift you've received? Why?
+K|What's your favorite thing about Halloween parties at school? Why?
+A|What's the best Halloween party you've thrown or attended? Why does it stand out?
+K|What's the best part of carving a pumpkin? Why?
+A|What's the best way to roast pumpkin seeds? Why?
+K|What's your favorite Fourth of July snack? Why?
+A|What's the best spot to watch fireworks in your town? Why?
+K|What's the best thing about New Year's Day? Why?
+A|What's a New Year's goal you're thinking about? Why?
+K|What's your favorite holiday to dress up for? Why?
+A|What's a holiday you always dress up for? Why that one?
+K|What's your favorite winter holiday craft? Why?
+A|What's a holiday craft tradition you love? Why that one?
+K|What's the best part of a holiday road trip? Why?
+A|What's the longest you've traveled for a holiday? Why does it stand out?
+K|What would you give a reindeer for a present? Why?
+A|What's a gift you'd give to your younger self? Why that one?
+K|What's your favorite holiday tradition with music? Why?
+A|What's a holiday playlist must-have? Why that one?
+K|What's your favorite holiday tradition with food? Why?
+A|What's a holiday food you only eat once a year? Why that one?
+K|What's your favorite way to help others on a holiday? Why?
+A|What's a holiday tradition of giving back you love? Why that one?
+K|What's your favorite holiday tradition at grandma's house? Why?
+A|Who hosts the holidays in your family? Why?
+K|What's your favorite holiday board game? Why?
+A|What's the most heated holiday board game you've played? Why?
+K|What's the best holiday you've had in the snow? Why does it stand out?
+A|What's the best holiday you've had somewhere warm? Why does it stand out?
+K|What's your favorite holiday cartoon character? Why?
+A|What's a holiday character you find creepy? Why that one?
+K|What would you do on a holiday for pizza?
+A|What would you do on a holiday for naps?
+K|What's the best holiday tradition with candles? Why?
+A|What's a holiday tradition with candles or lights you love? Why that one?
+K|What's the best way to wrap a present? Why?
+A|Are you a gift wrapper or a gift bag person? Why?
+K|What's the funniest gift wrapping you've seen? Why does it stand out?
+A|What's the most creative gift wrapping you've seen? Why?
+K|What's your favorite holiday pajamas? Why?

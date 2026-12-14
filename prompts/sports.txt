@@ -1,0 +1,409 @@
+A|What's the greatest sports moment you've seen live? Why does it stand out?
+K|If you could go pro in any sport, which would it be? Why?
+A|What's a sport that should be in the Olympics but isn't? Why that one?
+K|What's your favorite sport to play? Why?
+A|What's your favorite team and why?
+K|What's your favorite sport to watch? Why?
+A|Who's the greatest athlete of all time? Why?
+K|If you could make up a new sport, how would it work?
+A|What's the best sports movie ever? Why?
+K|What's the best position to play in your favorite sport? Why?
+A|What's your favorite stadium or arena? Why?
+K|Who's your favorite athlete? Why?
+A|What's the best game you've ever attended? Why does it stand out?
+K|What's the hardest sport to play? Why?
+A|What's a sports rule you'd change? Why that one?
+K|What's the most fun sport to play with friends? Why?
+A|What's your favorite sports memory as a kid? Why?
+K|What sport would a dog be best at? Why?
+A|What's the best sports rivalry? Why?
+K|What sport would a cat be best at? Why?
+A|What's a sport you've always wanted to try? Why?
+K|What's your favorite Olympic sport? Why?
+A|What's the best Super Bowl you remember? Why?
+K|What's the best sport to play in the snow? Why?
+A|What's the best World Series you remember? Why?
+K|What's the best sport to play in the water? Why?
+A|What's the greatest comeback you've ever seen? Why does it stand out?
+K|What's the coolest trophy you've seen? Why does it stand out?
+A|What's your favorite sports tradition? Why?
+K|What would your team mascot be?
+A|What's the best mascot in sports? Why?
+K|What would your team name be? Why that name?
+A|What's your favorite tailgate food? Why?
+K|What's the best part of going to a game? Why?
+A|What's the best sports nickname ever? Why?
+K|What's your favorite thing to eat at a ballgame? Why?
+A|What's a sport you'd be terrible at? Why that one?
+K|What's a sport you're really good at? Why?
+A|What's a sport you'd be surprisingly good at? Why that one?
+K|If you could play on any team, which would it be? Why?
+A|What's the best sports play you've ever seen? Why does it stand out?
+K|What's your favorite sport to play at recess? Why?
+A|What sport do you think is the most exciting to watch? Why?
+K|What's the best sport for a rainy day? Why?
+A|What sport do you think requires the most skill? Why?
+K|What's your favorite ball to play with? Why?
+A|Which sport has the best fans? Why that one?
+K|What's the funniest thing you've seen at a game? Why does it stand out?
+A|What's the best sports broadcast moment you remember? Why?
+K|What would you name your bowling team? Why that name?
+A|What's your favorite sports announcer? Why?
+K|What's your favorite thing about playing on a team? Why?
+A|What's the best Olympic moment you remember? Why?
+K|What's the best sport for a family to play together? Why?
+A|What's your favorite pro team's best season? Why?
+K|What's the best sport to play at the beach? Why?
+A|What's a sport you watched growing up? Why that one?
+K|What's the best sport to play at a picnic? Why?
+A|What's a sports jersey you'd love to own? Why that one?
+K|What's the best sport to play in the backyard? Why?
+A|What's a sports autograph you'd love to have? Why that one?
+K|What sport would you play on the moon? Why?
+A|What's the most iconic sports photo? Why?
+K|What sport would you play underwater? Why?
+A|What's your favorite sports bar? Why?
+K|What sport would a dinosaur be good at? Why?
+A|What's your go-to game day outfit? Why?
+K|What sport would an elephant be good at? Why?
+A|What's your go-to game day snack? Why?
+K|What's the hardest trick you can do? Why?
+A|What's your favorite sports video game? Why?
+K|What's your favorite playground game that's like a sport? Why?
+A|What's a sport you think is boring but you still watch? Why that one?
+K|What's the best sport for being fast? Why?
+A|What's a sport you played in school? Why that one?
+K|What's the best sport for being strong? Why?
+A|What's a sport you'd coach? Why that one?
+K|What's the best sport for being smart? Why?
+A|What's the best coach of all time? Why?
+K|What would be your victory dance? Why?
+A|What's the best touchdown or goal celebration? Why?
+K|What's your favorite thing to do at a pool? Why?
+A|What's a sports superstition you have? Why?
+K|What's your favorite winter sport? Why?
+A|What's your favorite fantasy sports memory? Why?
+K|What's your favorite summer sport? Why?
+A|What's the best sports documentary? Why?
+K|What's a sport you'd invent with animals? Why that one?
+A|What's the best halftime show you remember? Why?
+K|What's the best race you've ever run? Why does it stand out?
+A|What's the most memorable home run you've seen? Why does it stand out?
+K|What's your favorite thing about the Olympics? Why?
+A|What's the best way to spend a Sunday during football season? Why?
+K|What sport would you want to be the best in the world at? Why?
+A|What's your favorite Packers memory? Why?
+K|What's your favorite sport with a net? Why?
+A|What's your favorite Brewers memory? Why?
+K|What's your favorite sport with a bat? Why?
+A|What's your favorite Bucks memory? Why?
+K|What's your favorite sport with a stick? Why?
+A|What's your favorite Badgers memory? Why?
+K|What's your favorite sport with a racket? Why?
+A|What's your favorite college team? Why?
+K|What's your favorite sport with a goal? Why?
+A|What's the best college sports tradition? Why?
+K|What's the best game to play at a party? Why?
+A|What's the most intense game you've ever watched? Why?
+K|What's the coolest stadium you've seen on TV? Why does it stand out?
+A|What's the best stadium food you've had? Why does it stand out?
+K|Would you rather be a pitcher or a quarterback? Why?
+A|Would you rather win a championship or an MVP award? Why?
+K|Would you rather play basketball or soccer? Why?
+A|Would you rather go to the Super Bowl or the World Series? Why?
+K|Would you rather swim or run? Why?
+A|Would you rather coach or play? Why?
+K|Would you rather ski or snowboard? Why?
+A|Would you rather have courtside seats or a skybox? Why?
+K|Would you rather play hockey or baseball? Why?
+A|Would you rather meet your favorite athlete or attend their championship game? Why?
+K|What sport would you play with a giant ball? Why?
+A|What sport would you add to the Winter Olympics? Why?
+K|What sport would you play with a tiny ball? Why?
+A|What sport would you add to the Summer Olympics? Why?
+K|What's the best part of being on a team? Why?
+A|What's the best thing you've learned from playing sports? How has it helped you?
+K|What's your favorite warmup exercise? Why?
+A|What's the best sports quote you know? Why?
+K|What sport do you think is the most fun to learn? Why?
+A|What's a sport that's harder than it looks? Why that one?
+K|What sport do you think is the easiest to learn? Why?
+A|What's a sport that's easier than it looks? Why that one?
+K|What's your favorite kind of race? Why?
+A|What's the most memorable marathon or race story you know?
+K|What's the best sport to play in a gym? Why?
+A|What's the best sports town in America? Why?
+K|What's the best sport to play in a park? Why?
+A|What's the most passionate fan base you've seen? Why?
+K|What would you do if you scored the winning goal?
+A|What's the best walk-off moment you remember? Why?
+K|What would you do if you won a gold medal?
+A|What's the biggest upset you've ever seen? Why does it stand out?
+K|What's the best thing to yell at a game? Why?
+A|What's the best chant you've heard at a game? Why does it stand out?
+K|What's a funny name for a sports team? Why that one?
+A|What's a team name that should be changed? Why that one?
+K|What's the best uniform color? Why?
+A|What's the best uniform in sports? Why?
+K|What's your favorite sport for kids? Why?
+A|What's a sport you'd like your kids or nieces and nephews to play? Why that one?
+K|What's the best game of catch you ever played? Why does it stand out?
+A|What's the best pickup game you've ever played? Why does it stand out?
+K|What's your favorite outdoor game? Why?
+A|What's the best backyard game: cornhole, horseshoes or bocce? Why?
+K|What's your favorite sport with a frisbee? Why?
+A|What's the best yard game for a cookout? Why?
+K|What's the most fun way to exercise? Why?
+A|What's your favorite way to stay active? Why?
+K|Who is the fastest person you know? Why?
+A|Who's the most competitive person you know? Why?
+K|What's the coolest skateboard trick? Why?
+A|What's the most impressive athletic feat you've seen? Why?
+K|What's the coolest bike trick? Why?
+A|What's a record you think will never be broken? Why that one?
+K|What's the most fun sport to play in a pool? Why?
+A|What's a sport you'd love to see in person? Why that one?
+K|What's the most fun sport to play on ice? Why?
+A|What's a sports event you'd love to attend once? Why that one?
+K|What's the most fun sport to play on grass? Why?
+A|What's the best sports road trip you've taken? Why does it stand out?
+K|What's the most fun sport to play on sand? Why?
+A|What's the best sports bar food? Why?
+K|What's a sport you'd play with your pet? Why that one?
+A|What's the best sports-themed restaurant? Why?
+K|What sport would you play in space? Why?
+A|What's a sport you think robots will be better at than people? Why that one?
+K|What's your favorite sport to play in the dark with glow sticks? Why?
+A|What's a sport you'd love to try at least once, like curling or fencing? Why that one?
+K|What sport would be the most fun on a trampoline? Why?
+A|What's a sport you think is underrated? Why that one?
+K|What's your favorite sport that uses a hoop? Why?
+A|What's a sport you think is overrated? Why that one?
+K|What's your favorite sport to play in a tournament? Why?
+A|What's the best tournament format in sports? Why?
+K|What's your favorite game to play at a carnival? Why?
+A|What's the best sports trophy? Why?
+K|What's a trophy you'd love to win? Why that one?
+A|What's the most memorable trophy you've won? Why does it stand out?
+K|What would you name your soccer team? Why that name?
+A|What's the best team you've ever played on? Why does it stand out?
+K|What would you name your basketball team? Why that name?
+A|What's the best rec league story you have?
+K|What would you name your baseball team? Why that name?
+A|What's the best softball league name you've heard? Why does it stand out?
+K|What's the most fun sport to play with family? Why?
+A|What's the most heated family game you've played? Why?
+K|What's the coolest thing an athlete can do? Why?
+A|What's the best athletic play by an underdog? Why?
+K|What's your favorite sport to watch at the Olympics? Why?
+A|What's the most dramatic Olympic event? Why?
+K|What's the fastest animal you'd race? Why?
+A|What's the funniest sports blooper you remember? Why?
+K|What's the most fun sport to watch on TV? Why?
+A|What's a game you'd watch again if you could? Why that one?
+K|What's the best part of a baseball game? Why?
+A|What's the best part of a football game? Why?
+K|What's the best part of a basketball game? Why?
+A|What's the best part of a hockey game? Why?
+K|What's the best part of a soccer game? Why?
+A|What's the best part of a golf tournament? Why?
+K|What's the most fun mini golf course you've played? Why does it stand out?
+A|What's the most fun round of golf you've played? Why does it stand out?
+K|What's the best sport to play on a sunny day? Why?
+A|What's the best sport to watch on a cold day? Why?
+K|What's a sport you'd play every day if you could? Why that one?
+A|What's a sport you'd give up first? Why that one?
+K|What's your favorite sport that uses a puck? Why?
+A|What's the best fight song? Why?
+K|What's your favorite sport that uses a shuttlecock or birdie? Why?
+A|What's the best stadium organ song? Why?
+K|What's your favorite game to play in a gym class? Why?
+A|What was your favorite gym class activity? Why?
+K|What's the best part of sports day or field day? Why?
+A|What's the best field day event? Why?
+K|What's the most fun relay race? Why?
+A|What's the best relay race you've seen? Why does it stand out?
+K|What's the best obstacle course you've done? Why does it stand out?
+A|What's the hardest workout you've ever done? Why does it stand out?
+K|What would be on the perfect obstacle course? Why?
+A|What's a sport you'd love to see on a TV game show? Why that one?
+K|What's a funny way to play tag? Why that one?
+A|What's a funny version of a sport you've played? Why?
+K|What's the best sport to play with water balloons? Why?
+A|What's a sport you'd want to see with funny rules? Why that one?
+K|What's your favorite kind of bike? Why?
+A|What's the best biking trail you've ridden? Why does it stand out?
+K|What's your favorite kind of ball? Why?
+A|What's the best ballpark you've visited? Why does it stand out?
+K|What's your favorite kind of race car? Why?
+A|What's the most exciting car race you've seen? Why?
+K|What's your favorite kind of skate? Why?
+A|What's the best ice rink you've skated on? Why does it stand out?
+K|What sport would you like to try next? Why?
+A|What's a sport you picked up as an adult? Why that one?
+K|What's a sport that makes you laugh? Why that one?
+A|What's a sport that stresses you out to watch? Why that one?
+K|What's a sport that makes you tired just watching? Why that one?
+A|What's a sport you'd play for money? Why that one?
+K|What would you do as a team captain?
+A|What's the best captain in sports history? Why?
+K|What's your favorite sport for making friends? Why?
+A|What's a sport that brought you closer to someone? Why that one?
+K|What's the best sport to play in the fall? Why?
+A|What's your favorite fall sports tradition? Why?
+K|What's the best sport to play in the spring? Why?
+A|What's your favorite spring sports tradition? Why?
+K|What's the best sport to do in a group? Why?
+A|What's the most fun group workout? Why?
+K|What's the best sport to do alone? Why?
+A|What's a solo sport you love? Why that one?
+K|Everyone: show your best victory pose.
+A|Everyone: name a team for each letter of your initials.
+K|Everyone: name a sport that uses a ball.
+A|Everyone: name a famous athlete in five seconds.
+K|Everyone: act out a sport and let others guess.
+A|Everyone: name a stadium you've been to.
+K|Everyone: name a sport that's in the Winter Olympics.
+A|Everyone: name a team from your state.
+K|What sport would superheroes play? Why?
+A|What superhero would be the best at football? Why?
+K|What sport would robots play? Why?
+A|What sport would be the most fun with superpowers? Why?
+K|What sport would you play in a castle? Why?
+A|What sport would be the funniest to watch in slow motion? Why?
+K|What's your favorite fishing memory? Why?
+A|What's the biggest fish you've caught? Why does it stand out?
+K|What's your favorite hunting or nature walk memory? Why?
+A|What's your favorite outdoor sport in Wisconsin? Why?
+K|What's the best sledding hill you know? Why?
+A|What's the best ice fishing story you have?
+K|What's your favorite sport to play in winter in the Midwest? Why?
+A|What's the best snowmobile trail or ride you've had? Why does it stand out?
+K|What's the most fun way to play in the snow? Why?
+A|What's the coldest game you've ever attended? Why?
+K|What's the hottest day you've ever played outside? Why?
+A|What's the most extreme weather game you've seen? Why?
+K|What sport is the most fun in the rain? Why?
+A|What's the best game played in a snowstorm? Why?
+K|Who taught you your favorite sport? How has it helped you?
+A|Who's the best coach you ever had? Why does it stand out?
+K|What's the best tip you've learned for your sport? How has it helped you?
+A|What's the best advice a coach ever gave you? Why does it stand out?
+K|What's your favorite sports gear? Why?
+A|What's a piece of sports gear you'd love to have? Why that one?
+K|What's your favorite kind of sneaker for sports? Why?
+A|What's the best sports-themed gift you've gotten? Why does it stand out?
+K|What sport do you think your teacher would be best at? Why?
+A|What sport do you think your boss would be best at? Why?
+K|What's the funniest sports team mascot costume? Why?
+A|What mascot would win in a race? Why?
+K|What would a sports team of animals be called?
+A|What's the most fun sports promotion night you've been to? Why does it stand out?
+K|What sport would you play at a birthday party? Why?
+A|What's the best sports-themed party you've been to? Why does it stand out?
+K|What's your favorite sport to watch with family? Why?
+A|Who do you always watch games with? Why?
+K|What sport would be the hardest with your eyes closed? Why?
+A|What sport would be the hardest blindfolded? Why?
+K|What's the best sport to play with a giant inflatable ball? Why?
+A|What's the most ridiculous sport you've ever tried? Why?
+K|What's the best tag game? Why?
+A|What's the best schoolyard game you remember? Why?
+K|What's the most fun way to race? Why?
+A|What's the most fun race you've entered? Why does it stand out?
+K|What's the best sport to play in a big field? Why?
+A|What's a game you'd like to bring back from your childhood? Why that one?
+K|What's the best sport to play with a group of ten? Why?
+A|What's the best sport for a work outing? Why?
+K|What's your favorite sport to watch outside? Why?
+A|What's your favorite team's best player ever? Why?
+K|What would be the best sports day ever? Why?
+A|What's your dream sports weekend? Why?
+K|What sport would you play on a cloud? Why?
+A|What sport would be the most fun on the moon? Why?
+K|What would your basketball shoes look like?
+A|What's the best signature sneaker ever? Why?
+K|What's your favorite sport to play at the gym? Why?
+A|What's your favorite piece of gym equipment? Why?
+K|What's the most fun sport to do with a friend? Why?
+A|What's the most fun sport for a date? Why?
+K|What sport would you play in a snow globe? Why?
+A|What's the best sports ritual before a big game? Why?
+K|What sport do you want to get better at? Why?
+A|What sport have you improved the most at? Why?
+K|What's the coolest jump in sports? Why?
+A|What's the most amazing catch you've ever seen? Why?
+K|What's the coolest kick in sports? Why?
+A|What's the most amazing shot you've ever seen? Why?
+K|What's the coolest throw in sports? Why?
+A|What's the most amazing save you've ever seen? Why?
+K|What's a sport you'd play in a superhero costume? Why that one?
+A|What's the best sports costume or face paint you've seen? Why does it stand out?
+K|What sport would you play if you were a giant? Why?
+A|What sport would be most fun if everyone were tiny? Why?
+K|What's your favorite sport with a helmet? Why?
+A|What's the hardest-hitting sport? Why?
+K|What's your favorite sport with a glove? Why?
+A|What's the most graceful sport? Why?
+K|What's your favorite sport with a board? Why?
+A|What's the most dangerous sport you'd try? Why?
+K|What sport would you want to be in a movie about? Why?
+A|What athlete's story would make the best movie?
+K|What would your sports trading card say about you?
+A|What's the most valuable sports card you know of? Why?
+K|What's your favorite sport to play in the street or driveway? Why?
+A|What's the best game you've ever played in? Why does it stand out?
+K|What's the most fun way to throw a ball? Why?
+A|What's the best play you've ever made in a game? Why does it stand out?
+K|What sport would you play with your grandparents? Why?
+A|What's the best sports road trip you'd like to take? Why?
+K|What would you name a sport you invented? Why that name?
+A|What's a sport you'd like to see in high schools? Why that one?
+K|What's the best sport to play on a playground? Why?
+A|What's a pro team you'd love to own? Why that one?
+K|What's your favorite sport to play at a family reunion? Why?
+A|What's a sports moment that made you cry happy tears? Why that one?
+K|What's the most fun way to do a cartwheel? Why?
+A|What's the funniest thing you've seen at a kid's sports game? Why does it stand out?
+K|What's the funniest way to run? Why?
+A|What's a funny sports fail you've had yourself? Why?
+K|What sport would you play in a giant hamster ball? Why?
+A|What's a sport you'd love to see played in zero gravity? Why that one?
+K|What's the best place to play catch? Why?
+A|What's the best place to watch a game with friends? Why?
+K|What's the most fun thing about winning? Why?
+A|What's the best way to handle losing? Why?
+K|What's your favorite sport that uses a rope? Why?
+A|What's the most underrated position in any sport? Why?
+K|What would you name a team of puppies? Why that name?
+A|What would you name a team of your coworkers? Why that name?
+K|What's your favorite way to cheer for a team? Why?
+A|What's the loudest crowd you've ever been part of? Why does it stand out?
+K|What would you do as a sports referee for a day?
+A|What's the worst referee call you remember? Why?
+K|What's the best part about practice? Why?
+A|What's the best practice drill you've done? Why does it stand out?
+K|What's a sport you'd play in pajamas? Why that one?
+A|What's a sport that would be funny in formal wear? Why that one?
+K|What's the best thing to bring to a ballgame? Why?
+A|What's the one thing you always bring to a game? Why?
+K|What's the most fun sport to do at a lake? Why?
+A|What's the best lake sport: waterskiing, tubing or wakeboarding? Why?
+K|What sport would you play on stilts? Why?
+A|What sport would be hilarious on roller skates? Why?
+K|What's the most fun sport for a snow day? Why?
+A|What's a winter sport you love to watch? Why that one?
+K|What would you do if you met your favorite athlete?
+A|What would you ask your favorite athlete? Why?
+K|What sport would you play with a balloon? Why?
+A|What's a sport you could play forever without getting bored? Why that one?
+K|What's your favorite sport that uses your feet? Why?
+A|What's a sport you'd love to be a commentator for? Why that one?
+K|What's your favorite sport that uses your hands? Why?
+A|What's a sport you'd love to play in a famous stadium? Why that one?
+K|What's a sport that's fun to play in a big group? Why that one?
+A|What's the best sports movie line? Why?
+K|What's your favorite sport for a hot summer day? Why?
+A|What's a sports memory you share with a parent? Why that one?
+K|What sport would a kangaroo play? Why?
+A|What's a sport you'd play to settle an argument? Why that one?

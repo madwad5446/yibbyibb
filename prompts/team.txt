@@ -1,0 +1,402 @@
+A|What's a work win you're proud of that nobody knows about? Why?
+K|If our team were a band, what would we be called? Why?
+K|Everyone: name one thing you'd love to learn from the person to your left.
+A|What's the best team you've ever been part of? Why does it stand out?
+A|What makes a team work well together? Why?
+K|What's your superpower on a team? Why?
+A|What's a skill you bring that people might not know about? Why that one?
+A|What's the best piece of feedback you've ever received? Why does it stand out?
+K|If our team had a mascot, what would it be? Why?
+A|What's a small thing a coworker did that made your day? Why that one?
+A|What's your favorite way to celebrate a team win? Why?
+K|If our team had a theme song, what would it be? Why?
+A|What's the best meeting you've ever been in? Why does it stand out?
+A|What's one thing that makes a meeting great? Why?
+K|If our team were a sports team, what would our name be? Why?
+A|What's a work habit you've picked up from a coworker? Why?
+A|What's the most useful thing you've learned from a teammate? How has it helped you?
+K|If our team were a pizza, what toppings would we be? Why?
+A|What's a team tradition you'd love to start? Why that one?
+A|What's the best team lunch you've had? Why does it stand out?
+K|If our team went on a field trip, where would we go? Why?
+A|What's a way we could make Mondays better? Why that one?
+A|What's a way we could make Fridays even better? Why that one?
+K|If our team had a secret handshake, what would it be? Why?
+A|What's the best team outing you've been on? Why does it stand out?
+A|What's an icebreaker you actually liked? Why that one?
+K|If our team were animals, which animal would each person be? Why?
+A|What's a skill you'd like to teach the team? Why that one?
+A|What's a skill you'd like to learn from the team? Why that one?
+K|If our team made a movie, what genre would it be? Why?
+A|What's your favorite tool that helps the team? Why?
+A|What's an app or shortcut that saves you time? Why that one?
+K|If our team had a flag, what would be on it? Why?
+A|What's the best advice you'd give a new teammate? Why?
+A|What do you wish you knew on your first day here? Why?
+K|If our team opened a restaurant, what would it serve? Why?
+A|What's the funniest thing that's happened at work?
+A|What's a work story you love retelling?
+K|If our team were a TV show, what would it be called? Why?
+A|What's a goal you'd love the team to hit this year? Why that one?
+A|What's one thing we're really good at as a team? Why?
+K|If our team built a treehouse, what would it have? Why?
+A|What's one thing we could improve as a team? Why?
+A|What's a way to make collaboration easier? Why that one?
+K|If our team were a superhero squad, what powers would we have? Why?
+A|What's your favorite way to get feedback? Why?
+A|What's your favorite way to give feedback? Why?
+K|If our team were a candy bar, what would it be called? Why?
+A|What's your preferred way to communicate: chat, email or in person? Why?
+A|What's your ideal meeting length? Why?
+K|If our team had a holiday, what would it celebrate? Why?
+A|What's your most productive time of day? Why?
+A|What's your best focus trick? Why?
+K|If our team were a board game, what would it be? Why?
+A|What's one thing that helps you do your best work? Why?
+A|What's one thing that gets in the way of your best work? Why?
+K|If our team were a vehicle, what would it be? Why?
+A|What's a career highlight you're proud of? Why?
+A|What's a role you've had that taught you the most? How has it helped you?
+K|If our team were a cereal, what would be in it? Why?
+A|What was your first job, and what did it teach you?
+A|What's a job you had that would surprise people? Why that one?
+K|If our team were a song, what would the chorus be? Why?
+A|What's a hobby that helps you at work? Why that one?
+A|What's a hobby nobody here knows you have? Why?
+K|If our team had a mission statement in five words, what would it be? Why?
+A|What's a strength of the person to your right? Why that one?
+A|What's a strength of the person to your left? Why that one?
+K|Everyone: share one word that describes this team.
+A|Everyone: share one thing you're looking forward to this quarter.
+K|Everyone: give a shout-out to someone here.
+A|Everyone: share a recent small win.
+K|Everyone: share your favorite snack for long days.
+A|Everyone: share your go-to work playlist genre.
+K|Everyone: share a fun fact about yourself.
+A|Everyone: share something you learned this month.
+K|Everyone: describe your week as a weather report.
+A|Everyone: describe your current project as a movie title.
+A|What's a work moment that made you laugh out loud? Why that one?
+A|What's a challenge the team overcame together? Why that one?
+A|What's the best brainstorming session you've been part of? Why does it stand out?
+A|What's an idea you've had that you'd love the team to try? Why?
+A|What's a process you'd love to simplify? Why that one?
+A|What's a meeting you'd replace with an email? Why that one?
+A|What's an email you'd replace with a quick chat? Why that one?
+A|What's the best way to onboard a new teammate? Why?
+A|What's the best way to say thank you at work? Why?
+A|What's the best way to recognize someone's effort? Why?
+A|What's a kind of recognition you appreciate most? Why that one?
+A|What's the best team-building activity you've done? Why does it stand out?
+A|What's the worst team-building activity you've done, and why was it funny?
+A|What's a perfect team offsite location? Why that one?
+A|What's a perfect team lunch spot? Why that one?
+A|What's a perfect team happy hour? Why that one?
+A|What's a perfect team volunteer day? Why that one?
+A|What's a cause you'd love the team to support? Why that one?
+A|What's a team challenge you'd love to try, like an escape room? Why that one?
+A|What's a team competition you'd win? Why that one?
+A|What's a team trivia category you'd dominate? Why that one?
+A|Who on the team would win a cooking contest? Why?
+A|Who on the team would win a talent show? Why?
+A|Who on the team would survive a zombie apocalypse? Why?
+A|Who on the team would make the best game show host? Why?
+A|Who on the team would be the best travel buddy? Why?
+A|Who on the team has the best desk setup? Why?
+A|Who on the team is the best at remembering birthdays? Why?
+A|Who on the team gives the best pep talks? Why?
+A|Who on the team is the calmest under pressure? Why?
+A|Who on the team always has a snack to share? Why?
+A|What's a song that would hype up the team? Why that one?
+A|What's a movie that describes our last project? Why that one?
+A|What's a movie quote that sums up our team? Why that one?
+A|What's a TV workplace our team is most like? Why that one?
+A|What's a sports team our team is most like? Why that one?
+A|What's a band our team is most like? Why that one?
+A|What's a kitchen appliance our team is most like? Why that one?
+A|What's a car our team is most like? Why that one?
+A|What's an animal our team is most like? Why that one?
+A|What's a season our team is most like? Why that one?
+A|What's one thing you'd love more of at work? Why?
+A|What's one thing you'd love less of at work? Why?
+A|What's one thing you'd change about the office if you could? Why?
+A|What's one thing you love about working remotely or in the office? Why?
+A|What's the best perk you've had at any job? Why does it stand out?
+A|What's a perk you'd love this team to have? Why that one?
+A|What's the best office snack? Why?
+A|What's the best office coffee or drink? Why?
+A|What's the best thing about our workplace? Why?
+A|What's the best thing about our customers or clients? Why?
+A|What's the most rewarding part of your role? Why?
+A|What's the most challenging part of your role? Why?
+A|What's something people misunderstand about your role? Why?
+A|What's a part of your job you'd like to share with the team? Why that one?
+A|What's a part of someone else's job you'd like to learn about? Why that one?
+A|What's a job here you'd like to shadow for a day? Why that one?
+A|What's a skill you're working on this year? Why?
+A|What's a book that helped your career? Why that one?
+A|What's a podcast that helped your career? Why that one?
+A|What's a mentor who helped you grow? Why that one?
+A|What's the best boss you've ever had, and why?
+A|What's a leadership quality you admire? Why that one?
+A|What's a lesson you learned from a mistake at work? How has it helped you?
+A|What's a time you stepped outside your comfort zone at work?
+A|What's a time a teammate had your back? Why that one?
+A|What's a time you had a teammate's back?
+A|What's a time you learned something from someone younger than you?
+A|What's a time you learned something from someone older than you?
+A|What's a time a project went better than expected? Why that one?
+A|What's a time a plan changed and it worked out? Why that one?
+A|What's a skill from outside work that helps you at work? Why that one?
+A|What's a skill from work that helps you outside of work? Why that one?
+A|What's your favorite way to recharge after a busy day? Why?
+A|What's your favorite way to start the workday? Why?
+A|What's your favorite way to end the workweek? Why?
+A|What's your favorite day of the week at work? Why?
+A|What's your favorite time of year at work? Why?
+A|What's your favorite project you've worked on here? Why?
+A|What's your favorite memory with this team? Why?
+A|What's your favorite team inside joke? Why?
+A|What's your favorite team tradition? Why?
+A|What's your favorite team meal? Why?
+K|If our team were a dessert, what would it be? Why?
+K|If our team were a color, what would it be? Why?
+K|If our team were a weather, what would it be? Why?
+K|If our team were a food truck, what would it sell? Why?
+K|If our team were a theme park ride, what would it be? Why?
+K|If our team were a holiday, what would it be? Why?
+K|If our team were a book, what would the title be? Why?
+K|If our team were a city, which would it be? Why?
+K|If our team were a game show, what would it be called? Why?
+K|If our team were a plant, what would it be? Why?
+K|If our team had a lemonade stand, what would we call it? Why?
+K|If our team built a robot, what would it do? Why?
+K|If our team had a theme day, what would it be? Why?
+K|If our team wore uniforms, what would they look like? Why?
+K|If our team had a pet, what would it be? Why?
+K|If our team had a boat, what would we name it? Why?
+K|If our team went to space, who would be the captain? Why?
+K|If our team had a cooking show, what would we cook? Why?
+K|If our team had a parade float, what would it look like? Why?
+K|If our team wrote a song, what would it be about? Why?
+A|What's a team goal that would make you proud? Why that one?
+A|What's a team milestone you'd love to celebrate? Why that one?
+A|What's a way we could have more fun at work? Why that one?
+A|What's a way we could support each other better? Why that one?
+A|What's a way we could share wins more often? Why that one?
+A|What's a way we could learn from each other more? Why that one?
+A|What's a way we could make meetings more fun? Why that one?
+A|What's a way we could welcome new teammates better? Why that one?
+A|What's a way we could give back as a team? Why that one?
+A|What's a way we could celebrate birthdays at work? Why that one?
+A|What's a question you'd love to ask the CEO? Why that one?
+A|What's a question you'd love to ask a customer? Why that one?
+A|What's a question you'd love to ask a new hire? Why that one?
+A|What's a question you'd love to ask a retiree? Why that one?
+A|What's a question you'd love to ask your younger self at work? Why that one?
+A|What's the best interview question you've asked? Why does it stand out?
+A|What's the best interview question you've been asked? Why does it stand out?
+A|What's an interview story that still makes you laugh?
+A|What's the most unusual workplace you've had? Why?
+A|What's the most unusual commute you've had? Why?
+A|What's your dream commute? Why?
+A|What's your dream office? Why?
+A|What's your dream team offsite? Why?
+A|What's your dream work trip? Why?
+A|What's your dream conference to attend? Why?
+A|What's your dream speaker to hear? Why?
+A|What's your dream project to lead? Why?
+A|What's your dream skill to master? Why?
+A|What's your dream title, just for fun? Why?
+A|What would your job title be if it were totally honest?
+A|What would your job title be in a fantasy world?
+A|What would your job title be on a pirate ship?
+A|What would your job title be in a superhero squad?
+A|What would your job title be on a spaceship?
+A|What would your job title be at a circus?
+A|What would your job title be at a theme park?
+A|What would your job title be in a medieval castle?
+A|What would your job title be in a heist movie?
+A|What would your job title be in a cooking show?
+K|Would you rather work on a team of robots or a team of dogs? Why?
+K|Would you rather have a meeting in a treehouse or on a boat? Why?
+K|Would you rather have a team lunch at a pizza place or a taco place? Why?
+A|Would you rather have a team retreat in the woods or at the beach? Why?
+A|Would you rather do an escape room or a cooking class as a team? Why?
+A|Would you rather have a four-day week or a summer of half Fridays? Why?
+A|Would you rather have a standing desk or a treadmill desk? Why?
+A|Would you rather work in silence or with music? Why?
+A|Would you rather have a quiet office or a lively one? Why?
+A|Would you rather present to a big group or write a report? Why?
+A|Would you rather brainstorm or plan? Why?
+A|Would you rather start projects or finish them? Why?
+A|Would you rather lead or support? Why?
+A|Would you rather work early or late? Why?
+A|Would you rather have long meetings or many short ones? Why?
+A|Would you rather have a mentor or be a mentor? Why?
+A|Would you rather get a bonus or extra vacation? Why?
+A|Would you rather have a great boss or great coworkers? Why?
+A|Would you rather work from home or a coffee shop? Why?
+A|Would you rather have free lunch or free coffee forever? Why?
+A|What's a fun way to start a meeting? Why that one?
+A|What's a fun way to end a meeting? Why that one?
+A|What's a fun way to celebrate a launch? Why that one?
+A|What's a fun way to celebrate a work anniversary? Why that one?
+A|What's a fun way to say goodbye to a teammate? Why that one?
+A|What's a fun way to welcome a teammate back from leave? Why that one?
+A|What's a fun way to get to know a new teammate? Why that one?
+A|What's a fun way to recognize hard work? Why that one?
+A|What's a fun way to spend a team budget? Why that one?
+A|What's a fun way to decorate the office for a holiday? Why that one?
+A|What's a team photo you love? Why that one?
+A|What's a team moment you'd put on a highlight reel? Why that one?
+A|What's a team quote that should be on the wall? Why that one?
+A|What's a team rule you'd add? Why that one?
+A|What's a team rule you'd remove? Why that one?
+A|What's a team value you care about most? Why that one?
+A|What's a team habit you appreciate? Why that one?
+A|What's a team habit you'd like to build? Why that one?
+A|What's a team success you'd love to repeat? Why that one?
+A|What's a team experiment you'd love to try? Why that one?
+A|What's something you're grateful for at work this week? Why?
+A|What's someone you're grateful for at work this month? Why?
+A|What's a compliment you'd give the whole team? Why that one?
+A|What's a compliment you've received that stuck with you? Why?
+A|What's something kind a customer said that stuck with you? Why?
+A|What's a note or message from work you've saved? Why?
+A|What's a work accomplishment from this year you're proud of? Why?
+A|What's a work accomplishment from your career you're proud of? Why?
+A|What's a personal accomplishment you'd like to share? Why that one?
+A|What's something outside work you're excited about? Why?
+K|Everyone: say one thing you appreciate about this group.
+K|Everyone: name a superhero power you bring to the team.
+K|Everyone: name a snack the team should have more of.
+K|Everyone: name a song for the team playlist.
+K|Everyone: name a place for a team field trip.
+K|Everyone: name a game the team should play.
+K|Everyone: give the team a new nickname.
+K|Everyone: describe the team in one emoji.
+K|Everyone: share a goal for next week.
+K|Everyone: share something that made you smile today.
+A|Everyone: share a tip that makes your job easier.
+A|Everyone: share a favorite shortcut or tool.
+A|Everyone: share a podcast or book recommendation.
+A|Everyone: share a local lunch spot recommendation.
+A|Everyone: share a weekend plan.
+A|Everyone: share a highlight from last week.
+A|Everyone: share a hobby in one word.
+A|Everyone: share a hidden talent.
+A|Everyone: share the best advice you've received.
+A|Everyone: share the best thing about your role.
+A|What's a meeting ritual you love? Why that one?
+A|What's a meeting habit you'd ban? Why that one?
+A|What's the best whiteboard drawing you've seen? Why does it stand out?
+A|What's the best presentation you've ever seen? Why does it stand out?
+A|What's the best slide you've ever seen? Why does it stand out?
+A|What's the best conference talk you've seen? Why does it stand out?
+A|What's the best training you've attended? Why does it stand out?
+A|What's the best workshop you've attended? Why does it stand out?
+A|What's the best team retreat you've attended? Why does it stand out?
+A|What's the best holiday party at work you've attended? Why does it stand out?
+A|What's a fun fact about our company? Why that one?
+A|What's a fun fact about our industry? Why that one?
+A|What's a fun fact about your hometown you'd share with the team? Why that one?
+A|What's a fun fact about your first job? Why that one?
+A|What's a fun fact about your family you'd share with the team? Why that one?
+A|What's a fun fact about your pet you'd share with the team? Why that one?
+A|What's a fun fact about your name? Why that one?
+A|What's a fun fact about your commute? Why that one?
+A|What's a fun fact about your desk? Why that one?
+A|What's a fun fact about your weekend? Why that one?
+A|What's something on your desk that tells a story?
+A|What's something in your bag you couldn't work without? Why?
+A|What's something on your phone that helps your workday? Why?
+A|What's something on your bucket list you'd share with the team? Why?
+A|What's something you'd love the team to try together? Why?
+A|What's something you'd love to try at work but haven't? Why?
+A|What's something you're curious about in another department? Why?
+A|What's something you'd love other departments to know about yours? Why?
+A|What's something you'd tell your first-day self? Why?
+A|What's something you'd tell your future self about this job? Why?
+A|What's a team you'd love to work with more? Why that one?
+A|What's a team that impresses you? Why that one?
+A|What's a team process that works really well? Why that one?
+A|What's a team tool you'd never give up? Why that one?
+A|What's a team ritual that keeps you connected? Why that one?
+A|What's a team joke that never gets old? Why that one?
+A|What's a team snack tradition you love? Why that one?
+A|What's a team holiday tradition you love? Why that one?
+A|What's a team celebration you'll never forget? Why that one?
+A|What's a team photo you'd frame? Why that one?
+K|If you could give the team a day off, what would we do together? Why?
+K|If you could pick the next team lunch, what would it be? Why?
+K|If you could plan a team field trip, where would we go? Why?
+K|If you could pick a team costume theme, what would it be? Why?
+K|If you could name our conference room, what would you call it? Why?
+K|If you could add one thing to our break room, what would it be? Why?
+K|If you could have any animal as an office pet, what would it be? Why?
+K|If you could make one new team rule, what would it be? Why?
+K|If you could swap desks with anyone, whose would you pick? Why?
+K|If you could have lunch with anyone on the team, who would it be? Why?
+A|What's a skill you'd trade with a teammate for a day? Why that one?
+A|What's a task you'd happily take off a teammate's plate? Why that one?
+A|What's a task you'd love someone to take off yours? Why that one?
+A|What's a part of your work that feels like play? Why that one?
+A|What's a part of your work that feels like a puzzle? Why that one?
+A|What's a part of your work that feels like art? Why that one?
+A|What's a part of your work that feels like a sport? Why that one?
+A|What's a part of your work that feels like detective work? Why that one?
+A|What's a part of your work that feels like teaching? Why that one?
+A|What's a part of your work that feels like cooking? Why that one?
+A|What's a moment you felt like a real team player? Why that one?
+A|What's a moment you felt supported by the team? Why that one?
+A|What's a moment you felt proud of the team? Why that one?
+A|What's a moment you felt inspired at work? Why that one?
+A|What's a moment you felt challenged in a good way? Why that one?
+A|What's a moment you learned something surprising at work? How has it helped you?
+A|What's a moment you laughed hardest at work? Why that one?
+A|What's a moment you'd like to relive at work? Why that one?
+A|What's a moment that changed how you work?
+A|What's a moment that made you love your job? Why that one?
+A|What's a habit that makes you a great teammate? Why that one?
+A|What's a habit you admire in a teammate? Why that one?
+A|What's a habit you'd like to borrow from a teammate? Why that one?
+A|What's a habit you'd like the whole team to adopt? Why that one?
+A|What's a habit that makes our meetings better? Why that one?
+A|What's a habit that makes our projects smoother? Why that one?
+A|What's a habit that makes our customers happier? Why that one?
+A|What's a habit that makes our workplace friendlier? Why that one?
+A|What's a habit that keeps you energized? Why that one?
+A|What's a habit that keeps you organized? Why that one?
+K|What's a fun game the team could play at lunch? Why that one?
+K|What's a fun contest the team could have? Why that one?
+K|What's a fun theme for a team potluck? Why that one?
+K|What's a fun way to decorate for a team birthday? Why that one?
+K|What's a fun challenge the team could do for a week? Why that one?
+K|What's a fun way to say good morning to the team? Why that one?
+K|What's a fun way to say good job to a teammate? Why that one?
+K|What's a fun way to end the week as a team? Why that one?
+K|What's a fun name for a team chat? Why that one?
+K|What's a fun name for a team project? Why that one?
+A|What's a small change that would make your workday better? Why that one?
+A|What's a big change you've seen at work that turned out great? Why?
+A|What's the best thing a new teammate brought to the team? Why?
+A|What's a work tradition from a past job you'd bring here? Why that one?
+A|What's the best farewell party you've been to at work? Why does it stand out?
+A|What's the funniest typo you've sent at work? Why does it stand out?
+A|What's the best out-of-office message you've seen? Why does it stand out?
+A|What's the best team name you've ever heard? Why does it stand out?
+A|What's the best desk plant for a busy office? Why?
+A|What's the best thing to keep in a desk drawer? Why?
+K|If our team were a recipe, what would be the secret ingredient? Why?
+K|If our team were a planet, what would it be like? Why?
+K|If our team had a slogan, what would it be? Why?
+K|If our team had a logo, what would it look like? Why?
+K|If our team won an award, what would it be for? Why?
+A|What's a team strength we should brag about more? Why that one?
+A|What's a project you'd love to do with someone here? Why that one?
+A|What's the most fun deadline you've hit? Why does it stand out?
+A|What's a skill someone here helped you build? Why that one?
+A|What's a quality you hope new teammates bring? Why that one?
+A|What's a fun way to celebrate the end of a big project? Why that one?
+A|What's the best team pep talk you've heard? Why does it stand out?

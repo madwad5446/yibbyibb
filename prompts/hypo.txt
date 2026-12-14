@@ -1,0 +1,403 @@
+A|If you woke up as a famous person for a day, who would you be and what would you do? Why?
+K|If you had to live in one store for a year, which one would you pick? Why?
+A|If you could add one rule everyone had to follow, what would it be? Why?
+K|If you could shrink to the size of an ant, where would you go first? Why?
+A|If you could live anywhere in the world for free, where would it be? Why?
+K|If your pet could talk, what's the first thing it would say? Why?
+A|If you could instantly master one skill, what would it be? Why?
+K|If you could have any animal's ability, which would you pick? Why?
+A|If you had a time machine for one trip, when would you go? Why?
+K|If you could make one thing in the world free forever, what would it be? Why?
+A|If you ran a restaurant, what would be on the menu? Why?
+K|If you could invent a new holiday, what would people do on it? Why?
+A|If you could have dinner with three people from history, who would they be? Why?
+K|If toys came to life at night, which of yours would be the leader? Why?
+A|If you could switch lives with someone for a week, who would it be? Why?
+K|If you could build any ride at a theme park, what would it be? Why?
+A|If you could be in any movie, which would you choose? Why?
+K|If you found a magic lamp, what would your three wishes be? Why?
+A|If you could change one thing about your town, what would it be? Why?
+K|If you could make it rain any food, what would it be? Why?
+A|If you won a million dollars today, what's the first thing you'd buy? Why?
+K|If you could be any size for a day, how big or small would you be?
+A|If you had to give a speech on any topic with no prep, what would you pick? Why?
+K|If you were a superhero, what would your costume look like? Why?
+A|If your life had a theme song, what would it be? Why?
+K|If you could live inside any video game, which one? Why?
+A|If you could be fluent in any language overnight, which would you pick? Why?
+K|If you were in charge of school lunch, what would you serve? Why?
+A|If you could start any business, what would it be? Why?
+K|If you could ride any animal to school, which would it be? Why?
+A|If you had a robot assistant, what would you have it do first? Why?
+K|If you could have a room filled with anything, what would it be? Why?
+A|If you could only eat at one restaurant for a year, which would it be? Why?
+K|If you met an alien, what would you show it first? Why?
+A|If you could relive one day of your life, which would it be? Why?
+K|If you could make one animal talk, which would it be? Why?
+A|If you could be any fictional character for a day, who would you be? Why?
+K|If you had your own island, what would you name it? Why?
+A|If you could take a year off, what would you do with it? Why?
+K|If you could be a teacher for a day, what would you teach? Why?
+A|If you could design your dream house, what's one crazy room it would have? Why?
+K|If you had a magic backpack, what would it make appear? Why?
+A|If you could have any job for a week, what would it be? Why?
+K|If you could fly anywhere, where would you go? Why?
+A|If you had to move to another country tomorrow, where would you go? Why?
+K|If you could be any color, which would you be? Why?
+A|If you were a famous chef, what would your signature dish be? Why?
+K|If you could have one superpower for one hour, what would it be? Why?
+A|If you could meet your future self, what would you ask? Why?
+K|If your shoes could take you anywhere, where would they go? Why?
+A|If you wrote a book, what would it be about? Why?
+K|If you were a wizard, what would your first spell do? Why?
+A|If you could change the ending of any movie, which one would you change? Why?
+K|If you could invent a new animal, what would it look like? Why?
+A|If you could have a lifetime supply of one thing, what would it be? Why?
+K|If you could spend a day inside a book, which book would it be? Why?
+A|If you had to live in a different decade, which one would you pick? Why?
+K|If you were a dog, what kind would you be? Why?
+A|If you could only keep five things you own, what would they be? Why?
+K|If you could swim with any sea animal, which would it be? Why?
+A|If you could know the answer to any one question, what would you ask? Why?
+K|If you had a pet dragon, what would you name it? Why?
+A|If you could be famous for anything, what would it be? Why?
+K|If you could make your bed fly, where would you go at night? Why?
+A|If you could design a new sport, how would it work?
+K|If you could make any cartoon real, which would you pick? Why?
+A|If you could be the best in the world at one thing, what would it be? Why?
+K|If you could have a slide anywhere, where would you put it? Why?
+A|If you could bring back one thing from your childhood, what would it be? Why?
+K|If you could only wear one outfit forever, what would it be? Why?
+A|If you hosted a talk show, who would your first guest be? Why?
+K|If you had a secret hideout, what would be inside? Why?
+A|If you could live in any TV show, which would you pick? Why?
+K|If you could change your name, what would you change it to? Why?
+A|If you could solve one problem in the world, which would it be? Why?
+K|If you could make a new flavor of candy, what would it be? Why?
+A|If you were president for a day, what would you do? Why?
+K|If you could be friends with any storybook character, who would it be? Why?
+A|If you could teleport anywhere for lunch today, where would you go? Why?
+K|If you found a door in your closet, where would you want it to lead? Why?
+A|If you had to perform in a talent show tonight, what would you do? Why?
+K|If you could breathe underwater, what would you explore? Why?
+A|If you could time travel to see one event, what would it be? Why?
+K|If you were a tree, what kind would you be? Why?
+A|If you could have any celebrity as your neighbor, who would it be? Why?
+K|If you could have any job when you grow up, what would it be? Why?
+A|If you could open a shop in your town, what would you sell? Why?
+K|If you could make one day last forever, which day would it be? Why?
+A|If your house had a secret passage, where would it lead? Why?
+K|If you were an ice cream flavor, which would you be? Why?
+A|If you were stranded on an island, what three things would you want? Why?
+K|If you could talk to the moon, what would you say? Why?
+A|If you could design a city, what would make it special? Why?
+K|If you could make any toy real-sized, which would it be? Why?
+A|If you could only listen to one album forever, which would it be? Why?
+K|If you could make your own planet, what would it be like? Why?
+A|If you could have any view from your window, what would it be? Why?
+K|If you could visit any planet, which would you choose? Why?
+A|If you could pick your age forever, what age would you be? Why?
+K|If you could spend a day with any animal, which one? Why?
+A|If you could make one invention disappear, what would it be? Why?
+K|If you had to eat one vegetable every day, which would you pick? Why?
+A|If you could learn the truth about one mystery, which would it be? Why?
+K|If you were in charge of bedtime, when would it be? Why?
+A|If you could have a personal theme park, what rides would it have? Why?
+K|If you could make anything out of Lego, what would it be? Why?
+A|If you could replace one meal a day with a pill, would you? Why?
+K|If you could jump really high, what would you jump over? Why?
+A|If you could only travel by one vehicle forever, which one? Why?
+K|If you could change the color of the sky, what color would it be? Why?
+A|If you could learn one instrument instantly, which would you pick? Why?
+K|If you could invent a robot, what would it do? Why?
+A|If you could attend any event in history, which would it be? Why?
+K|If animals went to school, which would be the class clown? Why?
+A|If you had an extra hour every day, how would you use it?
+K|If you could have a giant pet, what would it be? Why?
+A|If you could have anyone write your biography, who would it be? Why?
+K|If you could live in a fairy tale, which one? Why?
+A|If you could spend a day in any city, which would it be? Why?
+K|If you were invisible for a day, what would you do? Why?
+A|If you could have the voice of any singer, whose would it be? Why?
+K|If you could paint your house any way, what would it look like? Why?
+A|If you could be an expert in any subject, what would it be? Why?
+K|If you had a robot pet, what tricks would it do? Why?
+A|If you could only use three apps on your phone, which would you keep? Why?
+K|If you could be a character in a cartoon, who would you be? Why?
+A|If you could change one law, which would it be? Why?
+K|If your teddy bear came to life, what would you do together? Why?
+A|If you were a professional athlete, which sport would you play? Why?
+K|If you could make it snow anywhere, where would it be? Why?
+A|If you could have a famous chef cook you one meal, what would you ask for? Why?
+K|If you could have any animal as a friend at school, which one? Why?
+A|If you could work anywhere in the world, where would it be? Why?
+K|If you could make your own cereal, what would be in it? Why?
+A|If you could design your own car, what would it have? Why?
+K|If you could swap lives with your pet for a day, would you? Why?
+A|If you could get rid of one chore forever, which would it be? Why?
+K|If you could have a waterslide from your bedroom, where would it end? Why?
+A|If you could have a superpower that only works on Tuesdays, what would it be? Why?
+K|If you could make friends with a monster, what would it be like? Why?
+A|If you could hear one person's thoughts for a day, whose would it be? Why?
+K|If you could have a magic pet, what would it be? Why?
+A|If you could only eat one cuisine forever, which would it be? Why?
+K|If you could make one rule for your family, what would it be? Why?
+A|If you could be a contestant on any game show, which would it be? Why?
+K|If you lived in a castle, what would your room look like? Why?
+A|If you could learn anything in one night, what would it be? Why?
+K|If you could make a movie, what would it be about? Why?
+A|If you could add one feature to your phone, what would it be? Why?
+K|If you had a magic remote, what would the buttons do? Why?
+A|If you could take back one purchase, what would it be? Why?
+K|If you could live with any animal family, which would you pick? Why?
+A|If you won an award, what would you want it to be for? Why?
+K|If you could go anywhere in a hot air balloon, where would you float? Why?
+A|If you could rename your town, what would you call it? Why?
+K|If you could have a talking plant, what would it talk about? Why?
+A|If you could have any musician play at your birthday, who would it be? Why?
+K|If you could make a sandwich as tall as you, what would be in it? Why?
+A|If your pet had a job, what would it be? Why?
+K|If you had wings, how would you sleep?
+A|If you could design the perfect weekend, what would it include? Why?
+K|If you could have a superpower but only for chores, what would it be? Why?
+A|If you could be any animal for a day, which would you choose? Why?
+K|If you found a treasure chest, what would you hope is inside? Why?
+A|If you could build your dream treehouse, what would it have? Why?
+K|If you could make one food taste like candy, what would it be? Why?
+A|If you were an inventor, what would you invent first? Why?
+K|If you could make a new color, what would you call it? Why?
+A|If you could choose your own nickname, what would it be? Why?
+K|If you could have a playground anywhere, where would it be? Why?
+A|If you could only watch one movie for the rest of your life, which would it be? Why?
+K|If you could go to school anywhere, where would it be? Why?
+A|If you could have any artist paint your portrait, who would it be? Why?
+K|If you could ride a dinosaur, which one would you pick? Why?
+A|If you could be a guest star on any show, which would it be? Why?
+K|If you could have a magic pencil, what would you draw first? Why?
+A|If you could spend a day with your favorite author, what would you ask? Why?
+K|If you could turn your bedroom into anything, what would it be? Why?
+A|If you could make one meal for the whole world, what would it be? Why?
+K|If you had a pet that glows, what would it be? Why?
+A|If you could be a judge on any competition show, which would it be? Why?
+K|If you could make a holiday just for pets, what would it be called? Why?
+A|If your life were a movie, what genre would it be? Why?
+K|If you had a hat that could do magic, what would it do? Why?
+A|If you could live in a famous building, which would it be? Why?
+K|If you could grow anything in a garden, what would you grow? Why?
+A|If you could only drink one thing forever besides water, what would it be? Why?
+K|If you could be a famous explorer, where would you explore? Why?
+A|If you could know one secret about anyone, whose would it be? Why?
+K|If you had a cloud for a pet, what would you name it? Why?
+A|If you could perfectly imitate any voice, whose would it be? Why?
+K|If you had super speed, what would you do first? Why?
+A|If you could skip one part of your day, which would it be? Why?
+K|If you could make any animal glow in the dark, which would it be? Why?
+A|If you had to change careers tomorrow, what would you do? Why?
+K|If you could live in a giant bubble, where would you float? Why?
+A|If you could be a character in any book, who would you be? Why?
+K|If you could be a weather maker for a day, what weather would you make? Why?
+A|If you could only use one emoji forever, which one? Why?
+K|If you could make a new kind of dog, what would it be like? Why?
+A|If you could get a free trip anywhere tomorrow, where would you go? Why?
+K|If your toys threw you a party, what would it be like? Why?
+A|If you could have one fictional gadget, what would it be? Why?
+K|If you could make your own amusement park, what would it be called? Why?
+A|If you could have any view from your office, what would it be? Why?
+K|If you could make a statue of anyone, who would it be? Why?
+A|If you could go back and give your teenage self advice, what would you say? Why?
+K|If you could make a cookie as big as a house, what kind would it be? Why?
+A|If you could design a uniform for your job, what would it look like? Why?
+K|If you could fly like a bird, which bird would you be? Why?
+A|If you could have any house in any movie, which would it be? Why?
+K|If you lived in a zoo, which animal would be your neighbor? Why?
+A|If you could cancel one holiday, which would it be? Why?
+K|If you had a secret language, what would hello be? Why?
+A|If you could change your hometown's weather, what would you pick? Why?
+K|If you could be on any team, which would it be? Why?
+A|If you could have any band play in your backyard, who would it be? Why?
+K|If you could wake up with any new talent, what would it be? Why?
+A|If you could live in any era of fashion, which would it be? Why?
+K|If you could make a museum of anything, what would be in it? Why?
+A|If you could get paid to do your favorite hobby, what would it be? Why?
+K|If you had a robot twin, what would you make it do? Why?
+A|If you could have unlimited money for one day, what would you do? Why?
+K|If you could make a new planet in our solar system, what would it be like? Why?
+A|If you could buy any company, which would it be? Why?
+K|If you could be in the Olympics, what sport would you do? Why?
+A|If you could stay in any hotel in the world, which would it be? Why?
+K|If you could make a new board game, what would it be about? Why?
+A|If you had to teach a class tomorrow, what would it be on? Why?
+K|If you could live in a house made of anything, what would it be? Why?
+A|If you could be a backup dancer for anyone, who would it be? Why?
+K|If you had a magic wand, what's the first thing you'd fix? Why?
+A|If you could go on tour with any band, which one? Why?
+K|If you could make a song about your pet, what would it be called? Why?
+A|If you could have a famous athlete coach you, who would it be? Why?
+K|If you had a giant kite, where would you fly it? Why?
+A|If you could change one thing about the internet, what would it be? Why?
+K|If you could make friends with any bug, which one? Why?
+A|If you could only own one pair of shoes, which would it be? Why?
+K|If you could spend a day as a grown-up, what would you do? Why?
+A|If you could spend a day as a kid again, what would you do? Why?
+K|If you could eat dinner with any animal, which one? Why?
+A|If you could get front-row tickets to anything, what would it be? Why?
+K|If you could bring one dinosaur back, which one? Why?
+A|If you could have any building as your home, which would it be? Why?
+K|If you could make your own sport, what would the ball look like? Why?
+A|If you could design your own holiday menu, what would it be? Why?
+K|If you could make the ocean any flavor, what would it be? Why?
+A|If you could only use one kitchen tool, what would it be? Why?
+K|If you could be any bird, which would you be? Why?
+A|If you could hire anyone to do one thing for you, what would it be? Why?
+K|If you could make your own playground, what would it have? Why?
+A|If you could change your job title to anything, what would it be? Why?
+K|If you could be a famous scientist, what would you discover? Why?
+A|If you could live in your favorite restaurant, which would it be? Why?
+K|If you could have any storybook animal as a pet, which one? Why?
+A|If you could only read one book again, which would it be? Why?
+K|If you could have dessert first, what would you choose? Why?
+A|If you could design your own vacation island, what would it have? Why?
+K|If you could change one rule at school, what would it be? Why?
+A|If you could be a member of any famous group, which would it be? Why?
+K|If you had your own TV show, what would it be about? Why?
+A|If you could teleport but only once a day, where would you go? Why?
+K|If you could make a giant snowman, what would it look like? Why?
+A|If you could have a cameo in any film, which would it be? Why?
+K|If you could open a zoo, what animals would you have? Why?
+A|If you could make one stranger's day, what would you do? Why?
+K|If you were a pirate, what would your ship be called? Why?
+A|If you could design a new national park, where would it be? Why?
+K|If you could make a cake for anyone, who would it be for? Why?
+A|If you could hear any song live for the first time again, which would it be? Why?
+K|If you had a rocket, where would you fly? Why?
+A|If you could only cook with one spice, which would you choose? Why?
+K|If you could have a picnic anywhere, where would it be? Why?
+A|If you could learn the history of any object in your house, which one? Why?
+K|If you could be a mermaid, what would your tail look like? Why?
+A|If you could invite one celebrity to Thanksgiving, who would it be? Why?
+K|If you could make every Friday a special day, what would it be? Why?
+A|If you could time travel but only 10 years, forward or back? Why?
+K|If you could make a new fruit, what would it taste like? Why?
+A|If you had a podcast, what would it be about? Why?
+K|If you were king or queen, what would your castle have? Why?
+A|If you could have a superpower that's only a little useful, what would it be? Why?
+K|If you could have any job at the zoo, what would it be? Why?
+A|If you could only visit one continent, which would you choose? Why?
+K|If you could make a new instrument, what would it sound like? Why?
+A|If you could give everyone in the world one thing, what would it be? Why?
+K|If you could be the boss of the house for a day, what would you do? Why?
+A|If you could restore one old building, which would it be? Why?
+K|If you could make shoes that do something special, what would they do? Why?
+A|If you could have your own signature drink, what would it be? Why?
+K|If you lived on a boat, where would you sail? Why?
+A|If you could solve any mystery in your family, what would it be? Why?
+K|If you could make your own robot dog, what would it do? Why?
+A|If you could hear what your pet thinks of you, would you want to? Why?
+K|If you could have a band, what would it be called? Why?
+A|If you were a mayor for a year, what would you change first? Why?
+K|If you could be a famous animal trainer, which animal would you train? Why?
+A|If you could have any car from a movie, which would it be? Why?
+K|If you could have a pool filled with anything, what would it be? Why?
+A|If you could take a class from anyone, who would teach it? Why?
+K|If you could live in the sky, what would your home look like? Why?
+A|If you could design a new holiday tradition, what would it be? Why?
+K|If you could be a superhero's pet, which hero would you pick? Why?
+A|If you could spend a week in any national park, which one? Why?
+K|If you had a magical garden, what would grow in it? Why?
+A|If you could have any animal as your office mascot, which would it be? Why?
+K|If you could only play one game forever, which would it be? Why?
+A|If you could have a lifetime pass to any event, what would it be? Why?
+K|If you could make one toy that everyone would want, what would it be? Why?
+A|If you could live one day in someone else's shoes, whose would it be? Why?
+K|If you could make a cartoon about your family, what would it be called? Why?
+A|If you could build a time capsule for 50 years from now, what would you put in it? Why?
+K|If you could make your own ice cream shop, what would it be called? Why?
+A|If you could only travel by train for a year, where would you go? Why?
+K|If you could be the tallest person in the world, what would you do? Why?
+A|If you could get rid of one annoying sound, what would it be? Why?
+K|If you could have a giant pillow fight, who would you invite? Why?
+A|If you could choose your own last meal of the year, what would it be? Why?
+K|If you could make every day a holiday, which holiday would it be? Why?
+A|If you could have any skill from a movie character, what would it be? Why?
+K|If you could live in a snow fort, what would it have inside? Why?
+A|If you could ask any expert one question, what would you ask? Why?
+K|If you could make a statue out of food, what would it be? Why?
+A|If you could sponsor any team, which would you pick? Why?
+K|If you could be in a parade, what would your float look like? Why?
+A|If you could only keep one photo, which would it be? Why?
+K|If you could make friends with a giant, what would you do together? Why?
+A|If you could start a club, what would it be about? Why?
+K|If you could live in the jungle, what would your house be like? Why?
+A|If you could change the national anthem to any song, what would it be? Why?
+K|If you could make a holiday for your best friend, what would it be? Why?
+A|If you could live in any city for one month, which would it be? Why?
+K|If you could be an animal doctor, which animal would you help first? Why?
+A|If you could have any historical figure as a mentor, who would it be? Why?
+K|If you could make a new dance, what would it be called? Why?
+A|If you could be a professional at any hobby, what would it be? Why?
+K|If you could have a pet from the ocean, what would it be? Why?
+A|If you could design the perfect sandwich, what's on it? Why?
+K|If you could have a superpower that helps animals, what would it be? Why?
+A|If you could be a tour guide anywhere, where would it be? Why?
+K|If you could make a castle out of anything, what would it be? Why?
+A|If you could have any famous comedian narrate your day, who would it be? Why?
+K|If you could make the best birthday party ever, what would it have? Why?
+A|If you could have one meal cooked by your grandma or grandpa, what would it be? Why?
+K|If you could fly a plane, where would you take everyone? Why?
+A|If you could leave one message for the whole world to read, what would it say? Why?
+K|If you could make a new kind of shoe, what would it do? Why?
+A|If you could live in a lighthouse for a year, would you? Why?
+K|If you could make friends with the wind, what would you play? Why?
+A|If you could give one person a surprise today, who would it be? Why?
+K|If you could be a famous chef for kids, what would you cook? Why?
+A|If you could have a secret room in your house, what would it be for? Why?
+K|If you could take one animal home from the zoo, which would it be? Why?
+A|If you could rewrite one rule of any sport, what would it be? Why?
+K|If you could make a fort the size of your house, what would it have? Why?
+A|If you could invent a new kitchen gadget, what would it do? Why?
+K|If you could make any dream come true for someone else, what would it be? Why?
+A|If you could be any age for one year, what age would you pick? Why?
+K|If you could have a magic door, where would it open? Why?
+A|If you could only watch one sport forever, which would it be? Why?
+K|If you could be the star of a show, what would you do? Why?
+A|If you could get any famous person to text you back, who would it be? Why?
+K|If you could make a new kind of vehicle, what would it be like? Why?
+A|If you could only eat foods of one color, which color would you pick? Why?
+K|If you could take a trip on a rainbow, where would it go? Why?
+A|If you could have any job at a sports stadium, what would it be? Why?
+K|If you could make a new bug, what would it do? Why?
+A|If you could change one thing about the way we celebrate birthdays, what would it be? Why?
+K|If you could have dinner on a cloud, what would you eat? Why?
+A|If you could be anywhere in the world right now, where would you be? Why?
+K|If you could make one thing glow, what would it be? Why?
+A|If you could take a road trip with any three people, who would come? Why?
+K|If you could live in a pumpkin, what would it be like? Why?
+A|If you could have a cooking show, what would it be called? Why?
+K|If you could make up a new word, what would it mean? Why?
+A|If you could be given one award right now, what would it be for? Why?
+K|If you could have a pet that never grows up, what would it be? Why?
+A|If you could design a new flag for your state, what would it look like? Why?
+K|If you could make a garden that grows candy, what candy would grow? Why?
+A|If you could spend one night anywhere, where would it be? Why?
+K|If you could invent a new game for recess, what would it be? Why?
+A|If you could add a new month to the year, what would it be called? Why?
+K|If you could go anywhere with a teleporting backpack, where would you go? Why?
+A|If you could choose the soundtrack for your morning, what would it be? Why?
+K|If you could make a new kind of pizza, what would be on it? Why?
+A|If you could have a house in two places, where would they be? Why?
+K|If you could turn into a cartoon, what would you look like? Why?
+A|If you had to live without one modern convenience, which would you give up? Why?
+K|If you could make a machine that does homework, what else would it do? Why?
+A|If you could pick the next big trend, what would it be? Why?
+K|If you could be a famous racecar driver, what would your car look like? Why?
+A|If you could take a photo of anything in history, what would it be? Why?
+K|If you could be a superhero for your town, what would you protect? Why?
+A|If you could open a museum about yourself, what would be in it? Why?
+K|If you could have a pet cloud, what would it rain? Why?
+A|If you could add one room to your home, what would it be? Why?
+K|If you could ride a giant turtle, where would you go? Why?
+A|If you could get a do-over on one decision this year, what would it be? Why?
+K|If your backpack could talk, what would it complain about? Why?
+A|If you could guarantee one thing for your future, what would it be? Why?
+K|If you could make a sticker of anything, what would it be? Why?
+A|If you could design your perfect day off, what's first on the list? Why?

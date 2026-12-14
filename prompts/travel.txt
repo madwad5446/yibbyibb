@@ -1,0 +1,410 @@
+A|What's the best place you've ever been, and why?
+A|Where would you go with a free plane ticket tomorrow? Why?
+A|What's the worst travel mishap you've had that's funny now? Why does it stand out?
+K|If you could visit any country, which would it be? Why?
+A|What's the most beautiful place you've ever seen? Why does it stand out?
+K|What's the coolest place you've ever visited? Why does it stand out?
+A|What's your favorite road trip memory? Why?
+K|Would you rather visit a jungle or a desert? Why?
+A|What's a place you'd go back to in a heartbeat? Why that one?
+K|What would you pack for a trip to the moon? Why?
+A|What's your dream vacation? Why?
+K|What's the farthest you've ever traveled? Why?
+A|What's a city you'd love to live in for a year? Why that one?
+K|If you could explore anywhere on Earth, where would it be? Why?
+A|What's your favorite thing to do on vacation? Why?
+K|What's the best hotel you've ever stayed in? Why does it stand out?
+A|What's a hidden gem destination you'd recommend? Why that one?
+K|Would you rather go to the beach or the mountains on vacation? Why?
+A|What's your favorite airport and why?
+K|What's your favorite thing to see on a road trip? Why?
+A|What's the longest trip you've ever taken? Why does it stand out?
+K|If you could ride any train in the world, where would it go? Why?
+A|What's a travel experience that changed your perspective? Why that one?
+K|What's the best souvenir you ever brought home? Why does it stand out?
+A|Window seat or aisle seat, and why?
+K|What's the most fun thing you've done on vacation? Why does it stand out?
+A|What's the best local food you've had while traveling? Why does it stand out?
+K|What animal would you want to see in the wild? Why?
+A|What's your favorite national park? Why?
+K|If you could sail anywhere, where would you go? Why?
+A|What's the worst hotel you've ever stayed in? Why does it stand out?
+K|What's your favorite thing about camping? Why?
+A|What's your favorite way to travel: plane, train or car? Why?
+K|What's the best waterpark or amusement park you've been to? Why does it stand out?
+A|What's a place on your bucket list? Why that one?
+K|Would you rather go on a safari or go scuba diving? Why?
+A|What's the most adventurous thing you've done on a trip? Why does it stand out?
+K|What's the most interesting place you've slept? Why does it stand out?
+A|What's your best packing tip? Why?
+K|What country would you like to learn about? Why?
+A|What's the best day trip near where you live? Why?
+K|What's your favorite vacation snack? Why?
+A|What's a trip you planned that turned out totally different? Why that one?
+K|If you could visit a famous landmark, which would it be? Why?
+A|What's the most spontaneous trip you've taken? Why?
+K|What's your favorite thing to do on a long car ride? Why?
+A|What's the best beach you've ever been to? Why does it stand out?
+K|Would you rather visit a castle or a pyramid? Why?
+A|What's your favorite cabin or lake spot? Why?
+K|What would you want to see in Paris? Why?
+A|What's a place you visited that didn't live up to the hype? Why that one?
+K|What would you want to see in Australia? Why?
+A|What's a small town you loved visiting? Why that one?
+K|What's the tallest building you've ever been in? Why?
+A|What's your favorite travel memory with family? Why?
+K|What's the coolest boat you've been on? Why does it stand out?
+A|What's your favorite way to explore a new city? Why?
+K|If you could fly anywhere in a hot air balloon, where? Why?
+A|What's a country whose food you'd travel just to eat? Why that one?
+K|What's the best campground you've stayed at? Why does it stand out?
+A|What's the most memorable flight you've been on? Why does it stand out?
+K|What's your favorite thing to do at a hotel pool? Why?
+A|What's a place you visited that felt like home? Why that one?
+K|What's the coolest cave, canyon or waterfall you've seen? Why does it stand out?
+A|What's a tourist trap you secretly loved? Why that one?
+K|What's a state you want to visit? Why that one?
+A|What's the best road trip route you've driven? Why does it stand out?
+K|What's the best part of going on vacation? Why?
+A|What's your ideal travel companion like? Why?
+K|What's the coolest museum you've been to? Why does it stand out?
+A|What's a city that surprised you in a good way? Why that one?
+K|What would you do on a trip to Antarctica?
+A|What's your favorite thing to do on the first day of a trip? Why?
+K|Would you rather travel by submarine or by spaceship? Why?
+A|What's the best hike you've ever done? Why does it stand out?
+K|What would you want to see in Japan? Why?
+A|What's the most relaxing vacation you've had? Why?
+K|What's the biggest mountain you've seen? Why does it stand out?
+A|What's a trip you took alone? Why that one?
+K|What's your favorite rest stop treat? Why?
+A|What's the most exotic place you've visited? Why?
+K|If you could take your pet on any trip, where would you go? Why?
+A|What's your go-to travel outfit? Why?
+K|What would you want to see in Africa? Why?
+A|What's a famous place you haven't visited yet but want to? Why?
+K|What's the best fort or cabin you've stayed in? Why does it stand out?
+A|What's a vacation you'd take with your best friends? Why that one?
+K|What would you name your own travel show? Why that name?
+A|What's the most crowded place you've ever been? Why?
+K|What's your favorite thing to collect on trips? Why?
+A|What's the quietest place you've ever been? Why?
+K|What would you do on a trip to the rainforest?
+A|What's the best view you've seen from a hotel room? Why does it stand out?
+K|What would you want to see in Egypt? Why?
+A|What's a festival somewhere in the world you'd love to attend? Why that one?
+K|Would you rather visit a farm or a city? Why?
+A|What's a city you could walk around all day? Why that one?
+K|What's the best thing you've seen from a plane window? Why does it stand out?
+A|What's the best thing you've seen from a train window? Why does it stand out?
+K|What's your dream treehouse vacation like? Why?
+A|What's a cruise destination you'd love? Why that one?
+K|What would you do on an island all by yourself?
+A|What's your favorite Midwest getaway? Why?
+K|What would you want to see in Italy? Why?
+A|What's the most memorable meal you've had abroad? Why does it stand out?
+K|What's the coolest bridge you've crossed? Why does it stand out?
+A|What's the best road trip snack? Why?
+K|What would you want to see in Hawaii? Why?
+A|What's your favorite thing about traveling in winter? Why?
+K|What's your favorite thing about traveling in summer? Why?
+A|What's the most fun you've had on a ferry or boat tour? Why does it stand out?
+K|What would you want to see in Canada? Why?
+A|What's a trip you'd like to take with your parents or kids? Why that one?
+K|What's the coolest animal you saw on a trip? Why does it stand out?
+A|What's a place that's worth visiting twice? Why that one?
+K|Would you rather visit the North Pole or the South Pole? Why?
+A|What's your favorite thing about staying in a cabin? Why?
+K|What would you want to see in Mexico? Why?
+A|What's the best thing about a staycation? Why?
+K|What would you want to see in China? Why?
+A|What's the best rental house you've stayed in? Why does it stand out?
+K|If you had a magic map, where would you go first? Why?
+A|What's a place you'd love to see in every season? Why that one?
+K|What would you want to see in England? Why?
+A|What's the most memorable border crossing or customs story you have?
+K|What's your favorite kind of vacation? Why?
+A|What's a place you went as a kid that you'd love to revisit? Why that one?
+K|What would you want to see in Brazil? Why?
+A|What's a skill you learned while traveling? How has it helped you?
+K|What would you want to see in Greece? Why?
+A|What's your favorite spot for a weekend trip? Why?
+K|What's the coolest playground you've played on while traveling? Why does it stand out?
+A|What's a travel app you can't live without? Why that one?
+K|What's a place you'd like to camp? Why that one?
+A|What's your favorite ski or snow destination? Why?
+K|What would you want to see in space? Why?
+A|What's a hotel you'd stay at just for the experience? Why that one?
+K|What would you do on a trip to the desert?
+A|What's a place you'd love to see before it changes? Why that one?
+K|What would you want to see at the bottom of the ocean? Why?
+A|What's your favorite airport food? Why?
+K|What's the best place you've gone swimming? Why does it stand out?
+A|What's a road trip you'd love to take someday? Why that one?
+K|What's the best thing about traveling with family? Why?
+A|What's the best thing about traveling with friends? Why?
+K|What would you want to see in a jungle? Why?
+A|What's the best sunset you've seen on a trip? Why does it stand out?
+K|What would you want to do on a trip to New York City? Why?
+A|What's a city with the best nightlife you've seen? Why does it stand out?
+K|What's the most exciting ride you've been on during a trip? Why?
+A|What's your favorite travel ritual? Why?
+K|What would you want to do in Disney World? Why?
+A|What's your biggest travel pet peeve? Why?
+K|Would you rather travel by horse or by bike? Why?
+A|What's a place that's better than the photos? Why that one?
+K|What would you pack in a suitcase for a magic trip? Why?
+A|What's the most beautiful drive you've ever taken? Why does it stand out?
+K|What's a fun game to play on a plane? Why that one?
+A|What's your favorite thing about road trips? Why?
+K|What's your favorite vacation you remember? Why?
+A|What's a place you visited that you'd never go back to? Why that one?
+K|What's the coolest light show or fireworks you've seen on a trip? Why does it stand out?
+A|What's your favorite lake to visit? Why?
+K|If you could visit a planet, which one would it be? Why?
+A|What's your favorite thing about the Great Lakes? Why?
+K|What would you want to explore in a cave? Why?
+A|What's a famous festival you've been to? Why?
+K|What's your favorite thing to do at a campground? Why?
+A|What's a city you've visited for a sports game? Why?
+K|What would you want to see in Alaska? Why?
+A|What's the best guided tour you've taken? Why does it stand out?
+K|What would you want to see in a big city? Why?
+A|What's a trip that went perfectly? Why that one?
+K|What's your favorite way to spend a hotel morning? Why?
+A|What's a local spot you always take visitors? Why that one?
+K|What would you want to see on a farm vacation? Why?
+A|What's the best thing about traveling off-season? Why?
+K|What's your favorite thing about beaches? Why?
+A|What's the best thing about small towns on road trips? Why?
+K|If you could live on a boat, where would you sail? Why?
+A|What's your favorite state you've visited? Why?
+K|What would you want to do in Hollywood? Why?
+A|What's your favorite U.S. city? Why?
+K|What's the coolest statue you've ever seen? Why does it stand out?
+A|What's the most memorable road sign you've seen? Why does it stand out?
+K|What's the best treehouse or cabin you've seen? Why does it stand out?
+A|What's a trip you'd plan for your best friend? Why that one?
+K|What would you want to see in Ireland? Why?
+A|What's a place that made you feel tiny? Why that one?
+K|What would you want to see in Peru? Why?
+A|What's the best market you've visited while traveling? Why does it stand out?
+K|What would you want to see in Iceland? Why?
+A|What's a quirky roadside attraction you've seen? Why?
+K|What would you want to see in India? Why?
+A|What's the most memorable thing you've seen at a national park? Why does it stand out?
+K|What would you want to see in Norway? Why?
+A|What's your favorite way to relax after a long trip? Why?
+K|What would you want to see in Spain? Why?
+A|What's your favorite airline perk? Why?
+K|What would you want to see in Germany? Why?
+A|What's the best thing about traveling by train? Why?
+K|What would you want to see in Thailand? Why?
+A|What's a place you'd love to visit for the food alone? Why that one?
+K|What would you want to see in Switzerland? Why?
+A|What's a place you'd love to see during the holidays? Why that one?
+K|What would you want to see in New Zealand? Why?
+A|What's the best vacation rental you've ever found? Why does it stand out?
+K|What would you want to see in Scotland? Why?
+A|What's a destination you'd take your grandparents to? Why that one?
+K|What would you want to see in Kenya? Why?
+A|What's your favorite vacation photo? Why?
+K|What would you want to see in France? Why?
+A|What's the most memorable train ride you've taken? Why does it stand out?
+K|What would you want to see in Egypt's deserts? Why?
+A|What's the most memorable bus ride you've taken? Why does it stand out?
+K|What's the coolest map you've seen? Why does it stand out?
+A|What's a place you'd go to for a peaceful weekend? Why that one?
+K|What would you want to see on a mountain top? Why?
+A|What's a city with great architecture you'd love to see? Why that one?
+K|What's the best rest stop you've ever been to? Why does it stand out?
+A|What's a famous street you'd love to walk down? Why that one?
+K|What's your favorite thing to do in a new place? Why?
+A|What's a famous restaurant you'd travel to eat at? Why that one?
+K|If you could pick your family's next trip, where would it be? Why?
+A|What's a beach town you'd love to live in? Why that one?
+K|What would you do on a trip to the jungle?
+A|What's the most unique place you've stayed overnight? Why?
+K|What's your favorite thing about airports? Why?
+A|What's the hardest thing about traveling? Why?
+K|Would you rather visit a volcano or a glacier? Why?
+A|What's your favorite part of planning a trip? Why?
+K|What would you want to see under the sea? Why?
+A|What's the best advice you've gotten about traveling? Why does it stand out?
+K|What's the coolest thing you've seen on a nature walk? Why does it stand out?
+A|What's a place that's perfect for a honeymoon? Why that one?
+K|What's the best place to watch the stars? Why?
+A|What's a place you'd take someone on a first trip together? Why that one?
+K|What's your favorite kind of bridge or tunnel? Why?
+A|What's the best snowy place you've visited? Why does it stand out?
+K|What's your favorite place to visit near home? Why?
+A|What's a city you know by heart? Why that one?
+K|What's a place you'd love to explore with a flashlight? Why that one?
+A|What's your favorite fall foliage destination? Why?
+K|If you could take a road trip with a cartoon character, who would it be? Why?
+A|What's your favorite way to fill time on a layover? Why?
+K|What's the best thing to do at a lake? Why?
+A|What's the best boardwalk you've visited? Why does it stand out?
+K|What's a place you'd love to see a sunrise? Why that one?
+A|What's your favorite northern Wisconsin getaway? Why?
+K|What's your favorite thing to do at a cabin? Why?
+A|What's a place you went for one reason and loved for another? Why that one?
+K|What's your favorite vacation game to play? Why?
+A|What's a place that has the best people-watching? Why that one?
+K|What would you want to see in Canada's mountains? Why?
+A|What's a trip you'd take for your birthday? Why that one?
+K|What's your favorite animal you saw at an aquarium? Why?
+A|What's a famous hotel you'd love to stay in? Why that one?
+K|What would you want to see at a space center? Why?
+A|What's the most surprising thing about a place you visited? Why?
+K|What would you want to see at a castle? Why?
+A|What's the best thing about traveling with kids? Why?
+K|What would you do on a trip to the moon?
+A|What's the best thing about traveling with pets? Why?
+K|What's your favorite place to fly a kite? Why?
+A|What's a famous route you'd love to drive? Why that one?
+K|What would you want to see at a lighthouse? Why?
+A|What's a place you visited that's changed the most? Why that one?
+K|What would you want to see at a big zoo? Why?
+A|What's a travel tradition your family has? Why that one?
+K|What would you want to see on an island? Why?
+A|What's a city with the best public transportation? Why that one?
+K|What's the most fun you've had on a hotel bed? Why does it stand out?
+A|What's a city that's great for food lovers? Why that one?
+K|What would you do in a snow village?
+A|What's the most scenic flight you've taken? Why?
+K|What's your favorite thing about road trip mornings? Why?
+A|What's a trip you took that you'd plan differently now? Why that one?
+K|What's the coolest tower you've climbed? Why does it stand out?
+A|What's a place where you'd want to be stranded? Why that one?
+K|What's the best treat you've had on a trip? Why does it stand out?
+A|What's the best hostel, inn or bed and breakfast you've stayed at? Why does it stand out?
+K|What's your favorite place to watch boats? Why?
+A|What's your favorite thing about coming home from a trip? Why?
+K|What's your favorite place to watch airplanes? Why?
+A|What's the best thing about a cross-country drive? Why?
+K|What's the best trip you'd plan for your class? Why?
+A|What's a place that's perfect for a family reunion? Why that one?
+K|What would you want to see on a big farm? Why?
+A|What's a famous museum you'd love to visit? Why that one?
+K|What would you want to see in the Grand Canyon? Why?
+A|What's a famous concert venue you'd love to see a show in? Why that one?
+K|What would you want to see at Niagara Falls? Why?
+A|What's a famous stadium you'd love to visit? Why that one?
+K|What would you want to see at Yellowstone? Why?
+A|What's a place you'd go on a girls' or guys' trip? Why that one?
+K|What would you want to see at Mount Rushmore? Why?
+A|What's the best thing about traveling in the fall? Why?
+K|What would you want to see in Washington, D.C.? Why?
+A|What's a city that's perfect for a weekend? Why that one?
+K|What would you want to see in Chicago? Why?
+A|What's your favorite Door County spot? Why?
+K|What would you want to see at a famous aquarium? Why?
+A|What's a place you'd show someone visiting the Midwest? Why that one?
+K|What's your favorite place to go on a picnic? Why?
+A|What's the most memorable view from a mountain you've seen? Why does it stand out?
+K|What would you want to see in a hidden valley? Why?
+A|What's a trip you'd take if money were no object? Why that one?
+K|What's the best family trip idea you can think of? Why?
+A|What's a trip you'd take on a tight budget? Why that one?
+K|What would you want to see on a boat ride? Why?
+A|What's your favorite airline snack? Why?
+K|What would you take a picture of on vacation? Why?
+A|What's a place with the best weather? Why that one?
+K|What's your favorite thing to do in the hotel room? Why?
+A|What's a city with the best coffee shops? Why that one?
+K|What's the coolest thing in your suitcase? Why?
+A|What's your favorite souvenir shop find? Why?
+K|If you could have a vacation anywhere tomorrow, where would it be? Why?
+A|What's a country you know the most about without having visited? Why that one?
+K|What's a place you've seen in a movie you'd like to visit? Why?
+A|What's a place from a book you'd love to visit? Why that one?
+K|What's the most fun you've had in a car on a trip? Why does it stand out?
+A|What's a vacation that felt too short? Why that one?
+K|What's your favorite way to stay busy on a plane? Why?
+A|What's a vacation that felt too long? Why that one?
+K|What would you want to see in the Arctic? Why?
+A|What's your favorite place to watch a sunset? Why?
+K|What's your favorite place to go sledding? Why?
+A|What's the best place you've been for a festival or fair? Why does it stand out?
+K|What's the best fishing spot you know? Why?
+A|What's a famous bar or pub you'd like to visit? Why that one?
+K|What would you do in a city made of ice?
+A|What's a famous garden you'd love to walk through? Why that one?
+K|What would you see in a hidden city?
+A|What's your favorite vacation you've taken this decade? Why?
+A|What's the best thing you've ever eaten at a roadside stand? Why does it stand out?
+K|What's your favorite thing to see out the car window? Why?
+A|What's a town you've driven through and wanted to stop? Why?
+K|What would you bring on a trip to the jungle? Why?
+A|What's the best overnight trip you've ever taken? Why does it stand out?
+K|What's the best part of staying in a hotel? Why?
+A|What's a famous trail you'd like to hike? Why that one?
+K|What would you want to see on a trip to a big waterfall? Why?
+A|What's the best beach town in the Midwest? Why?
+K|Would you rather sleep in a tent or a cabin? Why?
+A|What's your favorite place to watch fall colors? Why?
+K|What would you want to see at a big dinosaur museum? Why?
+A|What's a trip you took that you still talk about? Why that one?
+K|What's the coolest sign you've seen on a road trip? Why does it stand out?
+A|What's a trip that taught you something about yourself? How has it helped you?
+K|What would you do first at a theme park?
+A|What's your favorite hotel breakfast? Why?
+K|What's a place you'd love to visit with your best friend? Why that one?
+A|What's a place you'd love to visit in the snow? Why that one?
+K|What would you want to see in a big forest? Why?
+A|What's the best place you've ever watched fireworks? Why does it stand out?
+K|What would you see on a boat in the ocean?
+A|What's the best vacation you've taken on a budget? Why does it stand out?
+K|What's a fun thing to do on a rainy vacation day? Why that one?
+A|What's the most charming main street you've walked? Why?
+K|What would you want to see at the top of a mountain? Why?
+A|What's the best brewery or winery you've visited? Why does it stand out?
+K|What's the coolest train station you've been in? Why does it stand out?
+A|What's a famous building you've stood in front of? Why?
+K|What's the biggest lake you've seen? Why does it stand out?
+A|What's the best trip for a long weekend? Why?
+K|What's a place you'd go to see animals? Why that one?
+A|What's your favorite hotel chain? Why?
+K|What's the best park you've visited on a trip? Why does it stand out?
+A|What's a city you'd visit for the music? Why that one?
+K|Would you rather visit a big city or a tiny village? Why?
+A|What's a city you'd visit for the art? Why that one?
+K|What would you want to see in the Netherlands? Why?
+A|What's a trip you took with coworkers? Why that one?
+K|What would you want to see in Korea? Why?
+A|What's your favorite place to rent a boat? Why?
+K|What would you want to see in Vietnam? Why?
+A|What's a trip that felt like a movie? Why that one?
+K|What would you want to see in South Africa? Why?
+A|What's a city you'd love to visit at Christmas? Why that one?
+K|What would you want to see in Costa Rica? Why?
+A|What's a place you've been that's perfect for a reunion? Why?
+K|What would you want to see in the Philippines? Why?
+A|What's the best road trip stop in Wisconsin? Why?
+K|What would you want to see in Portugal? Why?
+A|What's your favorite Up North tradition? Why?
+K|What would you want to see in Morocco? Why?
+A|What's a place you'd visit for history? Why that one?
+K|What would you want to see in Turkey? Why?
+A|What's a place you'd visit for adventure sports? Why that one?
+K|What would you want to see in Chile? Why?
+A|What's a place you'd visit just to relax? Why that one?
+K|What would you want to see in Argentina? Why?
+A|What's a trip you'd take for a big birthday? Why that one?
+K|What would you want to see in Finland? Why?
+A|What's a trip you'd take to celebrate retirement? Why that one?
+K|What would you want to see in Sweden? Why?
+A|What's the best weekend trip from Chicago? Why?
+K|What would you want to see in Denmark? Why?
+A|What's the best weekend trip from Milwaukee? Why?
+K|What would you want to see in Austria? Why?
+A|What's the best weekend trip from the Twin Cities? Why?
+K|What would you want to see in Belgium? Why?
+A|What's the best weekend trip in Michigan? Why?
+K|What would you want to see in Poland? Why?
+A|What's a famous hike you'd do with friends? Why that one?
+K|What would you want to see in Croatia? Why?
+A|What's your favorite boat you've been on? Why?
+K|What would you want to see in Singapore? Why?
+A|What's a famous festival you'd travel for? Why that one?

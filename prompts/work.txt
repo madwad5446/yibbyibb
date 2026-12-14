@@ -1,0 +1,401 @@
+K|What did you want to be when you grew up, or what do you want to be? Why?
+A|What's the best boss trait you've ever seen? Why does it stand out?
+A|If you could swap jobs with anyone here for a week, who would it be? Why?
+A|What was your first job? Why?
+A|What's the best job you've ever had? Why does it stand out?
+K|What job would be the most fun for a day? Why?
+A|What's the strangest job you've ever had? Why does it stand out?
+A|What's a job you'd be terrible at? Why that one?
+K|What job would you want at a zoo? Why?
+A|What's the best advice you've gotten at work? Why does it stand out?
+A|What's your dream job? Why?
+K|What job would you want at a theme park? Why?
+A|What's a job you think is underrated? Why that one?
+A|What's the most useful skill you've learned at work? How has it helped you?
+K|What job would you want on a farm? Why?
+A|What's your favorite part of your workday? Why?
+A|What's a job you'd do for free? Why that one?
+K|What job would you want in space? Why?
+A|What's the funniest thing that's happened at your job?
+A|What's a workplace perk you'd love to have? Why that one?
+K|What job would you want on a pirate ship? Why?
+A|What's the best team you've ever worked on? Why does it stand out?
+A|What's your go-to work snack? Why?
+K|What job would you want at a candy factory? Why?
+A|What's a job that looks easy but is really hard? Why that one?
+A|What's a job that looks hard but is really easy? Why that one?
+K|What job would you want at a toy store? Why?
+A|What would your job title be if it were totally honest?
+A|What's a career you considered but didn't pursue? Why that one?
+K|What job would you want in a hospital? Why?
+A|What's the best compliment you've gotten at work? Why does it stand out?
+A|What's your favorite tool or app for work? Why?
+K|What job would you want at a library? Why?
+A|What's a job you'd love to try for one day? Why that one?
+A|What's the most interesting job you've heard of? Why does it stand out?
+K|What job would you want at a fire station? Why?
+A|What's the best lunch spot near your work or school? Why?
+A|What's a job your kid self would be proud of? Why that one?
+K|What job would you want at a restaurant? Why?
+A|What's a work habit that makes you more productive? Why that one?
+A|What's a skill from a past job you still use? Why that one?
+K|What job would you want at a museum? Why?
+A|What's the best team-building event you've done? Why does it stand out?
+A|What's the hardest job you've ever had? Why does it stand out?
+K|What job would you want at an airport? Why?
+A|What's a job you'd want if money didn't matter? Why that one?
+A|What's the best work trip you've taken? Why does it stand out?
+K|What job would you want at a bakery? Why?
+A|What's a job that runs in your family? Why that one?
+A|What's the best thing about working from home? Why?
+K|What job would you want at a pet store? Why?
+A|What's the best thing about working in an office? Why?
+A|What's your morning routine before work? Why?
+K|What job would you want on a movie set? Why?
+A|What's a work tradition you love? Why that one?
+A|What's the most fun office party you've been to? Why does it stand out?
+K|What job would you want at the beach? Why?
+A|What's your favorite day of the work week? Why?
+A|What's the best way to end a workday? Why?
+K|What job would you want in a castle? Why?
+A|What's a job you think will exist in 20 years that doesn't now? Why that one?
+A|What's a job you think will disappear in 20 years? Why that one?
+K|What job would you want at a race track? Why?
+A|What's the best piece of career advice you'd give? Why?
+A|What's a job you'd want in retirement? Why that one?
+K|What job would you want at a sports stadium? Why?
+A|What's a mentor who helped your career? Why that one?
+A|What's a job you'd do for a year abroad? Why that one?
+K|What job would you want at a circus? Why?
+A|What's your favorite work uniform or dress code? Why?
+A|What's the best interview question you've been asked? Why does it stand out?
+K|What job would you want at a science lab? Why?
+A|What's a job interview story you can laugh about?
+A|What's the most rewarding part of your job? Why?
+K|What job would you want on a boat? Why?
+A|What's a skill you'd like to learn for work? Why that one?
+A|What's a job you admire but couldn't do? Why that one?
+K|What job would you want at an ice cream shop? Why?
+A|What's a job you did as a teenager? Why?
+A|What's the best summer job you ever had? Why does it stand out?
+K|What job would you want at a garden? Why?
+A|What's the best coworker you've ever had? Why does it stand out?
+A|What's a coworker habit that makes you laugh? Why that one?
+K|What job would you want in the mountains? Why?
+A|What's a job you'd like to shadow for a day? Why that one?
+A|What's your ideal work schedule? Why?
+K|What job would you want under the sea? Why?
+A|What's a job that would make a great TV show? Why that one?
+A|What's the most fun meeting you've ever had? Why does it stand out?
+K|What job would you want at a music studio? Why?
+A|What's the best thing about your commute? Why?
+A|What's a work accomplishment you're proud of? Why?
+K|What job would you want at a video game company? Why?
+A|What's a job you'd love to have in a different century? Why that one?
+A|What's a job that pays more than people think? Why that one?
+K|What job would you want at a construction site? Why?
+A|What's a job you'd want on a cruise ship? Why that one?
+A|What's a job you'd want at a national park? Why that one?
+K|What job would you want at a newspaper or TV station? Why?
+A|What's a job you'd want at a famous company? Why that one?
+A|What's your favorite workplace snack tradition? Why?
+K|What job would you want at a dinosaur dig? Why?
+A|What's a job that requires the most patience? Why that one?
+A|What's a job that requires the most creativity? Why that one?
+K|What job would you want at a car factory? Why?
+A|What's a job that requires the most courage? Why that one?
+A|What's a job you think everyone should try once? Why that one?
+K|What job would you want at a chocolate shop? Why?
+A|What's a job that you think is the most fun? Why that one?
+A|What's a job you'd want in a small town? Why that one?
+K|What job would you want at an art studio? Why?
+A|What's a job you'd want in a big city? Why that one?
+A|What's a career change you'd make if you could? Why that one?
+K|What job would you want at a weather station? Why?
+A|What's the best thing about your job that people don't know? Why?
+A|What's a misconception about your job? Why that one?
+K|What job would you want at a bike shop? Why?
+A|What's the best office prank you've seen? Why does it stand out?
+A|What's your favorite office supply? Why?
+K|What job would you want at a toy factory? Why?
+A|What's your favorite way to celebrate a win at work? Why?
+A|What's the best way to recharge after a busy week? Why?
+K|What job would you want at a costume shop? Why?
+A|What's a habit that helps you stay organized? Why that one?
+A|What's your secret to a great presentation? Why?
+K|What job would you want in Antarctica? Why?
+A|What's the best training you've ever had? Why does it stand out?
+A|What's a skill you learned on the job that surprised you? How has it helped you?
+K|What job would you want at a dog park? Why?
+A|What's a work goal for this year? Why that one?
+A|What's a job you'd want with flexible hours? Why that one?
+K|What job would you want at a planetarium? Why?
+A|What's a job with the best perks? Why that one?
+A|What's a job with the best views? Why that one?
+K|What job would you want at a puppet show? Why?
+A|What's the best office you've ever worked in? Why does it stand out?
+A|What would your ideal office look like?
+K|What job would you want at a magic shop? Why?
+A|What's a job that requires a great sense of humor? Why that one?
+A|What's a job you'd want on a farm? Why that one?
+K|What job would you want at a bowling alley? Why?
+A|What's a job you'd want at a theater? Why that one?
+A|What's the most memorable customer or client interaction you've had? Why does it stand out?
+K|What job would you want at a swimming pool? Why?
+A|What's the best thing a customer has said to you? Why?
+A|What's a job you'd love that involves animals? Why that one?
+K|What job would you want at a mountain resort? Why?
+A|What's a job you'd love that involves travel? Why that one?
+A|What's a job you'd love that involves food? Why that one?
+K|What job would you want at a flower shop? Why?
+A|What's a job you'd love that involves music? Why that one?
+A|What's a job you'd love that involves building things? Why that one?
+K|What job would you want at a train station? Why?
+A|What's a job you'd love that involves helping people? Why that one?
+A|What's a job you'd love that involves technology? Why that one?
+K|What job would you want on a ranch? Why?
+A|What's a job you'd love that involves the outdoors? Why that one?
+A|What's a job you'd love that involves writing? Why that one?
+K|What job would you want at an aquarium? Why?
+A|What's a job you'd love that involves art? Why that one?
+A|What's a job you'd love that involves sports? Why that one?
+K|What job would you want at a robot factory? Why?
+A|What's a job that you'd find stressful? Why that one?
+A|What's a job that you'd find relaxing? Why that one?
+K|What job would you want at a sledding hill? Why?
+A|What's the best thing about being your own boss? Why?
+A|What's the best thing about working on a team? Why?
+K|What job would you want at a pumpkin patch? Why?
+A|What's a job where you'd get to meet famous people? Why that one?
+A|What's a job where you'd be on TV? Why that one?
+K|What job would you want at a rocket launch? Why?
+A|What's a job that involves the most walking? Why that one?
+A|What's a job that involves the most talking? Why that one?
+K|What job would you want at the North Pole? Why?
+A|What's a job that involves the most problem solving? Why that one?
+A|What's a job you'd do on a night shift? Why that one?
+K|What job would you want at a lighthouse? Why?
+A|What's a job you'd do on an early shift? Why that one?
+A|What's the best job for a morning person? Why?
+K|What job would you want at a car wash? Why?
+A|What's the best job for a night owl? Why?
+A|What's the best job for an introvert? Why?
+K|What job would you want at a parade? Why?
+A|What's the best job for an extrovert? Why?
+A|What's the best job for a creative person? Why?
+K|What job would you want at a haunted house? Why?
+A|What's the best job for someone who loves numbers? Why?
+A|What's the best job for someone who loves people? Why?
+K|What job would you want at a donut shop? Why?
+A|What's the best job for someone who loves to travel? Why?
+A|What's the best job for someone who loves to cook? Why?
+K|What job would you want at a fishing camp? Why?
+A|What's a job your parents had that you found interesting? Why that one?
+A|What's a job a grandparent had that you admire? Why that one?
+K|What job do the grown-ups in your life have? Why?
+A|What's a family business you know of? Why that one?
+A|What's a job you'd want to do with your best friend? Why that one?
+K|What job would you want at a movie theater? Why?
+A|What's a job that would make you famous? Why that one?
+A|What's a job that would make you happy every day? Why that one?
+K|What job would you want with your pet? Why?
+A|What's a job that combines two of your hobbies? Why that one?
+A|What's a job you could do anywhere in the world? Why that one?
+K|What job would you want at the Olympics? Why?
+A|What's a job you'd want at a big event? Why that one?
+A|What's a job you'd want at a music festival? Why that one?
+K|What job would you want at a dentist's office? Why?
+A|What's the best thing about Fridays at work? Why?
+A|What's the worst thing about Mondays at work? Why?
+K|What job would you want at a school? Why?
+A|What's a job you'd want at a school? Why that one?
+A|What's a job you'd want at a hospital? Why that one?
+K|What job would you want at a cereal factory? Why?
+A|What's a job you'd want at a sports team? Why that one?
+A|What's a job you'd want at a TV station? Why that one?
+K|What job would you want at a bank? Why?
+A|What's a job you'd want at a zoo or aquarium? Why that one?
+A|What's a job you'd want at a museum? Why that one?
+K|What job would you want at a grocery store? Why?
+A|What's a job you'd want at a restaurant? Why that one?
+A|What's a job you'd want at a hotel? Why that one?
+K|What job would you want at a post office? Why?
+A|What's a job you'd want at an airline? Why that one?
+A|What's a job you'd want at a car company? Why that one?
+K|What job would you want at a camp? Why?
+A|What's a job you'd want at a theme park? Why that one?
+A|What's a job you'd want at a ski resort? Why that one?
+K|What job would you want at a fair? Why?
+A|What's a job you'd want at a winery or brewery? Why that one?
+A|What's a job you'd want at a library? Why that one?
+K|What job would you want at a lake? Why?
+A|What's a job you'd want in politics? Why that one?
+A|What's a job you'd want in the military? Why that one?
+K|What job would you want in a jungle? Why?
+A|What's a job you'd want in finance? Why that one?
+A|What's a job you'd want in marketing? Why that one?
+K|What job would you want in a desert? Why?
+A|What's a job you'd want in sales? Why that one?
+A|What's a job you'd want in engineering? Why that one?
+K|What job would you want on an island? Why?
+A|What's a job you'd want in healthcare? Why that one?
+A|What's a job you'd want in education? Why that one?
+K|What job would you want in a big city? Why?
+A|What's a job you'd want in manufacturing? Why that one?
+A|What's a job you'd want in agriculture? Why that one?
+K|What job would you want in the sky? Why?
+A|What's a job you'd want in entertainment? Why that one?
+A|What's a job you'd want in science? Why that one?
+K|What job would you want in the snow? Why?
+A|What's a job you'd want in tech? Why that one?
+A|What's a job you'd want in design? Why that one?
+K|Everyone: act out a job and let others guess.
+A|Everyone: name the strangest job you can think of.
+K|Everyone: say what job you'd give the person to your left.
+A|Everyone: name a job that starts with the letter C.
+K|Everyone: name a job that helps people.
+A|Everyone: share what you did with your first paycheck.
+K|What tools would you need for your dream job? Why?
+A|What's the most important tool in your job? Why?
+K|What uniform would you wear at your dream job? Why?
+A|What's the best uniform you've ever had to wear? Why does it stand out?
+K|What would you name your own company? Why that name?
+A|What would your company slogan be?
+K|What would you sell in your own shop? Why?
+A|What's a product you'd love to sell? Why that one?
+K|What would you do as a boss for a day?
+A|What would you do differently as a boss?
+K|What would your office look like?
+A|What's the best desk setup you've seen? Why does it stand out?
+K|What would your work vehicle be?
+A|What's a company car you'd love? Why that one?
+K|What would your work pet be?
+A|What's the best office dog or pet you've met? Why does it stand out?
+K|What would you do on your lunch break?
+A|What's your ideal lunch break? Why?
+K|What's a job you could do with friends? Why that one?
+A|What's a business you could start with a friend? Why that one?
+K|What's a job that helps animals? Why that one?
+A|What's a job that helps the environment? Why that one?
+K|What's a job that makes people laugh? Why that one?
+A|What's a job that makes people feel safe? Why that one?
+K|What's a job that makes people happy? Why that one?
+A|What's a job that makes a big difference? Why that one?
+K|What's a job that keeps people healthy? Why that one?
+A|What's a job that keeps the lights on? Why that one?
+K|What's a job that makes yummy food? Why that one?
+A|What's a job that creates beautiful things? Why that one?
+K|What's the best part of a teacher's job? Why?
+A|What's the hardest part of a teacher's job? Why?
+K|What's the best part of a firefighter's job? Why?
+A|What's the best part of a nurse's job? Why?
+K|What's the best part of a chef's job? Why?
+A|What's the best part of a farmer's job? Why?
+K|What's the best part of a pilot's job? Why?
+A|What's the best part of a mechanic's job? Why?
+K|What's the best part of an artist's job? Why?
+A|What's the best part of a coach's job? Why?
+K|What's the best part of a scientist's job? Why?
+A|What's the best part of a builder's job? Why?
+K|What's the best part of a mail carrier's job? Why?
+A|What's the best part of a salesperson's job? Why?
+K|What's the best part of a librarian's job? Why?
+A|What's the best part of a manager's job? Why?
+K|What's the best part of a zookeeper's job? Why?
+A|What's the best part of a small business owner's job? Why?
+K|What's the best part of a doctor's job? Why?
+A|What's the best part of a programmer's job? Why?
+K|What's the best part of a dancer's job? Why?
+A|What's the best part of a writer's job? Why?
+K|What's a job you'd love that lets you be outside? Why that one?
+A|What's a job you'd love that lets you be creative? Why that one?
+K|What's a job you'd love that lets you travel? Why that one?
+A|What's a job you'd love that lets you help others? Why that one?
+K|What's a job you'd do on the weekends? Why that one?
+A|What's a side hustle you'd try? Why that one?
+K|What's a job that sounds silly but is real? Why that one?
+A|What's the weirdest real job title you've heard? Why does it stand out?
+K|What's a job you'd invent? Why that one?
+A|What's a job you think should exist? Why that one?
+K|What's the most important job in the world? Why?
+A|What job do you think deserves more respect? Why?
+K|What job do you think is the most exciting? Why?
+A|What job do you think has the most interesting stories? Why?
+K|What's a job that would be fun to do in a costume? Why that one?
+A|What's a job where you'd want to wear a costume? Why that one?
+K|What job would be fun in the summer? Why?
+A|What's the best seasonal job? Why?
+K|What job would be fun in the winter? Why?
+A|What's the best holiday job? Why?
+K|What's a job you'd want to do with your family? Why that one?
+A|What's a job you'd want to do with your partner? Why that one?
+K|What's a job that uses math? Why that one?
+A|What's a job that uses writing? Why that one?
+K|What's a job that uses music? Why that one?
+A|What's a job that uses languages? Why that one?
+K|What's a job that uses computers? Why that one?
+A|What's a job that uses your hands? Why that one?
+K|What's a job that uses big machines? Why that one?
+A|What's a job that uses the most brainpower? Why that one?
+K|What would a perfect day at work look like?
+A|What would a perfect workweek look like?
+K|What's a job that you could do when you're 100? Why?
+A|What's a job you'd want to keep doing forever? Why that one?
+K|What's a job you'd want to try just once? Why that one?
+A|What's a job you tried once and never again? Why that one?
+K|What's a fun job for a dog? Why that one?
+A|What's a fun job for a cat? Why that one?
+K|What's a fun job for a robot? Why that one?
+A|What's a job you'd hand over to a robot? Why that one?
+K|What would you do if you ran a toy company?
+A|What would you do if you ran a restaurant?
+K|What would you do if you ran a zoo?
+A|What would you do if you ran a hotel?
+K|What would you do if you ran a candy store?
+A|What would you do if you ran a sports team?
+K|What would you do if you ran a TV channel?
+A|What would you do if you ran a radio station?
+K|What would you do if you ran a school?
+A|What would you do if you ran a coffee shop?
+K|What would you do if you ran a farm?
+A|What would you do if you ran a bookstore?
+K|What would you do if you ran a museum?
+A|What would you do if you ran a summer camp?
+K|What would you do if you ran a theme park?
+A|What would you do if you ran a brewery or bakery?
+K|What would you do if you ran a pet hotel?
+A|What would you do if you ran a cabin rental?
+K|What would you do if you ran a library?
+A|What would you do if you ran a music venue?
+K|What would you do if you ran an ice cream truck?
+A|What would you do if you ran a food truck?
+K|What would you do if you ran a bike shop?
+A|What would you do if you ran a garden center?
+K|What would you do if you ran a space station?
+A|What would you do if you ran a tech startup?
+K|What job would you want at a giant cookie factory? Why?
+A|What's the most creative solution you've come up with at work? Why?
+K|What job would you want at a dog grooming shop? Why?
+A|What's a job you'd love that's just for one summer? Why that one?
+K|What job would you want at a hot air balloon festival? Why?
+A|What's the funniest job title you've ever had? Why does it stand out?
+K|What job would you want at a skate park? Why?
+A|What's a job skill you're secretly proud of? Why?
+K|What job would you want at a water park? Why?
+A|What's a job you'd want if you lived on a lake? Why that one?
+K|What job would you want at a hockey rink? Why?
+A|What's the best work snack you've ever had at a meeting? Why does it stand out?
+K|What job would you want at a fireworks show? Why?
+A|What's a job that changed how you see the world?
+K|What job would you want at a snow castle? Why?
+A|What's the best thing a boss ever did for your team? Why does it stand out?
+K|What job would you want at a jellybean factory? Why?
+A|What's a job you'd love in your hometown? Why that one?
+K|What job would you want at a moon base? Why?
+A|What's a job you could talk about for hours? Why that one?
+K|What job would you want at a robot repair shop? Why?
+A|What's a workplace you'd love to tour? Why that one?
+K|What job would you want at a recording studio? Why?
+A|What's the best thing about your industry? Why?
+K|What job would you want in a toy design lab? Why?
+A|What's a job you'd want to do with your hands someday? Why that one?

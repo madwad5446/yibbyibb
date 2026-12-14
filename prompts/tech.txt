@@ -1,0 +1,402 @@
+K|What invention do you think will exist in 20 years? Why?
+A|Would you ride in a fully self-driving car today? Why?
+K|What piece of tech could you not live without? Why?
+A|What's the best invention of your lifetime? Why?
+K|If you could invent a robot, what would it do? Why?
+A|What app do you use the most? Why?
+K|What would a school of the future look like?
+A|What's a gadget you bought and never used? Why that one?
+K|What would a house of the future have?
+A|What technology from movies do you wish was real? Why?
+K|Would you rather have a robot pet or a real pet? Why?
+A|What's the first phone you ever had? Why?
+K|What would a car of the future look like?
+A|What's a tech trend you think is overhyped? Why that one?
+K|Would you want to live on Mars? Why?
+A|What's a tech trend you're excited about? Why?
+K|What would you ask a robot? Why?
+A|Would you want a robot to do your chores? Why?
+K|What would you build with a 3D printer? Why?
+A|What's the best gadget you've ever owned? Why does it stand out?
+K|What would a video game of the future be like?
+A|What's an app you wish existed? Why that one?
+K|What would a toy of the future be like?
+A|What tech would your grandparents be amazed by? Why?
+K|What would you do with a jetpack?
+A|What's an old technology you still love? Why that one?
+K|Would you rather have a flying car or a teleporter? Why?
+A|How would you feel about a robot doctor?
+K|What would a city on the moon look like?
+A|What's the most useful website you know? Why?
+K|What would a robot teacher be like?
+A|Would you want a chip that lets you learn languages instantly? Why?
+K|What would you name your robot? Why that name?
+A|What's a piece of tech that made life harder? Why that one?
+K|What would a spaceship of the future look like?
+A|What's the best smart home gadget? Why?
+K|What would you want a smartwatch to do? Why?
+A|Would you want to know everything your phone knows about you? Why?
+K|What would you invent to help with homework? Why?
+A|What's the best tech gift you've received? Why does it stand out?
+K|What would you invent to help animals? Why?
+A|What's the worst tech gift you've received? Why does it stand out?
+K|What would you invent to clean your room? Why?
+A|What's the most annoying thing about technology? Why?
+K|What would you invent for a rainy day? Why?
+A|What's the most amazing thing about technology? Why?
+K|Would you rather visit the future or the past? Why?
+A|What do you think phones will look like in 10 years? Why?
+K|What would food be like in the future? Why?
+A|What do you think cars will look like in 20 years? Why?
+K|What would clothes be like in the future? Why?
+A|What do you think homes will look like in 30 years? Why?
+K|What would sports be like in the future? Why?
+A|What do you think work will look like in 10 years? Why?
+K|What would pets be like in the future? Why?
+A|What do you think school will look like in 20 years? Why?
+K|Would you want a robot best friend? Why?
+A|Would you want a robot coworker? Why?
+K|What would you want to see through a giant telescope? Why?
+A|What's a space mission you'd love to see? Why that one?
+K|Would you rather explore space or the deep sea? Why?
+A|Would you go to space as a tourist? Why?
+K|What would you take to a space station? Why?
+A|What would you miss most about Earth if you lived in space? Why?
+K|What's the coolest machine you've ever seen? Why does it stand out?
+A|What's the most impressive engineering feat you've seen? Why?
+K|What's the coolest robot you've seen? Why does it stand out?
+A|What's the most impressive tech demo you've seen? Why?
+K|What's your favorite video game? Why?
+A|What was your first video game console? Why?
+K|What would you want in a game you designed? Why?
+A|What's a video game you'd love to see as a movie? Why that one?
+K|What would a flying bike be like?
+A|What transportation tech are you excited about? Why?
+K|Would you want shoes that tie themselves? Why?
+A|What's a small tech convenience you love? Why that one?
+K|Would you want a bed that makes itself? Why?
+A|What's a household task you'd automate first? Why that one?
+K|What would a robot chef cook for you?
+A|What would you have a robot chef make every night? Why?
+K|What would you do with a hologram of yourself?
+A|Would you attend a meeting as a hologram? Why?
+K|What would you want your phone to do that it can't? Why?
+A|What's a feature you'd remove from your phone? Why that one?
+K|Would you rather have a talking car or a talking house? Why?
+A|Would you trust a smart home with everything? Why?
+K|What would you record with a camera that could see the past? Why?
+A|What would you film with a drone? Why?
+K|What would you invent for the beach? Why?
+A|What's a tech product that changed your life? Why that one?
+K|What would you invent for winter? Why?
+A|What's a tech product you'd bring back? Why that one?
+K|What would you invent for summer? Why?
+A|What's a tech product you'd ban? Why that one?
+K|What would you invent for your pet? Why?
+A|What's the best tech for pet owners? Why?
+K|What would you invent for your grandparents? Why?
+A|What's the best tech for staying in touch with family? Why?
+K|What would you invent for school lunch? Why?
+A|What's the best tech for cooking? Why?
+K|What would a robot dog do?
+A|Would you get a robot dog instead of a real one? Why?
+K|What would you do with a time machine phone?
+A|What's a text you'd send to your past self? Why that one?
+K|What would you invent for sleepovers? Why?
+A|What's the best tech for game night? Why?
+K|What would you invent for camping? Why?
+A|What's the best outdoor gadget? Why?
+K|What would you invent for sports? Why?
+A|What's the best fitness tech? Why?
+K|What would you invent for music? Why?
+A|What's the best music tech? Why?
+K|What would you invent for art? Why?
+A|What's the best creative app? Why?
+K|What would you invent for reading? Why?
+A|E-reader or paper book, and why?
+K|What would a smart backpack do?
+A|What would a smart wallet do?
+K|What would a smart lunchbox do?
+A|What would a smart fridge tell you?
+K|What would a smart bike do?
+A|What would a smart car do that cars can't now?
+K|What would a smart umbrella do?
+A|What would a smart mirror tell you?
+K|What would a smart pillow do?
+A|What would a smart desk do?
+K|What would a smart hat do?
+A|What would a smart jacket do?
+K|What would a smart toothbrush do?
+A|What would a smart lawn mower do?
+K|What would a smart pencil do?
+A|What would a smart notebook do?
+K|What would a smart ball do?
+A|What would a smart grill do?
+K|What would a smart bed do?
+A|What would a smart closet do?
+K|What would a smart garden do?
+A|What would a smart doorbell do in the future?
+K|What would you want a robot to never do? Why?
+A|What's a job you think should always be done by people? Why that one?
+K|What would you name a spaceship? Why that name?
+A|What would you name a new planet? Why that name?
+K|What would you name a new invention? Why that name?
+A|What's the best product name you've heard? Why does it stand out?
+K|What's the coolest thing about computers? Why?
+A|What's the most surprising thing computers can do now? Why?
+K|What's the coolest thing about the internet? Why?
+A|What's the most useful thing you've learned online? How has it helped you?
+K|What would you search for in a magic search engine? Why?
+A|What's the funniest thing you've searched online? Why does it stand out?
+K|What's a video you love to watch online? Why that one?
+A|What's a channel or creator you love? Why that one?
+K|What would you make a video about? Why?
+A|What would your YouTube channel be about?
+K|What's a game you'd like to play in virtual reality? Why that one?
+A|What would you do in virtual reality?
+K|Would you rather have a robot arm or robot legs? Why?
+A|Would you upgrade your body with tech if you could? Why?
+K|What would a robot zoo be like?
+A|Would you visit a museum run entirely by robots? Why?
+K|What would you do with a magic tablet?
+A|What would you do with a week without screens?
+K|What's the best thing to do without screens? Why?
+A|How do you take breaks from technology?
+K|What's a fun game that doesn't need electricity? Why that one?
+A|What's a skill you'd keep if all tech disappeared? Why that one?
+K|What would you do if the internet went out for a day?
+A|What would you do if the internet went out for a week?
+K|What would you invent to talk to aliens? Why?
+A|What would you say to aliens if they called? Why?
+K|What would a robot superhero be like?
+A|What's the best robot in movies? Why?
+K|What would a computer that talks like a pirate say?
+A|What would your voice assistant's personality be?
+K|What would you ask a talking computer? Why?
+A|What's a question you'd love AI to answer? Why that one?
+K|What would a robot do at a birthday party?
+A|Would you want a robot at your wedding? Why?
+K|What would you invent to help people who are sick? Why?
+A|What medical breakthrough are you hoping for? Why?
+K|What would you invent to help the planet? Why?
+A|What green technology are you excited about? Why?
+K|What would you invent to help with chores? Why?
+A|What chore would you automate first? Why?
+K|What would you invent to help you wake up? Why?
+A|What's the best alarm clock tech? Why?
+K|What would you invent to help you fall asleep? Why?
+A|What's the best sleep gadget? Why?
+K|What would you invent to help you find lost toys? Why?
+A|What's the best tracking gadget for lost stuff? Why?
+K|What would you invent to make school more fun? Why?
+A|What tech would make meetings better? Why?
+K|What would you invent to make car rides more fun? Why?
+A|What tech makes road trips better? Why?
+K|What would you invent for the playground? Why?
+A|What tech would make parks better? Why?
+K|What would you invent for a pool? Why?
+A|What tech would make beaches better? Why?
+K|What would you invent for the kitchen? Why?
+A|What kitchen gadget is worth the hype? Why?
+K|What would you invent for the bathroom? Why?
+A|What bathroom gadget is worth the hype? Why?
+K|What would you invent for your bedroom? Why?
+A|What bedroom gadget is worth the hype? Why?
+K|What would you invent for the garage? Why?
+A|What garage gadget is worth the hype? Why?
+K|What would you invent for a farm? Why?
+A|What farm tech is the most impressive? Why?
+K|What would you invent for firefighters? Why?
+A|What tech helps keep people safe? Why?
+K|What would you invent for doctors? Why?
+A|What tech would you trust in a hospital? Why?
+K|What would you invent for teachers? Why?
+A|What tech has improved education the most? Why?
+K|What would you invent for artists? Why?
+A|What tech has changed art the most? Why?
+K|What would you invent for musicians? Why?
+A|What tech has changed music the most? Why?
+K|What would you invent for athletes? Why?
+A|What tech has changed sports the most? Why?
+K|What would you invent for chefs? Why?
+A|What tech has changed cooking the most? Why?
+K|What would you invent for builders? Why?
+A|What tech has changed building the most? Why?
+K|What would you invent for pilots? Why?
+A|What tech has changed travel the most? Why?
+K|What would you invent for astronauts? Why?
+A|What tech has changed space exploration the most? Why?
+K|What's a robot you'd want to have on a road trip? Why that one?
+A|What's a gadget you always bring on trips? Why that one?
+K|What would a robot that tells jokes say?
+A|What's a joke a computer would think is funny? Why that one?
+K|What would a robot that sings sing?
+A|Would you go to a concert by a robot band? Why?
+K|What would a robot that paints paint?
+A|Would you buy art made by a computer? Why?
+K|What would a robot that dances look like?
+A|Would you watch robots play sports? Why?
+K|What would you want a drone to deliver? Why?
+A|Would you want packages delivered by drone? Why?
+K|What would you want to 3D print for your room? Why?
+A|What would you 3D print for your home? Why?
+K|What would you want to build with a robot kit? Why?
+A|What's a DIY tech project you'd try? Why that one?
+K|What would you code if you could code anything? Why?
+A|What would you build if you could code anything? Why?
+K|What's a game you'd want to create? Why that one?
+A|What's an app you'd want to create? Why that one?
+K|What would you make a website about? Why?
+A|What website do you visit every day? Why?
+K|What's the best thing about video calls? Why?
+A|What's the worst thing about video calls? Why?
+K|What's the coolest thing about a camera? Why?
+A|What's the best photo you've taken on your phone? Why does it stand out?
+K|What's the coolest thing about headphones? Why?
+A|Over-ear headphones or earbuds? Why?
+K|What's the coolest thing about a remote control? Why?
+A|What's the most confusing remote you've ever used? Why?
+K|What's the coolest thing about electricity? Why?
+A|What would you do in a long power outage?
+K|What's the coolest thing about batteries? Why?
+A|What's a device whose battery always dies at the worst time? Why that one?
+K|What would you do with a car that drives itself?
+A|What would you do with a commute in a self-driving car?
+K|What would you do with a magic map that shows where everyone is?
+A|How much location sharing is too much?
+K|What would you do with a camera that takes pictures of dreams?
+A|Would you want to record your dreams? Why?
+K|What would you do with glasses that translate everything?
+A|Would you wear smart glasses every day? Why?
+K|What would you do with a backpack that floats?
+A|What travel tech do you wish existed? Why?
+K|What would you do with a pen that writes by itself?
+A|What's a writing tool you can't live without? Why that one?
+K|What would you do with a ball that always comes back?
+A|What's a sports gadget you love? Why that one?
+K|What would you do with shoes that make you jump super high?
+A|What's a wearable you'd try? Why that one?
+K|What would you do with a hat that tells the weather?
+A|What's your favorite weather app feature? Why?
+K|What would you do with a lunchbox that keeps food hot or cold forever?
+A|What's a food tech you'd love? Why that one?
+K|What would you do with a door that opens anywhere?
+A|Would you trust a teleporter? Why?
+K|What would you do with a machine that makes any candy?
+A|What would you do with a machine that makes any meal?
+K|What's the funniest thing a robot could do? Why?
+A|What's a tech fail you'll never forget? Why that one?
+K|What would a computer from the future look like?
+A|What do you think computers will be like in 50 years? Why?
+K|What would you do if your toys could talk to your phone?
+A|What's a smart toy you think is clever? Why that one?
+K|What would a robot cat do?
+A|Would you trust a robot babysitter? Why?
+K|What would you want a robot to help with at school? Why?
+A|What would you want AI to help with at work? Why?
+K|What would you want a robot to help with at home? Why?
+A|What's one thing you'd never let AI decide? Why?
+K|Everyone: describe a robot you'd invent in one sentence.
+A|Everyone: name a gadget you use every day.
+K|Everyone: make a robot noise.
+A|Everyone: name an app you'd delete if you had to pick one.
+K|Everyone: name something from the future you hope is real.
+A|Everyone: share the oldest gadget you still use.
+K|What's a cool science fact you know? Why that one?
+A|What's a science discovery that amazed you? Why that one?
+K|What's a cool fact about space? Why that one?
+A|What's a space fact that blows your mind? Why that one?
+K|What's a cool fact about the ocean? Why that one?
+A|What's an ocean discovery you'd love to see? Why that one?
+K|What's a cool fact about dinosaurs? Why that one?
+A|What science field would you study? Why?
+K|What's a cool fact about the human body? Why that one?
+A|What body tech do you think we'll have someday? Why?
+K|What's a cool experiment you've done? Why?
+A|What's a science class experiment you remember? Why that one?
+K|What would you study with a microscope? Why?
+A|What would you study with a telescope? Why?
+K|What would a future zoo look like?
+A|What would a future farm look like?
+K|What would a future playground look like?
+A|What would a future office look like?
+K|What would a future library look like?
+A|What would a future grocery store look like?
+K|What would a future restaurant look like?
+A|What would a future hospital look like?
+K|What would a future movie theater look like?
+A|What would a future stadium look like?
+K|What would a future amusement park look like?
+A|What would a future vacation look like?
+K|What would a future birthday party look like?
+A|What would a future wedding look like?
+K|What would a future holiday look like?
+A|What would a future road trip look like?
+K|What would a future bedroom look like?
+A|What would a future kitchen look like?
+K|What would a future car ride look like?
+A|What would a future airport look like?
+K|What would a future backpack look like?
+A|What would a future phone look like?
+K|What would a future TV look like?
+A|What would a future computer look like?
+K|What would a future bike look like?
+A|What would a future house look like?
+K|What would a future school bus look like?
+A|What would a future city look like?
+K|What would a robot janitor say?
+A|What's the most futuristic thing you own? Why?
+K|What would a robot lifeguard do?
+A|What tech do you think your kids will laugh at someday? Why?
+K|What would you invent to help you share toys? Why?
+A|What's a tech habit you'd like to break? Why that one?
+K|What would a flying school bus be like?
+A|What's the best thing tech has done for your hobby? Why?
+K|What would a computer game about your life be called?
+A|What's a gadget that's way smarter than it needs to be? Why that one?
+K|What would you want a magic tablet to draw? Why?
+A|What tech would you bring to a desert island? Why?
+K|What would a robot sports coach say?
+A|What's a piece of tech you're afraid to use? Why?
+K|What would you invent to talk to your pet? Why?
+A|Would you want a collar that translates your pet's thoughts? Why?
+K|What would a robot gardener grow?
+A|What would you have a robot assistant do at a party? Why?
+K|What would you build in a giant workshop? Why?
+A|What tool would you want in a home workshop? Why?
+K|What's the coolest thing about trains? Why?
+A|What's the best thing about high-speed rail? Why?
+K|What's the coolest thing about airplanes? Why?
+A|What's the most amazing thing about air travel? Why?
+K|What would you want a robot to build? Why?
+A|What's a building you think robots will make someday? Why that one?
+K|What's a cool thing to see in a science museum? Why that one?
+A|What's the best science museum you've visited? Why does it stand out?
+K|What would you want to invent with your best friend? Why?
+A|What's an invention you and a friend have talked about? Why that one?
+K|What would a robot do on the playground?
+A|What would a robot do at the office?
+K|What would you invent to make it snow on demand? Why?
+A|Would you control the weather if you could? Why?
+K|What would you invent to keep ice cream from melting? Why?
+A|What's a problem you wish tech would solve? Why that one?
+K|What would you invent to help you be on time? Why?
+A|What's an app that helps you stay organized? Why that one?
+K|What would you invent to help you remember things? Why?
+A|What tech helps you remember important things? Why?
+K|What would a smart car seat do?
+A|What would a smart suitcase do?
+K|What's a gadget you'd want in a treehouse? Why that one?
+A|What tech would you put in a cabin? Why?
+K|What would a robot ice cream truck play?
+A|What's a delivery you'd love from a robot? Why that one?
+K|What's the best part of the future? Why?
+A|What makes you most hopeful about the future? Why?
+K|What's something you hope never changes? Why?
+A|What's something you hope technology never replaces? Why?
+K|What would you invent to make friends? Why?
+A|Has technology made friendships easier or harder? Why?
+K|What would a robot do on a snow day?
+A|What tech would help with Wisconsin winters? Why?
+K|What would you invent for sledding? Why?
+A|What would you invent for ice fishing? Why?

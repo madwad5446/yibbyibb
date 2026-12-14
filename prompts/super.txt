@@ -1,0 +1,401 @@
+K|Which superpower would you pick, and what's the catch you'd accept?
+K|What mythical creature would make the best pet? Why?
+K|If you had a sidekick, who would it be? Why?
+K|What would your superhero name be? Why that name?
+A|Would you rather be a superhero or a supervillain for a day? Why?
+K|What would your superhero costume look like?
+A|What's the most useless superpower you can think of? Why?
+K|Would you rather fly or be invisible? Why?
+A|What superpower would be the most useful at work? Why?
+K|What would your secret hideout look like?
+A|What superpower would be the most useful at home? Why?
+K|What would your superhero catchphrase be?
+A|What superpower would ruin your life? Why?
+K|Would you rather have super strength or super speed? Why?
+A|What superhero would you want as a neighbor? Why?
+K|What animal would be your superhero sidekick? Why?
+A|What superhero would be the worst roommate? Why?
+K|What would you do first if you could fly?
+A|Which superhero would make the best boss? Why that one?
+K|What would you do first if you were invisible?
+A|What superpower would you give your partner or best friend? Why?
+K|What color would your cape be? Why?
+A|What's a superpower you'd use only for good snacks? Why that one?
+K|Would you rather breathe underwater or breathe fire? Why?
+A|What's a superpower that only works on Mondays? Why that one?
+K|What would your superhero gadget be?
+A|What would your villain name be? Why that name?
+K|What would your superhero vehicle be?
+A|What would your villain's evil plan be?
+K|What would a dragon eat for breakfast?
+A|What fantasy world would you live in? Why?
+K|What would you name your pet dragon? Why that name?
+A|Would you rather be an elf, a dwarf or a wizard? Why?
+K|What would you do with a magic wand?
+A|What's a spell you'd cast every morning? Why that one?
+K|What would you do with a magic carpet?
+A|Where would you go on a magic carpet ride? Why?
+K|What would you do if you met a unicorn?
+A|What would you ask a talking dragon? Why?
+K|What would you name a pet griffin? Why that name?
+A|What fantasy creature would you be? Why?
+K|Would you rather ride a dragon or a pegasus? Why?
+A|Would you rather have a castle or a wizard tower? Why?
+K|What would you put in a magic potion? Why?
+A|What potion would you want to drink? Why?
+K|What would your wizard robe look like?
+A|What would your wizard name be? Why that name?
+K|What would you do with a cloak of invisibility?
+A|What would you do with a ring of power?
+K|What would you do with a magic mirror?
+A|What would you ask a magic mirror? Why?
+K|What would you do with a genie?
+A|What would your three wishes be?
+K|What would you do with a talking cat?
+A|What fantasy animal would you want as a familiar? Why?
+K|What would you do if you could shrink to bug size?
+A|What would you do if you could grow 50 feet tall?
+K|What would you do if you could talk to plants?
+A|What would you do if you could control the weather?
+K|What would you do if you could teleport?
+A|Where would you teleport first? Why?
+K|What would you do if you could read minds?
+A|Whose mind would you read first? Why?
+K|What would you do if you could freeze time?
+A|What would you do with an extra hour of frozen time each day?
+K|What would you do if you could stretch like rubber?
+A|What everyday task would super stretching help with? Why?
+K|What would you do if you could turn into any animal?
+A|What animal form would you use the most? Why?
+K|What would you do if you could see through walls?
+A|Would x-ray vision be more useful or annoying? Why?
+K|What would you do if you could talk to fish?
+A|What would fish say about people? Why?
+K|What would you do if you could make it snow?
+A|What would you do with weather powers on a vacation?
+K|What would you do if you could heal people?
+A|What would you do with healing powers?
+K|What would you do if you had super hearing?
+A|What would super hearing ruin? Why?
+K|What would you do if you had laser eyes?
+A|What would you cook with laser eyes? Why?
+K|What would you do if you could make things float?
+A|What would you make float just for fun? Why?
+K|What would you do if you could copy yourself?
+A|What would you have your clone do? Why?
+K|What would you do if you could run as fast as a car?
+A|Where would you run to with super speed? Why?
+K|What would you do if you never got tired?
+A|What would you do with no need for sleep?
+K|What would you do if you could talk to the moon?
+A|What would you ask the moon? Why?
+K|What would you do if your toys came alive?
+A|Which toy would you want to come alive? Why that one?
+K|What would you do if you lived in a castle in the clouds?
+A|What would your floating castle have?
+K|What would you do if you found a secret door to a magic land?
+A|What would you bring through the secret door? Why?
+K|What would you do if you could jump over buildings?
+A|What building would you jump over first? Why?
+K|What would you do if you could change colors like a chameleon?
+A|When would you use camouflage powers? Why?
+K|What would you do if you could glow in the dark?
+A|What's the best use of glowing in the dark? Why?
+K|What would you do if you could make plants grow instantly?
+A|What would you grow with super garden powers? Why?
+K|What would you do if you could control water?
+A|Where would you use water powers? Why?
+K|What would you do if you could control fire safely?
+A|Where would you use fire powers safely? Why?
+K|What would you do if you could make anything you draw real?
+A|What would you draw first? Why?
+K|What would you do if you could understand all animals?
+A|What animal would you want to have a long talk with? Why?
+K|What would you do if your pet had superpowers?
+A|What superpower would your pet have? Why?
+K|What would you do if your house could fly?
+A|Where would you fly your house? Why?
+K|What would you do if your bike could fly?
+A|Where would you ride a flying bike? Why?
+K|What would you do if your shoes could run on water?
+A|Where would you walk on water? Why?
+K|What would you do if your hat could make wishes?
+A|What would you wish for with a wishing hat? Why?
+K|What would you do if your backpack was bottomless?
+A|What would you carry in a bottomless bag? Why?
+K|What would you do if your bed could travel?
+A|Where would your traveling bed take you? Why?
+K|What would you do if your shadow came alive?
+A|What would your shadow do on its own?
+K|What would you do if you were the size of a mouse?
+A|Where would you explore as a tiny person? Why?
+K|What would you do if you were the size of a giant?
+A|What would you do as a giant in your town?
+K|What would you do if you were a superhero for your school?
+A|What would you do as a superhero for your town?
+K|What would your superhero team be called?
+A|Who would be on your superhero team? Why?
+K|What would your superhero logo be?
+A|What would your superhero theme song be?
+K|What superpower would your best friend have? Why?
+A|What superpower would your mom or dad have? Why?
+K|What superpower would your teacher have? Why?
+A|What superpower would your boss have? Why?
+K|What superpower would your grandma or grandpa have? Why?
+A|What superpower does someone in this room secretly have? Why?
+K|What superpower would a dog have? Why?
+A|What superpower would a cat have? Why?
+K|What superpower would a goldfish have? Why?
+A|What superpower would a squirrel have? Why?
+K|What superpower would a bear have? Why?
+A|What superpower would a goat have? Why?
+K|What superpower would a penguin have? Why?
+A|What superpower would a raccoon have? Why?
+K|What would a superhero eat for lunch?
+A|Where would a superhero go on vacation? Why?
+K|What would a superhero do on their day off?
+A|What would a superhero's job interview be like?
+K|What would a superhero keep in their pocket?
+A|What would a superhero's phone background be?
+K|What would a dragon's house look like?
+A|What would a dragon's job be?
+K|What would a unicorn's favorite snack be?
+A|What would a unicorn do for fun?
+K|What would a mermaid's room look like?
+A|What would a mermaid's favorite song be?
+K|What would a giant eat for dinner?
+A|What would a giant's backyard look like?
+K|What would a fairy do all day?
+A|What would a fairy's job be?
+K|What would a wizard keep in their pocket?
+A|What would a wizard's car be?
+K|What would a troll's favorite game be?
+A|What would a troll complain about?
+K|What would a phoenix name its baby?
+A|What would a phoenix do on its birthday?
+K|What would a robot superhero's power be?
+A|What would a robot villain want?
+K|What would an alien superhero's power be?
+A|What would an alien think of superheroes?
+K|What would happen if everyone had superpowers?
+A|Would life be better if everyone had one superpower? Why?
+K|What superpower would make school more fun? Why?
+A|What superpower would make chores easier? Why?
+K|What superpower would make bedtime more fun? Why?
+A|What superpower would make commuting better? Why?
+K|What superpower would make road trips better? Why?
+A|What superpower would make cooking easier? Why?
+K|What superpower would help you win games? Why?
+A|What superpower would help you win arguments? Why?
+K|What superpower would help animals? Why?
+A|What superpower would help the planet? Why?
+K|What superpower would help your family? Why?
+A|What superpower would help your friends? Why?
+K|Would you rather have a magic sword or a magic shield? Why?
+A|Would you rather have a magic book or a magic map? Why?
+K|Would you rather have a pet phoenix or a pet griffin? Why?
+A|Would you rather live in a fairy tale or a superhero movie? Why?
+K|Would you rather be a knight or a wizard? Why?
+A|Would you rather be a hero or a sidekick? Why?
+K|Would you rather have a cape or a mask? Why?
+A|Would you rather have a secret identity or be famous? Why?
+K|Would you rather have super strength or super brains? Why?
+A|Would you rather have super luck or super charm? Why?
+K|Would you rather talk to dragons or ride dragons? Why?
+A|Would you rather be immortal or be able to time travel? Why?
+K|What would your dragon do on a snow day?
+A|What would your dragon do on a work day?
+K|What would you name a magic forest? Why that name?
+A|What would you name a magic kingdom? Why that name?
+K|What would you name a magic river? Why that name?
+A|What would you name a magic sword? Why that name?
+K|What would you name a magic horse? Why that name?
+A|What would you name a magic potion? Why that name?
+K|What's the funniest superpower you can think of? Why?
+A|What's a superpower that sounds cool but would be terrible? Why that one?
+K|What's the scariest fantasy creature, but in a friendly way? Why?
+A|What's the most misunderstood villain? Why?
+K|Who's the best superhero? Why?
+A|Who's the most underrated superhero? Why?
+K|Who's the funniest superhero? Why?
+A|Who's the most relatable superhero? Why?
+K|What's the best superhero movie? Why?
+A|What's the best fantasy movie or book? Why?
+K|What would you do with a flying unicorn?
+A|What would you do with a talking horse?
+K|What would you do with a pet dinosaur?
+A|What would you do with a pet yeti?
+K|What would you do with a friendly ghost?
+A|What would you do with a friendly monster?
+K|What would you do with a magic garden?
+A|What would you do with a magic kitchen?
+K|What would you do with a magic treehouse?
+A|What would you do with a magic car?
+K|What would you do with a magic pencil?
+A|What would you do with a magic phone?
+K|What would you do with a magic hat?
+A|What would you do with a magic umbrella?
+K|What would you do with magic shoes?
+A|What would you do with magic glasses?
+K|What would you do with a magic blanket?
+A|What would you do with a magic pillow?
+K|What would you do with a magic snow globe?
+A|What would you do with a magic clock?
+K|What would you do with a magic key?
+A|What would a magic key open?
+K|What would you do with a magic compass?
+A|Where would a magic compass point you? Why?
+K|What would you do with magic paint?
+A|What would you paint with magic paint? Why?
+K|What would you do with a magic lunchbox?
+A|What would you do with a magic wallet?
+K|What would you do with a magic bike?
+A|What would you do with a magic boat?
+K|What would you do with a magic kite?
+A|What would you do with a magic camera?
+K|What would you do with a magic bell?
+A|What would you do with a magic drum?
+K|What would you do with a magic flute?
+A|What would you do with a magic guitar?
+K|Everyone: strike your best superhero pose.
+A|Everyone: give the person to your left a superhero name.
+K|Everyone: name a superpower you'd want.
+A|Everyone: name a power you'd give a coworker or classmate.
+K|Everyone: make up a magic word.
+A|Everyone: describe a fantasy creature in three words.
+K|Everyone: act out a superpower and let others guess.
+A|Everyone: invent a superhero for this room.
+K|What would happen if you sneezed with super strength?
+A|What would happen if you laughed with super strength?
+K|What would happen if your dog could fly?
+A|What would happen if your cat could teleport?
+K|What would happen if it rained candy?
+A|What would happen if gravity turned off for a day?
+K|What would happen if you could breathe in space?
+A|What would happen if you could live forever?
+K|What would happen if dragons were real?
+A|What would happen if magic were real?
+K|What would happen if toys could talk?
+A|What would happen if furniture could talk?
+K|What would happen if you could fly to school?
+A|What would happen if you could fly to work?
+K|What would happen if you had a magic pet?
+A|What would happen if you had a magic job?
+K|What would happen if you found a dragon egg?
+A|What would happen if you found a magic ring?
+K|What would happen if you were a superhero for a day?
+A|What would happen if you were a villain for a day?
+K|What's a superpower that would help with homework? Why that one?
+A|What's a superpower that would help with taxes? Why that one?
+K|What's a superpower that would help with chores? Why that one?
+A|What's a superpower that would help with parenting? Why that one?
+K|What's a superpower that would help with sports? Why that one?
+A|What's a superpower that would help with cooking? Why that one?
+K|What's a superpower that would help with making friends? Why that one?
+A|What's a superpower that would help on a first date? Why that one?
+K|What's a superpower that would help on vacation? Why that one?
+A|What's a superpower that would help on a road trip? Why that one?
+K|What's a superpower that would help at the beach? Why that one?
+A|What's a superpower that would help in winter? Why that one?
+K|What's a superpower that would help at a party? Why that one?
+A|What's a superpower that would help at a wedding? Why that one?
+K|What's a superpower that would help in a game of tag? Why that one?
+A|What's a superpower that would help at a job interview? Why that one?
+K|What would a superhero do on Halloween?
+A|What would a superhero do on Thanksgiving?
+K|What would a superhero do on their birthday?
+A|What would a superhero do on New Year's Eve?
+K|What would a superhero do on a snow day?
+A|What would a superhero do on a sick day?
+K|What would a superhero do on summer vacation?
+A|What would a superhero do at a family reunion?
+K|What would a dragon do at a birthday party?
+A|What would a dragon do at a wedding?
+K|What would a unicorn do at school?
+A|What would a unicorn do at the office?
+K|What would a wizard do at the grocery store?
+A|What would a wizard do at the DMV?
+K|What would a mermaid do at a swimming pool?
+A|What would a mermaid do at a car wash?
+K|What would a giant do at a playground?
+A|What would a giant do at a restaurant?
+K|What would a fairy do at a garden party?
+A|What would a fairy do at a concert?
+K|What would a superhero cat be called?
+A|What would a superhero dog be called?
+K|What would a superhero hamster be called?
+A|What would a superhero goldfish be called?
+K|What would a superhero pizza be called?
+A|What would a superhero taco be called?
+K|What would a superhero cupcake be called?
+A|What would a superhero coffee be called?
+K|What would a superhero snowman be called?
+A|What would a superhero pumpkin be called?
+K|What's a fantasy world you'd want to visit? Why that one?
+A|What's a fantasy world you'd never want to visit? Why that one?
+K|What's a magic school subject you'd want to take? Why that one?
+A|What's a magic school class you'd teach? Why that one?
+K|What's a magic sport you'd want to play? Why that one?
+A|What's a magic job you'd want to have? Why that one?
+K|What's a magic food you'd want to taste? Why that one?
+A|What's a magic drink you'd want to try? Why that one?
+K|What's a magic place you'd want to live? Why that one?
+A|What's a magic vehicle you'd want to drive? Why that one?
+K|What's a magic animal you'd want to meet? Why that one?
+A|What's a magic power you'd want to borrow for a day? Why that one?
+K|What's a magic gift you'd give a friend? Why that one?
+A|What's a magic gift you'd give your town? Why that one?
+K|What would you do with super bubble-blowing powers?
+A|What would you do with super parking powers?
+K|What would you do with super cookie-baking powers?
+A|What would you do with super grilling powers?
+K|What would you do with super hide-and-seek powers?
+A|What would you do with super organizing powers?
+K|What would you do with super jumping powers?
+A|What would you do with super napping powers?
+K|What would you do with super drawing powers?
+A|What would you do with super negotiating powers?
+K|What would you do with super singing powers?
+A|What would you do with super remembering powers?
+K|What would you do with super climbing powers?
+A|What would you do with super fixing powers?
+K|What would you do with super laughing powers?
+A|What would you do with super listening powers?
+K|What would you do with super snowball powers?
+A|What would you do with super shoveling powers?
+K|What would you do with super swimming powers?
+A|What would you do with super fishing powers?
+K|What would you do with super building powers?
+A|What would you do with super gardening powers?
+K|What would you do with super dancing powers?
+A|What would you do with super cleaning powers?
+K|What would you do with super talking-to-babies powers?
+A|What would you do with super talking-to-teenagers powers?
+K|What's a magic word that makes everyone laugh? Why that one?
+A|What's a magic phrase that ends any argument? Why that one?
+K|What's the best thing to do with a wish? Why?
+A|What's a wish you'd save for later? Why that one?
+K|What would you do with super whistling powers?
+A|What would you do with super packing powers?
+K|What would you do with super tickling powers?
+A|What would you do with super timing powers?
+K|What would you do with super kite-flying powers?
+A|What would you do with super directions powers?
+K|What would you do with super catching powers?
+A|What would you do with super patience powers?
+K|What would you do with super puzzle powers?
+A|What would you do with super decision-making powers?
+K|What would you do with super spelling powers?
+A|What would you do with super memory for names?
+K|What would you do with super snow fort powers?
+A|What would you do with super snow-melting powers?
+K|What would you do with super pancake-flipping powers?
+A|What would you do with super coffee-brewing powers?
+K|What would a superhero squirrel do with acorns?
+A|What would a superhero raccoon do with trash?
+K|What would a dragon do at the beach?
+A|What would a dragon do at a cookout?
+K|What would a wizard do at a sleepover?
+A|What would a wizard do at a tailgate?
+K|What magic power would your stuffed animal have? Why?
+A|What magic power would your car have? Why?

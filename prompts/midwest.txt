@@ -1,0 +1,403 @@
+A|Brandy old fashioned: sweet or sour? Why?
+A|Best Friday fish fry you've ever had? Why does it stand out?
+K|What's the most Midwest nice thing you've ever done? Why?
+K|Cheese curds: fried or fresh? Why?
+A|What's the best supper club you've been to? Why does it stand out?
+K|What's your favorite thing about Wisconsin winters? Why?
+A|What's the best brat topping? Why?
+K|What's the best Wisconsin cheese? Why?
+A|What's the most Wisconsin thing you've ever done? Why?
+K|What's your favorite thing about the Great Lakes? Why?
+A|What's the best Up North destination? Why?
+K|What's your favorite Wisconsin animal? Why?
+A|What's the best small-town festival in the Midwest? Why?
+K|What's the best place to go sledding around here? Why?
+A|Packers, Brewers, Bucks or Badgers: which team do you love most? Why?
+K|What's your favorite thing about fall in the Midwest? Why?
+A|What's the best Door County activity? Why?
+K|What's the best thing about summer in Wisconsin? Why?
+A|What's the best Wisconsin road trip stop? Why?
+K|What's your favorite thing to do at a lake? Why?
+A|What's the best Kwik Trip or gas station snack? Why?
+K|What's the best frozen custard flavor? Why?
+A|What's the best custard stand you've visited? Why does it stand out?
+K|What's the best thing about snow days? Why?
+A|What's your go-to tailgate food? Why?
+K|What's your favorite county fair food? Why?
+A|What's the best county fair you've been to? Why does it stand out?
+K|What's the best part of the state fair? Why?
+A|What's the best cream puff memory from the State Fair? Why?
+K|What's your favorite farm animal to see at a fair? Why?
+A|What's a Midwest phrase you say without thinking? Why that one?
+K|What's the best way to say bubbler? Why?
+A|Bubbler or drinking fountain? Why?
+K|What's the coldest day you remember? Why?
+A|What's the worst snowstorm you've lived through? Why does it stand out?
+K|What's your favorite winter activity in Wisconsin? Why?
+A|What's the best ice fishing story you've heard?
+K|What's the best snowman you've built? Why does it stand out?
+A|What's the best way to warm up after shoveling? Why?
+K|What's the best hot drink on a cold day? Why?
+A|What's the best winter comfort food in the Midwest? Why?
+K|What's the best soup for a snowy day? Why?
+A|What's the best booyah or chili cook-off memory? Why?
+K|What would you name a giant cheese wedge? Why that name?
+A|Have you ever worn a cheesehead, and where?
+K|What's your favorite Wisconsin landmark? Why?
+A|What's the most underrated Wisconsin town? Why?
+K|What's the best Wisconsin waterpark? Why?
+A|What's the best Wisconsin Dells memory? Why?
+K|What's the best Midwest zoo? Why?
+A|What's the best Midwest city to visit? Why?
+K|What's your favorite Midwest lake? Why?
+A|What's the best Lake Michigan beach? Why?
+K|What's the best Lake Superior spot? Why?
+A|What's the best northern Wisconsin cabin memory? Why?
+K|What's the best thing about camping in Wisconsin? Why?
+A|What's the best state park in Wisconsin? Why?
+K|What's the best hiking trail around here? Why?
+A|What's the best bike trail in the Midwest? Why?
+K|What's the best place to see fall colors? Why?
+A|What's the best apple orchard you've visited? Why does it stand out?
+K|What's the best pumpkin patch around here? Why?
+A|What's the best corn maze you've done? Why does it stand out?
+K|What's your favorite thing to pick at a farm? Why?
+A|What's the best farmers market in the Midwest? Why?
+K|What's the best Wisconsin dairy treat? Why?
+A|What's the best cheese shop you've visited? Why does it stand out?
+K|What's the best place to get ice cream around here? Why?
+A|What's the best Friday fish: cod, perch, walleye or bluegill? Why?
+K|What's the best side at a fish fry? Why?
+A|Coleslaw or potato salad with your fish fry? Why?
+K|Rye bread or fries with your fish fry? Why?
+A|What's the best relish tray item at a supper club? Why?
+K|What's your favorite Midwest dessert? Why?
+A|What's the best grasshopper or brandy Alexander you've had? Why does it stand out?
+K|What's the best kringle flavor? Why?
+A|What's the best bakery in Wisconsin? Why?
+K|What's the best Midwest candy? Why?
+A|What's the best Midwest potluck dish? Why?
+K|What's the best hotdish or casserole? Why?
+A|Hotdish or casserole: which word do you use? Why?
+K|What's the best bar or cookie at a Midwest party? Why?
+A|What's the best Jell-O salad you've seen? Why does it stand out?
+K|What's the best Midwest pizza? Why?
+A|Tavern-cut squares or pie slices? Why?
+K|What's the best Midwest burger? Why?
+A|What's the best butter burger you've had? Why does it stand out?
+K|What's the best Midwest sandwich? Why?
+A|What's the best Friday night spot in your town? Why?
+K|What's your favorite Midwest sports team mascot? Why?
+A|What's the best Lambeau Field memory? Why?
+K|Have you ever been to a Packers game? Tell us about it.
+A|What's the best Brewers memory? Why?
+K|Have you ever been to a Brewers game? Tell us about it.
+A|What's the best racing sausage? Why?
+K|Which racing sausage would win? Why that one?
+A|What's the best Bucks memory? Why?
+K|Have you ever been to a Bucks game? Tell us about it.
+A|What's the best Badgers memory? Why?
+K|Have you ever been to a Badgers game? Tell us about it.
+A|What's the best Jump Around moment? Why?
+K|What's the best college town in the Midwest? Why?
+A|What's the best Midwest music festival? Why?
+K|What's the best Summerfest memory? Why?
+A|What's the best polka you've danced? Why does it stand out?
+K|Can you do the chicken dance? Why or why not?
+A|What's the best wedding dance in the Midwest? Why?
+K|What's the best Midwest holiday tradition? Why?
+A|What's the best deer season tradition? Why?
+K|What's the best Fourth of July in a small town? Why?
+A|What's the best Midwest parade? Why?
+K|What's the best Christmas light display around here? Why?
+A|What's the best holiday market in Wisconsin? Why?
+K|What's the best place to go ice skating outdoors? Why?
+A|What's the best snowmobile trail you've ridden? Why does it stand out?
+K|What's the best place to go cross-country skiing? Why?
+A|What's the best downhill ski hill in the Midwest? Why?
+K|What's the best sledding hill in your town? Why?
+A|What's the best thing about the first warm day of spring? Why?
+K|What's the first thing you do when it gets warm? Why?
+A|What's the best Midwest spring tradition? Why?
+K|What's the best thing about Midwest thunderstorms? Why?
+A|What's the best storm-watching story you have?
+K|What's the best thing about fireflies in summer? Why?
+A|What's the best thing about a Midwest summer night? Why?
+K|What's the best thing about a bonfire? Why?
+A|What's the best bonfire snack? Why?
+K|What's the best s'more topping? Why?
+A|What's the best lake game: cornhole, bags or ladder ball? Why?
+K|Bags or cornhole: what do you call it? Why?
+A|What's the best boat ride you've had on a Wisconsin lake? Why does it stand out?
+K|What's the best fishing spot you know? Why?
+A|What's the biggest fish you've caught in the Midwest? Why does it stand out?
+K|What's the best kind of fish to catch? Why?
+A|What's the best Midwest bait shop story?
+K|What's the best thing about a lake cabin? Why?
+A|What's the best cabin tradition? Why?
+K|What's your favorite cabin game? Why?
+A|What's the best cabin meal? Why?
+K|What's the best part of going Up North? Why?
+A|What's the best Up North supper club? Why?
+K|What's the best thing about the Northwoods? Why?
+A|What's the best Northwoods animal sighting you've had? Why does it stand out?
+K|Have you ever seen a bear in the wild? Tell us about it.
+A|Have you ever seen a moose or elk in the wild? Tell us about it.
+K|Have you ever seen a bald eagle? Tell us about it.
+A|What's the best bird you've seen in Wisconsin? Why does it stand out?
+K|What's the best deer story you have?
+A|What's the closest call you've had with a deer on the road? Why?
+K|What's the best thing about Midwest farms? Why?
+A|What's the best farm memory you have? Why does it stand out?
+K|Have you ever milked a cow? Tell us about it.
+A|Have you ever worked on a farm? Tell us about it.
+K|What's the best tractor? Why?
+A|Green or red tractor? Why?
+K|What's the best thing about corn on the cob? Why?
+A|What's the best sweet corn you've had? Why does it stand out?
+K|What's the best Midwest summer fruit? Why?
+A|What's the best strawberry picking spot? Why?
+K|What's the best cherry treat from Door County? Why?
+A|What's the best cherry pie you've had? Why does it stand out?
+K|What's the best fudge you've had in a Midwest tourist town? Why does it stand out?
+A|What's the best Midwest tourist trap? Why?
+K|What's the best roadside attraction in the Midwest? Why?
+A|What's the strangest roadside attraction you've seen in Wisconsin? Why does it stand out?
+K|Have you seen a giant statue on a Midwest road trip? Tell us about it.
+A|What's the best Midwest small-town main street? Why?
+K|What's the best Midwest town name? Why?
+A|What's the hardest Wisconsin town name to pronounce? Why?
+K|Can you say Oconomowoc? Why or why not?
+A|Can you say Menomonee, Ashwaubenon and Kaukauna correctly? Why or why not?
+K|What's the funniest town name you know? Why?
+A|What's the best Wisconsin town for a weekend? Why?
+K|What's the best place in the Fox Valley? Why?
+A|What's the best Fox Valley restaurant? Why?
+K|What's the best Fox Valley park? Why?
+A|What's the best Fox Valley event? Why?
+K|What's the best thing about the Fox River? Why?
+A|What's the best Lake Winnebago memory? Why?
+K|What's the best thing about Appleton, Neenah or Oshkosh? Why?
+A|What's the best Oshkosh memory? Why?
+K|Have you seen the planes at the Oshkosh airshow? Tell us about it.
+A|What's the best airshow plane you've seen? Why does it stand out?
+K|What's the best Green Bay memory? Why?
+A|What's the best Milwaukee memory? Why?
+K|What's the best Madison memory? Why?
+A|What's the best Chicago trip memory? Why?
+K|What's the best Minneapolis trip memory? Why?
+A|What's the best Michigan trip memory? Why?
+K|What's the best Iowa trip memory? Why?
+A|What's the best Minnesota lake you've visited? Why does it stand out?
+K|What's the best Midwest city for a field trip? Why?
+A|What's the best Midwest museum? Why?
+K|What's the best Midwest science museum? Why?
+A|What's the best Midwest art museum? Why?
+K|What's the best Midwest children's museum? Why?
+A|What's the best Midwest history spot? Why?
+K|What's the best Midwest castle or mansion? Why?
+A|What's the best Midwest lighthouse? Why?
+K|What's the best Midwest waterfall? Why?
+A|What's the best Midwest cave? Why?
+K|What's the best Midwest hill or bluff to climb? Why?
+A|What's the best Mississippi River town? Why?
+K|What's the best place to see the Mississippi River? Why?
+A|What's the best riverboat or ferry ride in the Midwest? Why?
+K|What's the best Midwest island? Why?
+A|What's the best Madeline or Washington Island memory? Why?
+K|What's the best Apostle Islands spot? Why?
+A|Have you seen the ice caves on Lake Superior? Tell us about it.
+K|What's the best Midwest sunset spot? Why?
+A|What's the best Midwest stargazing spot? Why?
+K|Have you ever seen the northern lights? Tell us about it.
+A|Where did you see the northern lights? Why?
+K|What's the best Midwest weather saying? Why?
+A|What's the best "Ope" moment you've had? Why does it stand out?
+K|Do you say "Ope"? Why or why not?
+A|What's the most Midwest phrase ever? Why?
+K|What's the best Midwest goodbye story?
+A|How long is a Midwest goodbye at your family's house?
+K|What's the best thing about Midwest people? Why?
+A|What's the most Midwest thing someone has said to you? Why?
+K|What's the nicest thing a neighbor did for you in winter? Why?
+A|What's the best snow-shoveling neighbor story?
+K|What's the best thing to bring to a Midwest potluck? Why?
+A|What's the best church basement meal you've had? Why does it stand out?
+K|What's the best pancake breakfast you've been to? Why does it stand out?
+A|What's the best fundraiser dinner in a small town? Why?
+K|What's the best Midwest diner breakfast? Why?
+A|What's the best Midwest diner pie? Why?
+K|What's the best Midwest malt or shake? Why?
+A|What's the best Midwest root beer stand? Why?
+K|What's the best drive-in restaurant around here? Why?
+A|What's the best drive-in movie theater in the Midwest? Why?
+K|What's the best mini golf around here? Why?
+A|What's the best go-kart track around here? Why?
+K|What's the best bowling alley around here? Why?
+A|What's the best Friday night bowling memory? Why?
+K|What's the best roller rink memory? Why?
+A|What's the best arcade around here? Why?
+K|What's the best swimming hole or beach around here? Why?
+A|What's the best Midwest water ski show? Why?
+K|What's the best place to go tubing? Why?
+A|What's the best Wisconsin river to tube or kayak? Why?
+K|What's the best canoe trip you've taken? Why does it stand out?
+A|What's the best Boundary Waters story?
+K|What's the best Midwest campground? Why?
+A|What's the best Midwest camping disaster story?
+K|What's the best Midwest summer camp memory? Why?
+A|What's the best Midwest 4-H or FFA memory? Why?
+K|What's the best fair ride? Why?
+A|What's the best fair food on a stick? Why?
+K|What's the best thing you've won at a fair? Why does it stand out?
+A|What's the best demolition derby memory? Why?
+K|What's the best tractor pull memory? Why?
+A|What's the best county fair concert? Why?
+K|What's the best Midwest holiday food? Why?
+A|What's the best Midwest Thanksgiving dish? Why?
+K|What's the best Midwest Christmas cookie? Why?
+A|What's the best Midwest New Year's tradition? Why?
+K|What's the best Midwest Halloween tradition? Why?
+A|What's the best Midwest Easter tradition? Why?
+K|What's the best Midwest birthday tradition? Why?
+A|What's the best Midwest wedding tradition? Why?
+K|What's the best Midwest graduation party food? Why?
+A|What's the best graduation party you've been to in the Midwest? Why does it stand out?
+K|What's the best thing about Midwest summers? Why?
+A|What's the worst thing about Midwest summers? Why?
+K|What's the best thing about Midwest winters? Why?
+A|What's the worst thing about Midwest winters? Why?
+K|What's the best thing about Midwest springs? Why?
+A|What's the worst thing about Midwest springs? Why?
+K|What's the best thing about Midwest falls? Why?
+A|What's the worst thing about Midwest falls? Why?
+K|What's the best way to survive a polar vortex? Why?
+A|What's your car survival kit for Wisconsin winters? Why?
+K|What's the coldest you've ever been outside? Why?
+A|What's the best winter coat you've owned? Why does it stand out?
+K|What's your favorite winter hat? Why?
+A|What's the best winter boot brand? Why?
+K|What's the best mitten or glove? Why?
+A|Mittens or gloves for real Wisconsin cold? Why?
+K|What's the best snow fort you've built? Why does it stand out?
+A|What's the best snowball fight you've been in? Why does it stand out?
+K|What's the best winter car story you have?
+A|What's the best story about getting stuck in the snow?
+K|What's the best Midwest road trip snack? Why?
+A|What's the best Midwest gas station? Why?
+K|Kwik Trip or another gas station? Why?
+A|What's the best Kwik Trip item? Why?
+K|What's the best Midwest grocery store? Why?
+A|What's the best Midwest grocery store snack? Why?
+K|What's the best Midwest chip brand? Why?
+A|What's the best Midwest beer? Why?
+K|What's the best Midwest soda? Why?
+A|What's the best Midwest brewery? Why?
+K|What's the best Midwest bratwurst brand? Why?
+A|What's the best Midwest sausage? Why?
+K|What's the best Midwest cheese brand? Why?
+A|What's the best Midwest butter? Why?
+K|What's the best Midwest frozen pizza? Why?
+A|What's the best Midwest frozen pizza brand? Why?
+K|What would you show a visitor first in Wisconsin? Why?
+A|What would you tell a visitor about Wisconsin? Why?
+K|What would you tell a visitor about Midwest winters? Why?
+A|What would you feed a visitor to Wisconsin first? Why?
+K|What's a Midwest thing you'd teach a visitor? Why that one?
+A|What's a Midwest custom visitors find strange? Why that one?
+K|What's the best Midwest sound? Why?
+A|What's the most Midwest sound you can think of? Why?
+K|What's the best Midwest smell? Why?
+A|What's the most Midwest smell? Why?
+K|What's the best Midwest view? Why?
+A|What's the most Midwest view? Why?
+K|Everyone: name a Wisconsin city.
+A|Everyone: name a Midwest food.
+K|Everyone: name a Midwest animal.
+A|Everyone: name a Midwest sports team.
+K|Everyone: say your best "Ope."
+A|Everyone: name a supper club menu item.
+K|Everyone: name a lake.
+A|Everyone: name a Midwest festival.
+K|Everyone: name something you do in the snow.
+A|Everyone: name a Midwest road trip stop.
+K|Would you rather go sledding or ice skating in Wisconsin? Why?
+A|Would you rather go to a Packers game or a Brewers game? Why?
+K|Would you rather visit the Dells or Door County? Why?
+A|Would you rather spend a weekend in Milwaukee or Madison? Why?
+K|Would you rather catch a fish or see a bear? Why?
+A|Would you rather ice fish or snowmobile? Why?
+K|Would you rather eat cheese curds or a brat? Why?
+A|Would you rather have a fish fry or a supper club dinner? Why?
+K|Would you rather go to the State Fair or a county fair? Why?
+A|Would you rather go Up North or to a big city? Why?
+K|Would you rather have a snow day or a lake day? Why?
+A|Would you rather live through winter or mosquito season? Why?
+K|Would you rather see the northern lights or a meteor shower? Why?
+A|Would you rather go to Summerfest or a small-town festival? Why?
+K|Would you rather visit a cheese factory or a candy factory? Why?
+A|Would you rather tour a brewery or a cheese factory? Why?
+K|Would you rather eat custard or ice cream? Why?
+A|Would you rather have custard or a malt? Why?
+K|Would you rather have a cabin on a lake or a farm? Why?
+A|Would you rather fish from a boat or from a dock? Why?
+K|What's your favorite thing about your town? Why?
+A|What's the best thing about your town that tourists miss? Why?
+K|What's the best thing about growing up in the Midwest? Why?
+A|What's the most Midwest childhood memory you have? Why?
+K|What's the best Midwest bedtime story?
+A|What's the best Midwest legend or local tale? Why?
+K|Do you believe in the Hodag? Why or why not?
+A|What's the best Hodag story you know?
+K|What would a Hodag eat?
+A|What would a Hodag do on a Friday night?
+K|What's the best Midwest dog breed? Why?
+A|What's the best dog for Midwest winters? Why?
+K|What's the best place to walk a dog around here? Why?
+A|What's the best dog-friendly brewery or patio around here? Why?
+K|What's the best Midwest bird? Why?
+A|What's the best Midwest birdwatching spot? Why?
+K|What's the best Midwest bug? Why?
+A|What's the worst Midwest bug? Why?
+K|How many mosquito bites have you had in one day?
+A|What's the best mosquito defense? Why?
+K|What's the best Midwest flower? Why?
+A|What's the best Midwest garden vegetable? Why?
+K|What's the best Midwest tree? Why?
+A|What's the best Midwest tree for fall color? Why?
+K|What's the best Midwest weather? Why?
+A|What's the most dramatic Midwest weather change you've seen? Why?
+K|What's the best place to watch a storm roll in? Why?
+A|What's the best Midwest tornado drill memory? Why?
+K|What's the best Midwest rainbow you've seen? Why does it stand out?
+A|What's the best Midwest sunset you've seen? Why does it stand out?
+K|What's the best Midwest summer festival food? Why?
+A|What's the best Midwest summer festival band? Why?
+K|What's the best place to watch fireworks around here? Why?
+A|What's the best Fourth of July lake party you've been to? Why does it stand out?
+K|What's the best Midwest park for a picnic? Why?
+A|What's the best Midwest beer garden? Why?
+K|What's the best thing about a Midwest county park? Why?
+A|What's the best Midwest golf course? Why?
+K|What's the best Midwest hockey memory? Why?
+A|What's the best pond hockey game you've played? Why does it stand out?
+K|What's the best place to skate on a frozen lake? Why?
+A|What's the best ice fishing shanty you've seen? Why does it stand out?
+K|What's the best Midwest snow sculpture you've seen? Why does it stand out?
+A|What's the best winter festival in the Midwest? Why?
+K|What's the best place to watch snow fall? Why?
+A|What's the best Midwest snow day memory as an adult? Why?
+K|What's the best snowplow you've seen? Why does it stand out?
+A|What's the best Midwest winter road trip story?
+K|What's the best Midwest children's book or story?
+A|What's the best Midwest author you know? Why?
+K|What's the best Midwest movie? Why?
+A|What's the best movie set in the Midwest? Why?
+K|What's the best Midwest song? Why?
+A|What's the best Midwest musician? Why?
+K|What's the best Midwest TV show? Why?
+A|What's the best TV show set in Wisconsin? Why?
+K|What's the best place to buy fresh cheese curds? Why?
+A|What's the best Midwest cheese curd test: the squeak? Why?
+K|What's the best cheese to put on a burger? Why?
+A|What's the best Wisconsin cheese pairing? Why?

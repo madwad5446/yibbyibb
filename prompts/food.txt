@@ -1,0 +1,423 @@
+K|What's your ultimate comfort meal? Why?
+A|What food did you hate as a kid but love now? Why?
+K|Everyone: build the perfect pizza, one topping each.
+A|What's the best meal you've ever had? Why does it stand out?
+K|What's your favorite snack after school or work? Why?
+A|What dish are you famous for making? Why?
+K|If you could only eat one food forever, what would it be? Why?
+A|What's the most unusual food you've ever tried? Why?
+K|What's your favorite kind of sandwich? Why?
+A|What's your go-to order at a restaurant? Why?
+K|What's the best dessert in the world? Why?
+A|What food could you never give up? Why?
+K|What's your favorite breakfast? Why?
+A|What's your favorite food to cook for others? Why?
+K|What's your favorite thing to dip in ketchup? Why?
+A|What's a food you'll never try again? Why that one?
+K|What's the best ice cream flavor? Why?
+A|What's the best restaurant in town? Why?
+K|What's your favorite fruit? Why?
+A|What's your favorite food from another country? Why?
+K|What's your favorite thing to put on pancakes? Why?
+A|What's your favorite holiday dish? Why?
+K|What's the best kind of cookie? Why?
+A|What food reminds you of home? Why?
+K|What's your favorite kind of soup? Why?
+A|What's your favorite food truck? Why?
+K|What's the yummiest smell in a kitchen? Why?
+A|What's your guilty pleasure snack? Why?
+K|What's your favorite pasta? Why?
+A|What's the best thing you've ever eaten at a fair? Why does it stand out?
+K|What's your favorite pizza topping? Why?
+A|What's the most expensive meal you've ever had? Why?
+K|What's your favorite vegetable? Why?
+A|What's your favorite drink to order? Why?
+K|What's your favorite kind of cake? Why?
+A|What's your secret ingredient? Why?
+K|What food do you like that other people think is weird? Why?
+A|What's the best street food you've had? Why does it stand out?
+K|What's your favorite kind of cheese? Why?
+A|What's your favorite food memory? Why?
+K|What's your favorite candy? Why?
+A|What's your favorite food to grill? Why?
+K|What's your favorite kind of taco? Why?
+A|What's your favorite cuisine? Why?
+K|What would you put in the perfect lunchbox? Why?
+A|What's your favorite breakfast spot? Why?
+K|What's your favorite food to eat with your hands? Why?
+A|What's a food you've always wanted to try? Why?
+K|What's your favorite kind of pie? Why?
+A|What's the best thing to order at a diner? Why?
+K|What's your favorite cereal? Why?
+A|What's your favorite comfort food when you're sick? Why?
+K|What's your favorite thing to bake? Why?
+A|What's the best burger you've ever had? Why does it stand out?
+K|What's the best thing to eat at a birthday party? Why?
+A|What's your favorite food in a can? Why?
+K|What's your favorite kind of popcorn? Why?
+A|What's your favorite sauce or condiment? Why?
+K|What's your favorite holiday treat? Why?
+A|What's a food you love that's hard to find? Why that one?
+K|What's your favorite kind of muffin? Why?
+A|What's your favorite cheap meal? Why?
+K|What's your favorite smoothie? Why?
+A|What's the best food you've had on vacation? Why does it stand out?
+K|What food would you serve to an alien? Why?
+A|What's your favorite thing to order for delivery? Why?
+K|What's your favorite food at a picnic? Why?
+A|What's your favorite kind of bread? Why?
+K|What's your favorite way to eat potatoes? Why?
+A|What's a food you've made from scratch that you're proud of? Why?
+K|What's your favorite cracker? Why?
+A|What's your favorite pizza place? Why?
+K|What's your favorite food at the movies? Why?
+A|What's your favorite food to share? Why?
+K|What's your favorite kind of juice? Why?
+A|What's your favorite thing to put on a burger? Why?
+K|What's your favorite kind of noodles? Why?
+A|What's your favorite thing to eat at a ballgame? Why?
+K|What's your favorite food that is green? Why?
+A|What's your favorite late-night snack? Why?
+K|What's your favorite food that is red? Why?
+A|What's your favorite kind of chili? Why?
+K|If you were a food, what would you be? Why?
+A|What's your favorite food that's healthy? Why?
+K|What's your favorite kind of berry? Why?
+A|What's your favorite food that's terrible for you? Why?
+K|What's the best thing to eat on a hot day? Why?
+A|What's the best thing to eat on a cold day? Why?
+K|What's your favorite kind of nut or seed? Why?
+A|What's your favorite food to bring to a potluck? Why?
+K|What's your favorite thing to make with a parent or grandparent? Why?
+A|What's a recipe that's been in your family for years? Why that one?
+K|What's your favorite thing to eat for dinner? Why?
+A|What's your favorite food from a gas station? Why?
+K|What's your favorite sandwich spread? Why?
+A|What's your favorite thing to make in a slow cooker? Why?
+K|What's your favorite kind of pancake topping? Why?
+A|What's your favorite kind of wing sauce? Why?
+K|What's your favorite kind of fish to eat? Why?
+A|What's your favorite thing to make on a flat-top or griddle? Why?
+K|What's your favorite kind of yogurt? Why?
+A|What's your favorite fancy food? Why?
+K|What's the best snack for a road trip? Why?
+A|What's your favorite cocktail or mocktail? Why?
+K|What's your favorite kind of apple? Why?
+A|What's the best way to cook an egg? Why?
+K|What's your favorite kind of cupcake? Why?
+A|What's your favorite breakfast sandwich? Why?
+K|What's your favorite food to eat at a sleepover? Why?
+A|What's your favorite seafood dish? Why?
+K|What's your favorite kind of chip? Why?
+A|What's your favorite kind of steak? Why?
+K|What's your favorite food that crunches? Why?
+A|What's the best thing to eat after a long day? Why?
+K|What's your favorite kind of dip? Why?
+A|What's your favorite kind of salad? Why?
+K|What's your favorite fruit to put in a smoothie? Why?
+A|What's a food you thought you'd hate but love? Why that one?
+K|What's your favorite kind of cookie dough? Why?
+A|What's your favorite holiday drink? Why?
+K|Everyone: name a food that starts with the first letter of your name.
+A|What's your favorite kind of pizza crust? Why?
+K|What's your favorite thing to eat at a campfire? Why?
+A|What's the best brunch dish? Why?
+K|What's your favorite snack to share with friends? Why?
+A|What's your favorite food from your childhood? Why?
+K|What's your favorite food at grandma's house? Why?
+A|What's your favorite takeout cuisine? Why?
+K|What's your favorite kind of ice pop? Why?
+A|What's your favorite food to eat outdoors? Why?
+K|What's your favorite kind of macaroni? Why?
+A|What's your favorite food pairing that sounds weird? Why?
+K|What's your favorite food at a buffet? Why?
+A|What's your favorite thing to put in an omelet? Why?
+K|What would be on your perfect plate of nachos? Why?
+A|What's your favorite bakery treat? Why?
+K|What's your favorite food to eat with a spoon? Why?
+A|What's your favorite food from a farmers market? Why?
+K|What's your favorite kind of hot dog? Why?
+A|What's the best thing to eat at 2 a.m.? Why?
+K|What's your favorite food that starts with P? Why?
+A|What's your favorite cheese pairing? Why?
+K|What's your favorite kind of jam or jelly? Why?
+A|What's your favorite bar food? Why?
+K|What's your favorite lunch? Why?
+A|What's your favorite food that reminds you of summer? Why?
+K|What's your favorite food that reminds you of winter? Why?
+A|What's your favorite dish to order at a Mexican restaurant? Why?
+K|What's your favorite dish to order at a Chinese restaurant? Why?
+A|What's your favorite dish to order at an Italian restaurant? Why?
+K|What's your favorite kind of soup to dunk bread in? Why?
+A|What's your favorite dish to order at a Thai restaurant? Why?
+K|What's your favorite food to eat at the beach? Why?
+A|What's your favorite dish to order at an Indian restaurant? Why?
+K|What's your favorite food shaped like an animal? Why?
+A|What's your favorite dish to order at a sushi restaurant? Why?
+K|What's your favorite kind of pudding? Why?
+A|What's your favorite dish to order at a steakhouse? Why?
+K|What's your favorite dessert to share? Why?
+A|What's your favorite food that's spicy? Why?
+K|What's the best food to eat on a birthday? Why?
+A|What's a meal that's worth waiting in line for? Why that one?
+K|What's your favorite food to eat in the car? Why?
+A|What's your favorite fried food? Why?
+K|What's your favorite kind of fruit snack? Why?
+A|What's your favorite kind of potato salad? Why?
+K|What's your favorite food that you can make yourself? Why?
+A|What's your favorite thing on a charcuterie board? Why?
+K|What's your favorite food to eat on a holiday? Why?
+A|What's a kitchen fail you'll never forget? Why that one?
+K|What's your favorite way to eat eggs? Why?
+A|What's your favorite food that's better the next day? Why?
+K|What's the strangest ice cream flavor you'd try? Why?
+A|What's a dish you'd love to learn how to make?
+K|What's your favorite kind of sauce for pasta? Why?
+A|What's your favorite food smell? Why?
+K|What's your favorite food to dip in chocolate? Why?
+A|What's your favorite dish at a holiday dinner? Why?
+K|What's your favorite food at a pizza party? Why?
+A|What's your favorite kind of sausage? Why?
+K|If you opened a restaurant, what would you serve? Why?
+A|What's your favorite dish to make on a weeknight? Why?
+K|What's your favorite food that comes in a bowl? Why?
+A|What's your favorite dish at Thanksgiving? Why?
+K|What's your favorite sweet breakfast? Why?
+A|What's your favorite savory breakfast? Why?
+K|What's your favorite cold food? Why?
+A|What's your favorite food with gravy? Why?
+K|What's your favorite food to eat with a fork? Why?
+A|What's your favorite kind of pickle? Why?
+K|What's your favorite kind of melon? Why?
+A|What's your favorite kind of dumpling? Why?
+K|What's your favorite food to put on a stick? Why?
+A|What's your favorite kind of sandwich bread? Why?
+K|What's your favorite food from a bakery? Why?
+A|What's your favorite food you only get once a year? Why?
+K|What's your favorite food at a carnival? Why?
+A|What's your favorite casserole? Why?
+K|What's your favorite kind of grilled cheese? Why?
+A|What's your favorite food to order at a bar? Why?
+K|What's your favorite thing to eat for a snack at school? Why?
+A|What's your favorite dish to order at breakfast? Why?
+K|What's your favorite kind of chicken? Why?
+A|What's your favorite thing to marinate? Why?
+K|What's your favorite kind of fruit pie? Why?
+A|What's your favorite thing to eat with rice? Why?
+K|Everyone: name a food you'd want on a desert island.
+A|What's the most adventurous dish you've ever ordered? Why does it stand out?
+K|What's your favorite food to eat with ketchup? Why?
+A|What's your favorite kind of soup at a restaurant? Why?
+K|What's your favorite food with sprinkles? Why?
+A|What's your favorite food to cook over a campfire? Why?
+K|What's your favorite kind of trail mix? Why?
+A|What's your favorite food you'd recommend to a tourist? Why?
+K|What's your favorite kind of granola bar? Why?
+A|What's your favorite food that reminds you of a trip? Why?
+K|What's your favorite kind of bagel? Why?
+A|What's your favorite thing to put in a sandwich wrap? Why?
+K|What's your favorite food to eat at a party? Why?
+A|What's your favorite food to eat before a big game? Why?
+K|What's your favorite food you've grown yourself? Why?
+A|What's your favorite food made by a friend? Why?
+K|What's your favorite kind of frosting? Why?
+A|What's your favorite food at a wedding? Why?
+K|What's your favorite food that's orange? Why?
+A|What's your favorite food that's salty? Why?
+K|What's your favorite food that's sour? Why?
+A|What's your favorite pizza style: thin, deep dish or New York? Why?
+K|What's your favorite food that's sweet and salty? Why?
+A|What's your favorite dish with mushrooms? Why?
+K|What's your favorite food that's squishy? Why?
+A|What's a food trend you love? Why that one?
+K|What's your favorite food to eat at a cookout? Why?
+A|What's a food trend you can't stand? Why that one?
+K|What's your favorite food for a picnic in the park? Why?
+A|What's your favorite way to eat avocado? Why?
+K|What's your favorite kind of cereal bar? Why?
+A|What's your favorite bean dish? Why?
+K|What's your favorite food you could eat for every meal? Why?
+A|What's your favorite kind of jerky? Why?
+K|What's your favorite food at a holiday party? Why?
+A|What's your favorite food to pair with coffee? Why?
+K|What's your favorite food to make in the microwave? Why?
+A|What's your favorite way to eat a tomato? Why?
+K|What's your favorite food that's round? Why?
+A|What's your favorite kind of dressing? Why?
+K|What's your favorite food that's crunchy and sweet? Why?
+A|What's your favorite food at a fish fry? Why?
+K|What's your favorite sandwich to dunk in soup? Why?
+A|What's your favorite food that uses cheese? Why?
+K|What's your favorite kind of crepe or waffle topping? Why?
+A|What's your favorite kind of brat topping? Why?
+K|What's your favorite food to eat on the couch? Why?
+A|What's your favorite food at a food festival? Why?
+K|What's your favorite kind of muffin top? Why?
+A|What's your favorite food to eat on a boat? Why?
+K|What's your favorite food to make at a cooking class? Why?
+A|What's your favorite food you've had at a friend's house? Why?
+K|What's your favorite snack food with a funny name? Why?
+A|What's the best thing you've ever eaten from a vending machine? Why does it stand out?
+K|What's your favorite kind of fruit salad? Why?
+A|What's your favorite food you can't make at home? Why?
+K|What's your favorite thing to eat on toast? Why?
+A|What's your favorite soup to make from scratch? Why?
+K|What's your favorite kind of cinnamon treat? Why?
+A|What's your favorite kind of noodle soup? Why?
+K|What's your favorite food at a farm stand? Why?
+A|What's your favorite kind of pie crust? Why?
+K|What would you name a new candy bar? Why that name?
+A|What's your favorite sandwich shop order? Why?
+K|Everyone: describe your favorite food without saying its name.
+A|What's your favorite food for a crowd? Why?
+K|What's your favorite food to dip in ranch? Why?
+A|What's your favorite food that's grilled? Why?
+K|What's your favorite kind of fruit to eat frozen? Why?
+A|What's your favorite food to eat on a holiday morning? Why?
+K|What's your favorite food at a hockey or basketball game? Why?
+A|What's your favorite food at an Irish pub? Why?
+K|What's your favorite food with peanut butter? Why?
+A|What's your favorite food with bacon? Why?
+K|What's your favorite food with honey? Why?
+A|What's your favorite food with garlic? Why?
+K|What's your favorite food with cinnamon? Why?
+A|What's your favorite food with lemon? Why?
+K|What's your favorite food with chocolate? Why?
+A|What's your favorite food with a fried egg on top? Why?
+K|What's your favorite food with cheese on top? Why?
+A|What's your favorite food with hot sauce? Why?
+K|What's your favorite kind of sandwich cookie? Why?
+A|What's your favorite food at a holiday market? Why?
+K|What's your favorite kind of fruit juice popsicle? Why?
+A|What's your favorite food you'd bring to a tailgate? Why?
+K|What's your favorite food that you eat cold? Why?
+A|What's your favorite food you'd serve at a dinner party? Why?
+K|What's your favorite food you'd bring to a class party? Why?
+A|What's the best food for a game night? Why?
+K|What's your favorite kind of snack mix? Why?
+A|What's your favorite kind of slider? Why?
+K|What's your favorite food to help make? Why?
+A|What's your favorite cooking show? Why?
+K|What food would you invent if you could? Why?
+A|What's your favorite kitchen gadget? Why?
+K|What's your favorite kind of sundae? Why?
+A|What's your favorite food to eat at a lake cabin? Why?
+K|What's your favorite food that goes with milk? Why?
+A|What's your favorite kind of breakfast potato? Why?
+K|What's your favorite fruit to eat with yogurt? Why?
+A|What's your favorite food at an all-you-can-eat place? Why?
+K|What's your favorite soft food? Why?
+A|What's your favorite food to order when you can't decide? Why?
+K|What's your favorite snack you'd take on a hike? Why?
+A|What's your favorite dish with shrimp? Why?
+K|What's your favorite food at a ball park? Why?
+A|What's your favorite food to cook on a Sunday? Why?
+K|What's your favorite food at a sleepover breakfast? Why?
+A|What's your favorite dish with a crispy topping? Why?
+K|What's your favorite food that's fun to eat? Why?
+A|What's your favorite food you could eat every day for a month? Why?
+K|What's your favorite food that you made up? Why?
+A|What's your favorite dish you learned from someone else? How has it helped you?
+K|What's your favorite food that's messy? Why?
+A|What's your favorite food that's worth the mess? Why?
+K|What's your favorite kind of pretzel? Why?
+A|What's your favorite food to bring camping? Why?
+K|What's your favorite food to make into a face? Why?
+A|What's your favorite food that's fun to share? Why?
+K|What's your favorite food you'd want at your birthday party? Why?
+A|What's your favorite dish to impress someone? Why?
+K|What's your favorite food that's a color of the rainbow? Why?
+A|What's your favorite food that's simple but perfect? Why?
+K|What's your favorite food you'd want on the moon? Why?
+A|What's your favorite meal to eat alone? Why?
+K|What's your favorite food that's warm and cozy? Why?
+A|What's your favorite restaurant you've only been to once? Why?
+K|What's your favorite food in a sandwich bag? Why?
+A|What's your favorite meal for a celebration? Why?
+K|What's your favorite food to eat when it snows? Why?
+A|What's your favorite hole-in-the-wall restaurant? Why?
+K|What's your favorite food at a farm? Why?
+A|What's your favorite meal to eat on a road trip? Why?
+K|What's your favorite food at a holiday parade? Why?
+A|What's your favorite food you only eat on vacation? Why?
+K|Everyone: name your favorite food in three seconds!
+A|What's your favorite pizza topping combo nobody else likes? Why?
+K|What's your favorite food that's long and stringy? Why?
+A|What's your favorite kind of fries? Why?
+K|What's your favorite food that jiggles? Why?
+A|What's your favorite kind of onion ring? Why?
+K|What's your favorite food that's bubbly? Why?
+A|What's your favorite kind of sub sandwich? Why?
+K|What's your favorite food with marshmallows? Why?
+A|What's your favorite food that makes you feel fancy? Why?
+K|What's your favorite food with a funny shape? Why?
+A|What's your favorite food to cook in the summer? Why?
+K|What's your favorite kind of toast? Why?
+A|What's your favorite food to cook in the winter? Why?
+K|What's your favorite food you'd feed a dinosaur? Why?
+A|What's your favorite food you'd serve a celebrity? Why?
+K|What's your favorite food with caramel? Why?
+A|What's your favorite food you can make in 10 minutes? Why?
+K|What's your favorite food you can make with no cooking? Why?
+A|What's your favorite meal you've had at someone's home? Why?
+K|What's your favorite food that tastes like a holiday? Why?
+A|What's your favorite dish from a cookbook? Why?
+K|What's your favorite cheese to snack on? Why?
+A|What's your favorite food to pair with a cold drink? Why?
+K|What's your favorite thing to eat with a straw? Why?
+A|What's your favorite food you discovered recently? Why?
+A|What's your favorite food you ate on a holiday as a kid? Why?
+K|What's your favorite food to have at a sleepover? Why?
+A|What's a meal that always makes you feel better? Why that one?
+K|What's the best smoothie mix you've ever tried? Why does it stand out?
+A|What's your favorite dish you'd order again and again? Why?
+K|What's your favorite food to put syrup on? Why?
+A|What's the best food pairing with cheese curds? Why?
+K|What's your favorite crunchy vegetable? Why?
+A|What's your favorite food to eat on a patio? Why?
+K|What's your favorite food to eat in the morning on weekends? Why?
+A|What's the best potluck dish you've ever tasted? Why does it stand out?
+K|What's your favorite food to dip in cheese? Why?
+A|What's a local food you think everyone should try? Why that one?
+K|What's a food you could eat a whole bowl of? Why that one?
+A|What's the most memorable thing you've eaten at a wedding? Why does it stand out?
+K|What's your favorite food at a holiday breakfast? Why?
+A|What's your favorite ethnic grocery store find? Why?
+K|What's your favorite food to eat with chopsticks? Why?
+A|What's a food that's better homemade than store-bought? Why that one?
+K|What's your favorite food to eat after swimming? Why?
+A|What's a food that's better store-bought than homemade? Why that one?
+K|What's a fruit you'd like to try? Why that one?
+A|What's your favorite thing to make with leftovers? Why?
+K|What's your favorite food at the zoo? Why?
+A|What's the best thing you've ever had at a food hall? Why does it stand out?
+K|What's your favorite food with a surprise inside? Why?
+A|What's your favorite fall food? Why?
+K|What's your favorite spring treat? Why?
+A|What's your favorite food you'd cook for your family? Why?
+K|What's the yummiest thing you've ever made? Why?
+A|What's your favorite meal at a supper club? Why?
+K|What's your favorite food to roast on a stick? Why?
+A|What's a restaurant you'd love to visit someday? Why that one?
+K|What's your favorite food at a holiday cookie swap? Why?
+A|What's the best thing to eat while watching a game? Why?
+K|What's your favorite kind of crunchy cereal? Why?
+A|What's the spiciest thing you've ever eaten? Why?
+K|What's your favorite food to eat at the park? Why?
+A|What's your favorite food you've had at a church supper or community dinner? Why?
+K|What's your favorite food to eat after school? Why?
+A|What's your favorite dish with sweet potatoes? Why?
+K|What's your favorite food you eat with a toothpick? Why?
+A|What's your favorite food with a crispy crust? Why?
+K|What's your favorite food to eat at the fair? Why?
+A|What's the best appetizer you've ever ordered? Why does it stand out?
+K|What's your favorite food that's sticky? Why?
+A|What's your favorite meal to cook outside? Why?
+K|What's your favorite food that's fun to build? Why?
+A|What's the best soup you've had at a restaurant? Why does it stand out?
+K|What's your favorite food to bring to a friend's house? Why?
+A|What's a dessert that's worth the calories? Why that one?
+K|What's your favorite thing to eat with whipped cream? Why?
+A|What's your favorite thing to cook in a cast iron pan? Why?
+K|What's your favorite food at a cafeteria? Why?
+A|What's your favorite dish with lots of vegetables? Why?

@@ -1,0 +1,399 @@
+A|What's the first thing you'd buy if you won the lottery? Why?
+A|What's the best $20 you've ever spent? Why does it stand out?
+A|What's something you'll always splurge on? Why?
+K|What would you buy with a hundred dollars? Why?
+A|What's something you refuse to spend money on? Why?
+K|What would you do with a jar full of coins?
+A|What's the best deal you've ever gotten? Why does it stand out?
+K|What would you buy at a toy store with a gift card? Why?
+A|What's a purchase that changed your life? Why that one?
+K|What would you sell at a lemonade stand besides lemonade? Why?
+A|What's the most expensive thing you've ever bought on impulse? Why?
+K|What would you save up for? Why?
+A|What's a free thing that feels like a luxury? Why that one?
+K|What would you buy for your family with a hundred dollars? Why?
+A|What's your favorite free activity? Why?
+K|What's the best thing you ever bought with your own money? Why does it stand out?
+A|What's a cheap thing that brings you joy? Why that one?
+K|How would you earn money if you were a kid with a business?
+A|What was your first big purchase? Why?
+K|What would you name your own store? Why that name?
+A|What's something worth paying extra for? Why?
+K|What would you buy at a candy store with five dollars? Why?
+A|What's something people overspend on? Why?
+K|What would you buy for a friend with ten dollars? Why?
+A|What's the best gift under $25? Why?
+K|What would you do if you found a dollar on the ground?
+A|What would you do if you found a hundred dollars on the ground?
+K|What would you buy at a garage sale? Why?
+A|What's the best thing you've found at a garage sale? Why does it stand out?
+K|What's the coolest coin you've ever seen? Why does it stand out?
+A|Do you collect coins, stamps or anything valuable? Why?
+K|What would you buy for your pet? Why?
+A|What's the most you've spent on a pet? Why?
+K|What would you buy at a fair? Why?
+A|What's the best money you spend each month? Why?
+K|What would you do with a million pennies?
+A|What would you do with a million dollars?
+K|What would you buy with a magic credit card for one day? Why?
+A|What would you buy with unlimited money for one hour? Why?
+K|What would you buy for your school? Why?
+A|What would you buy for your town? Why?
+K|What's something you want that doesn't cost anything? Why?
+A|What's the best thing in life that's free? Why?
+K|What would you sell at your own garage sale? Why?
+A|What's something you'd never sell? Why?
+K|What job would you do to earn money for a toy? Why?
+A|What was your first way of earning money? Why?
+K|How much would you charge to walk a dog?
+A|How much would you pay someone to do your least favorite chore?
+K|What would you buy at a bookstore? Why?
+A|What's a subscription you'd never cancel? Why that one?
+K|What would you buy at a sporting goods store? Why?
+A|What's a subscription you should cancel? Why that one?
+K|What's the best thing about saving money? Why?
+A|What's your best money-saving tip? Why?
+K|What's the hardest thing to save up for? Why?
+A|What's the hardest thing you've saved up for? Why does it stand out?
+K|What would you do with a piggy bank full of money?
+A|What would you do with a surprise bonus?
+K|What would you buy at an ice cream truck with five dollars? Why?
+A|What's the best splurge you've made on food? Why does it stand out?
+K|What would you trade your lunch for? Why?
+A|What's the best trade you've ever made? Why does it stand out?
+K|What would you trade a toy for? Why?
+A|What's something you bartered for instead of buying? Why?
+K|What would you buy at a museum gift shop? Why?
+A|What's the best souvenir worth the money? Why?
+K|What would you buy with your birthday money? Why?
+A|What would you do with an extra paycheck?
+K|What would you buy for your grandparents? Why?
+A|What would you buy your parents if money were no object? Why?
+K|What would you buy for your teacher? Why?
+A|What's a thoughtful gift that costs almost nothing? Why that one?
+K|What would you buy at a farmers market? Why?
+A|What's a local business you love to support? Why that one?
+K|What would you buy at a holiday market? Why?
+A|What's the best holiday gift you've given on a budget? Why does it stand out?
+K|What would you buy to make your room awesome? Why?
+A|What would you buy to upgrade your home? Why?
+K|What would you buy for a sleepover? Why?
+A|What would you buy for the perfect party? Why?
+K|What would you buy for a road trip? Why?
+A|What would you buy for the perfect vacation? Why?
+K|What would you buy for a snow day? Why?
+A|What's the best purchase for winter? Why?
+K|What would you buy for summer? Why?
+A|What's the best purchase for summer? Why?
+K|What would you buy if you owned a zoo? Why?
+A|What would you buy if you owned a sports team? Why?
+K|What would you buy if you owned a castle? Why?
+A|What would you buy if you owned an island? Why?
+K|What would you buy if you owned a toy company? Why?
+A|What would you buy if you owned a restaurant? Why?
+K|What would you buy if you had a robot helper? Why?
+A|What would you buy if you had a personal shopper? Why?
+K|What would be the best thing to buy at a dollar store? Why?
+A|What's the best dollar store find? Why?
+K|What would you buy with a coupon for anything? Why?
+A|What's the best coupon or discount you've ever used? Why does it stand out?
+K|What's a fun way to earn money? Why that one?
+A|What's a fun side hustle you've had? Why?
+K|What's the funniest thing you'd spend money on? Why?
+A|What's the funniest thing you've spent money on? Why does it stand out?
+K|What's something you'd buy for everyone in your class? Why?
+A|What's something you'd buy for everyone in this room? Why?
+K|What's something you'd buy a stranger? Why?
+A|What's a random act of kindness you'd fund? Why that one?
+K|What's something you'd buy to help animals? Why?
+A|What's a charity you'd love to support? Why that one?
+K|What's something you'd buy to help the planet? Why?
+A|What's a cause you'd donate to? Why that one?
+K|What would you buy at a pet store with fifty dollars? Why?
+A|What's the best pet product you've bought? Why does it stand out?
+K|What would you buy at a hardware store? Why?
+A|What's a tool worth spending money on? Why that one?
+K|What would you buy at a music store? Why?
+A|What's an instrument worth the money? Why that one?
+K|What would you buy at a bakery? Why?
+A|What's a bakery item worth the price? Why that one?
+K|What would you buy at an airport shop? Why?
+A|What's the most overpriced airport item? Why?
+K|What would you buy at a gas station? Why?
+A|What's the best gas station purchase? Why?
+K|What would you buy at a craft store? Why?
+A|What's a hobby that's worth the money? Why that one?
+K|What would you buy at a shoe store? Why?
+A|What's the best pair of shoes you've invested in? Why does it stand out?
+K|What would you buy at a clothes store? Why?
+A|What's a clothing item worth spending more on? Why that one?
+K|What would you buy at a game store? Why?
+A|What's a game worth every penny? Why that one?
+K|What would you buy at a theme park? Why?
+A|What's a theme park expense worth it? Why that one?
+K|What would you buy at a sporting event? Why?
+A|What's the most you'd pay for a ticket? Why?
+K|What would you buy at a movie theater? Why?
+A|What's a concert ticket worth any price? Why that one?
+K|What would you buy at a toy store with no limit? Why?
+A|What would you buy at a car dealership with no limit? Why?
+K|What would you buy at a grocery store with no limit? Why?
+A|What would you buy at a home store with no limit? Why?
+K|What's the most money you've ever seen at once? Why?
+A|What's the most money you've ever carried in cash? Why?
+K|What's a good way to share money? Why that one?
+A|What's a fair way to split a bill? Why that one?
+K|What's a good reason to save money? Why that one?
+A|What's a good reason to spend money? Why that one?
+K|What would you buy if you won a contest? Why?
+A|What would you buy with a tax refund? Why?
+K|What would you do with your allowance?
+A|What did you do with your allowance as a kid? Why?
+K|What would you buy if you had a million tickets at an arcade? Why?
+A|What's the best arcade prize you've ever won? Why does it stand out?
+K|What would you buy at a carnival prize stand? Why?
+A|What's a carnival game worth the money? Why that one?
+K|What would you buy for a holiday gift exchange? Why?
+A|What's the best white elephant gift you've seen? Why does it stand out?
+K|What would you buy for a new baby? Why?
+A|What's the best baby gift? Why?
+K|What would you buy for a wedding? Why?
+A|What's the best wedding gift? Why?
+K|What would you buy for a birthday party? Why?
+A|What's the best birthday gift for an adult? Why?
+K|What would you buy for a graduation? Why?
+A|What's the best graduation gift? Why?
+K|What would you buy for a housewarming? Why?
+A|What's the best housewarming gift? Why?
+K|What would you buy for a teacher? Why?
+A|What's the best gift for a coworker? Why?
+K|What's something that costs a lot but is worth it? Why?
+A|What's something that costs a lot and isn't worth it? Why?
+K|What's something that costs a little but is awesome? Why?
+A|What's something that costs a little and is totally worth it? Why?
+K|What's a toy that's worth more than it looks? Why that one?
+A|What's an item from your childhood worth money now? Why that one?
+K|What would you buy for your future self? Why?
+A|What would you invest in if you had to pick one thing? Why?
+K|What would you buy at a toy auction? Why?
+A|What would you bid on at an auction? Why?
+K|What would you sell at a bake sale? Why?
+A|What's the best fundraiser you've seen? Why does it stand out?
+K|What would you do with a bag of gold coins?
+A|What would you do with a treasure chest?
+K|What would you buy at a pirate shop? Why?
+A|What would you do with a pirate's treasure?
+K|What would you buy in a store on the moon? Why?
+A|What would you buy in a store from the future? Why?
+K|What would you buy in a store from the past? Why?
+A|What would you buy if you could time travel with money? Why?
+K|What would you trade for a pet dragon? Why?
+A|What would you trade for a lifetime of free pizza? Why?
+K|What would you trade for a day off school? Why?
+A|What would you trade for a day off work? Why?
+K|What would you do with free ice cream for a year?
+A|What would you do with free coffee for a year?
+K|What would you do with free movies for a year?
+A|What would you do with free flights for a year?
+K|What would you do with free toys for a year?
+A|What would you do with free gas for a year?
+K|What would you do with free books for a year?
+A|What would you do with free groceries for a year?
+K|What's a fun job for earning money in summer? Why that one?
+A|What's the best summer job for a teenager? Why?
+K|What's a fun job for earning money in winter? Why that one?
+A|What's the best way to make extra money in winter? Why?
+K|What's the best thing to buy with your own money? Why?
+A|What's the most satisfying purchase you've made? Why?
+K|What's a fun way to save money? Why that one?
+A|What's a fun budget challenge you've tried? Why?
+K|What's a funny name for a piggy bank? Why that one?
+A|What's your most unusual savings goal? Why?
+K|What's the coolest thing in a store window? Why?
+A|What's a store you could spend way too much at? Why that one?
+K|What would be in your dream shopping cart? Why?
+A|What's in your online shopping cart right now? Why?
+K|What's the best thing at a yard sale? Why?
+A|What's a thrift store find you're proud of? Why?
+K|What's a fun thing to do that's free? Why that one?
+A|What's a free date idea you love? Why that one?
+K|What would you buy for the whole world? Why?
+A|What would you buy for your hometown? Why?
+K|What's a fun way to spend a gift card? Why that one?
+A|What's a gift card you'd love to get? Why that one?
+K|What would you buy at a store with only one thing for sale? Why?
+A|What would you stock in your own store? Why?
+K|What's a funny thing to put on a shopping list? Why that one?
+A|What's always on your shopping list? Why?
+K|What would you buy at the North Pole? Why?
+A|What's the best holiday sale you've shopped? Why does it stand out?
+K|What would you buy at a beach shop? Why?
+A|What's a vacation purchase you regret? Why that one?
+K|What would you buy at a space store? Why?
+A|What's an impulse buy you love? Why that one?
+K|What would you buy if candy were free? Why?
+A|What would you buy if everything were half off? Why?
+K|What would you buy if toys were free? Why?
+A|What would you buy if cars were free? Why?
+K|What would you do if your piggy bank talked?
+A|What would your wallet say about you?
+K|Everyone: name something you'd buy with one dollar.
+A|Everyone: name the best thing you bought this year.
+K|Everyone: name a store you love.
+A|Everyone: name a brand you're loyal to.
+K|Everyone: name something you're saving up for.
+A|Everyone: name a splurge you don't regret.
+K|What's the best part of shopping? Why?
+A|What's the worst part of shopping? Why?
+K|What's the most fun store to visit? Why?
+A|What's the most boring store to visit? Why?
+K|What would you buy at a robot store? Why?
+A|What gadget are you saving up for? Why?
+K|What would you buy at a dinosaur store? Why?
+A|What collectible would you invest in? Why?
+K|What would you buy at a unicorn store? Why?
+A|What's a luxury brand you'd love to own something from? Why that one?
+K|What would you buy at a superhero store? Why?
+A|What's a piece of memorabilia you'd love to own? Why that one?
+K|What would you buy for a dog's birthday? Why?
+A|What's the funniest pet gift you've seen? Why does it stand out?
+K|What would you buy at a zoo gift shop? Why?
+A|What's the best museum gift shop you've visited? Why does it stand out?
+K|What would you buy at an aquarium gift shop? Why?
+A|What's the best gift shop purchase you've made? Why does it stand out?
+K|What would you buy at a ballpark? Why?
+A|What's the most overpriced stadium food? Why?
+K|What would you buy at a toy store for a baby? Why?
+A|What's a gift that's always appreciated? Why that one?
+K|What would you buy at an ice cream shop for your family? Why?
+A|What's a treat you buy yourself after a long week? Why that one?
+K|What would you buy for your best friend's birthday? Why?
+A|What's the best gift you've given a best friend? Why does it stand out?
+K|What would you do if you won a shopping spree?
+A|Where would you want a free shopping spree? Why?
+K|What would you do with a magic coin that always comes back?
+A|What would you do if money grew on trees?
+K|What would you buy if you were a king or queen? Why?
+A|What would you buy if you were a famous celebrity? Why?
+K|What would you buy if you were a superhero? Why?
+A|What would you buy if you were a billionaire for a day? Why?
+K|What would you buy for your town's park? Why?
+A|What would you buy for your town's library? Why?
+K|What would you buy for your school playground? Why?
+A|What would you buy for your local school? Why?
+K|What would you buy for animals at a shelter? Why?
+A|What would you buy for a local charity? Why?
+K|What would you buy for a family in need? Why?
+A|How would you help someone with a surprise gift?
+K|What's a fun way to earn a reward? Why that one?
+A|What's a reward you give yourself for hitting a goal? Why that one?
+K|What would you give as a prize for a contest? Why?
+A|What's the best prize you've ever won? Why does it stand out?
+K|What's a fun thing to buy for a picnic? Why that one?
+A|What's a fun thing to buy for a game night? Why that one?
+K|What's a fun thing to buy for a camping trip? Why that one?
+A|What's a camping gear item worth the money? Why that one?
+K|What's a fun thing to buy for a pool party? Why that one?
+A|What's a pool or yard item worth the money? Why that one?
+K|What's a fun thing to buy for a snow day? Why that one?
+A|What's a winter item worth the money? Why that one?
+K|What's a fun thing to buy for a holiday? Why that one?
+A|What's a holiday decoration worth the money? Why that one?
+K|What's a fun thing to buy for a pet? Why that one?
+A|What's a pet item worth the money? Why that one?
+K|What's a fun thing to buy for a baby brother or sister? Why that one?
+A|What's a kid item worth the money? Why that one?
+K|What's the funniest thing someone bought you? Why?
+A|What's the funniest gift you've bought someone? Why does it stand out?
+K|What's the coolest thing you've ever won? Why does it stand out?
+A|What's the coolest thing you've ever bought used? Why does it stand out?
+K|What's the most valuable thing you own? Why?
+A|What's the most sentimental thing you own? Why?
+K|What's something you'd buy just to make people laugh? Why?
+A|What's something you'd buy just to surprise someone? Why?
+K|What's a fun thing to buy at a parade? Why that one?
+A|What's a fun thing to buy at a festival? Why that one?
+K|What would you buy if you had a toy store credit forever? Why?
+A|What would you buy if you had a restaurant credit forever? Why?
+K|What would you buy if you could only buy blue things? Why?
+A|What would you buy if you could only buy things that start with S? Why?
+K|What's a funny thing to buy at a grocery store? Why that one?
+A|What's a grocery item you always buy the fancy version of? Why that one?
+K|What's a grocery item you always buy the cheap version of? Why that one?
+A|What's a store brand that's better than the name brand? Why that one?
+K|What would you do with a million stickers?
+A|What would you do with a million frequent flyer miles?
+K|What would you do with a million cookies?
+A|What would you do with a million points on a rewards card?
+K|What would you buy at a robot vending machine? Why?
+A|What's the best vending machine purchase? Why?
+K|What would you buy at a toy vending machine? Why?
+A|What's the best thing you've bought from a kiosk? Why does it stand out?
+K|What's a fun thing to buy for a teacher's birthday? Why that one?
+A|What's a fun thing to buy for a boss's birthday? Why that one?
+K|What's a fun thing to buy at a school book fair? Why that one?
+A|What's a book worth buying in hardcover? Why that one?
+K|What's a fun thing to buy at a science store? Why that one?
+A|What's an educational purchase that paid off? Why that one?
+K|What's a fun thing to buy at an art store? Why that one?
+A|What's an art supply worth splurging on? Why that one?
+K|What's a fun thing to buy at a bike shop? Why that one?
+A|What's a bike accessory worth the money? Why that one?
+K|What's a fun thing to buy at a camping store? Why that one?
+A|What's an outdoor purchase that paid off? Why that one?
+K|What's a fun thing to buy at a music shop? Why that one?
+A|What's a music purchase you'll never regret? Why that one?
+K|What's a fun thing to buy at a sports store? Why that one?
+A|What's a fitness purchase worth it? Why that one?
+K|What's a fun thing to buy at a fishing shop? Why that one?
+A|What's a fishing gear item worth the money? Why that one?
+K|What would you buy if you had a dollar for every smile today? Why?
+A|What's a purchase you thought about for months before buying? Why that one?
+K|What would you buy for a snowman? Why?
+A|What's a gadget you're glad you didn't buy? Why?
+K|What would you buy for a dinosaur? Why?
+A|What's something you bought that went up in value? Why?
+K|What would you buy for a pirate? Why?
+A|What's something you sold that you wish you kept? Why?
+K|What would you buy for an astronaut? Why?
+A|What's the best money advice you've received? Why does it stand out?
+K|What would you buy at a farm stand with ten dollars? Why?
+A|What's the best farm stand purchase you've made? Why does it stand out?
+K|What would you buy at a holiday craft fair? Why?
+A|What's a handmade item worth paying more for? Why that one?
+K|What would you buy at a toy store if you could only pick one thing? Why?
+A|What would you buy if you could only buy one thing this year? Why?
+K|What would you do with a magic purse that never runs out?
+A|What's a small daily expense you'd never give up? Why that one?
+K|What would you buy for a class party? Why?
+A|What's the best thing to bring to a potluck on a budget? Why?
+K|What would you buy at a cupcake shop? Why?
+A|What's a dessert worth paying for? Why that one?
+K|What's the best present for under five dollars? Why?
+A|What's the best gift you've received that cost nothing? Why does it stand out?
+K|What would you buy for your future pet? Why?
+A|What would you buy for your future home? Why?
+K|What would you buy at a robot repair shop? Why?
+A|What's a repair worth paying a pro for? Why that one?
+K|What would you buy at a train museum shop? Why?
+A|What's a collectible you've always wanted? Why?
+K|What would you buy for a camping trip in the woods? Why?
+A|What's a luxury you'd add to camping? Why that one?
+K|What would you buy at a beach boardwalk? Why?
+A|What's a boardwalk treat worth the price? Why that one?
+K|What would you buy to make your bike awesome? Why?
+A|What would you buy to make your car awesome? Why?
+K|What would you buy to make your backyard awesome? Why?
+A|What would you buy to make your kitchen awesome? Why?
+K|What would you buy for a magic show? Why?
+A|What would you buy for a perfect night in? Why?
+K|What would you buy for a holiday morning? Why?
+A|What would you buy for a perfect Saturday? Why?
+K|What would you buy at a store full of hats? Why?
+A|What would you buy at a store full of gadgets? Why?
+K|What would you buy at a store full of puzzles? Why?
+A|What would you buy at a store full of books? Why?
+K|What would you buy at a store full of balls? Why?
+A|What would you buy at a store full of tools? Why?
+K|What would you buy at a store full of stickers? Why?
+A|What would you buy at a store full of candles? Why?

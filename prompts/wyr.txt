@@ -1,0 +1,401 @@
+K|Would you rather be able to fly or be invisible? Why?
+A|Would you rather always be 10 minutes late or always be 20 minutes early? Why?
+A|Would you rather have a rewind button or a pause button for your life? Why?
+K|Would you rather live in a treehouse or a castle? Why?
+A|Would you rather never use your phone again or never use a car again? Why?
+K|Would you rather talk to animals or speak every language? Why?
+A|Would you rather always know when someone is lying or always get away with lying? Why?
+K|Would you rather eat pizza every day or ice cream every day? Why?
+K|Would you rather have a pet dragon or a pet unicorn? Why?
+A|Would you rather give up coffee or give up dessert for a year? Why?
+K|Would you rather be super fast or super strong? Why?
+A|Would you rather live in the city or the country? Why?
+K|Would you rather swim with dolphins or ride an elephant? Why?
+A|Would you rather have free travel for life or free food for life? Why?
+K|Would you rather be a wizard or a superhero? Why?
+A|Would you rather work four ten-hour days or five eight-hour days? Why?
+K|Would you rather have a giant bedroom or a giant backyard? Why?
+A|Would you rather be famous or rich? Why?
+K|Would you rather live on the moon or under the sea? Why?
+A|Would you rather lose your sense of taste or your sense of smell? Why?
+K|Would you rather have a robot friend or an alien friend? Why?
+A|Would you rather only be able to whisper or only be able to shout? Why?
+K|Would you rather eat only sweet foods or only salty foods? Why?
+A|Would you rather go back in time or into the future? Why?
+K|Would you rather have wings or a tail? Why?
+A|Would you rather read minds or see the future? Why?
+K|Would you rather be a pirate or a ninja? Why?
+A|Would you rather never sweat again or never feel cold again? Why?
+K|Would you rather jump into a pool of pudding or a pool of jelly? Why?
+A|Would you rather have a personal chef or a personal driver? Why?
+K|Would you rather be able to breathe underwater or walk through walls? Why?
+A|Would you rather have unlimited books or unlimited movies? Why?
+K|Would you rather play in the snow or play at the beach? Why?
+K|Would you rather have a talking dog or a flying cat? Why?
+A|Would you rather be stuck on an island alone or with someone who never stops talking? Why?
+K|Would you rather be the size of an ant or the size of a giraffe? Why?
+A|Would you rather always have to sing instead of talk or dance everywhere you walk? Why?
+K|Would you rather visit a candy factory or a toy factory? Why?
+A|Would you rather give up social media or television? Why?
+K|Would you rather have rainbow hair or glow-in-the-dark skin? Why?
+A|Would you rather win the lottery or live twice as long? Why?
+K|Would you rather ride a roller coaster or a hot air balloon? Why?
+A|Would you rather have a photographic memory or be able to forget anything you want? Why?
+K|Would you rather have a bed made of marshmallows or a slide in your house? Why?
+A|Would you rather be a famous actor or a famous musician? Why?
+K|Would you rather be a dinosaur or a dragon? Why?
+A|Would you rather spend a week in a cabin or a week on a cruise? Why?
+K|Would you rather have spaghetti hair or broccoli fingers? Why?
+A|Would you rather always be slightly too hot or slightly too cold? Why?
+K|Would you rather be a tiger or an eagle? Why?
+A|Would you rather never have to sleep or never have to eat? Why?
+K|Would you rather have recess all day or lunch all day? Why?
+A|Would you rather know every language or play every instrument? Why?
+K|Would you rather go camping or go to a theme park? Why?
+A|Would you rather have a house on the beach or in the mountains? Why?
+K|Would you rather be a mermaid or a centaur? Why?
+A|Would you rather have a job you love that pays little or a job you hate that pays a lot? Why?
+K|Would you rather have a pet penguin or a pet monkey? Why?
+A|Would you rather live without music or without movies? Why?
+K|Would you rather be able to make it snow or make it sunny whenever you want? Why?
+A|Would you rather have a fancy car or a fancy house? Why?
+K|Would you rather be a cat or a bird? Why?
+A|Would you rather be the funniest person in the room or the smartest? Why?
+K|Would you rather eat a bug or touch a snake? Why?
+A|Would you rather go skydiving or deep sea diving? Why?
+K|Would you rather have a dog as big as a horse or a horse as small as a dog? Why?
+A|Would you rather always have to tell the truth or never speak again? Why?
+K|Would you rather have a lemonade stand or a cookie stand? Why?
+A|Would you rather travel by train or by plane? Why?
+K|Would you rather be a firefighter or an astronaut? Why?
+A|Would you rather have a long weekend every week or a month off every year? Why?
+K|Would you rather eat cereal with orange juice or toast with ketchup? Why?
+A|Would you rather never have to do laundry or never have to do dishes? Why?
+K|Would you rather swim in a lake or swim in the ocean? Why?
+A|Would you rather be a great cook or a great dancer? Why?
+K|Would you rather have superpowers for a day or a million dollars? Why?
+A|Would you rather live 100 years ago or 100 years in the future? Why?
+K|Would you rather be a giant or a tiny elf? Why?
+A|Would you rather only eat breakfast foods or only dinner foods? Why?
+K|Would you rather have a snowball fight or a water balloon fight? Why?
+A|Would you rather go to a concert or a sporting event? Why?
+K|Would you rather be really good at drawing or really good at singing? Why?
+A|Would you rather lose all your photos or all your contacts? Why?
+K|Would you rather have a car that flies or a boat that drives? Why?
+A|Would you rather be able to teleport or time travel? Why?
+K|Would you rather live in a house made of candy or a house made of Lego? Why?
+A|Would you rather have dinner with your favorite celebrity or your favorite author? Why?
+K|Would you rather be a bee or a butterfly? Why?
+A|Would you rather wake up early or stay up late? Why?
+K|Would you rather go to the zoo or the aquarium? Why?
+A|Would you rather be stuck in traffic or stuck in a long line? Why?
+K|Would you rather have a magic carpet or a magic broom? Why?
+A|Would you rather never get a paper cut again or never stub your toe again? Why?
+K|Would you rather have one huge friend or one tiny friend? Why?
+A|Would you rather spend a day with your younger self or your older self? Why?
+K|Would you rather be the best at video games or the best at sports? Why?
+A|Would you rather have a garden or a pool? Why?
+K|Would you rather eat a giant cookie or a giant cupcake? Why?
+A|Would you rather never wait in line again or never be stuck in traffic again? Why?
+K|Would you rather sleep in a tent or sleep in a cave? Why?
+A|Would you rather be an expert in history or in science? Why?
+K|Would you rather have a talking parrot or a dancing dog? Why?
+A|Would you rather only watch comedies or only watch action movies? Why?
+K|Would you rather go down a giant slide or jump on a giant trampoline? Why?
+A|Would you rather have perfect hair every day or perfect skin every day? Why?
+K|Would you rather be able to shrink or grow whenever you want? Why?
+A|Would you rather live next to a bakery or a coffee shop? Why?
+K|Would you rather visit space or the bottom of the ocean? Why?
+A|Would you rather work from home forever or in an office forever? Why?
+K|Would you rather have rain that tastes like lemonade or snow that tastes like ice cream? Why?
+A|Would you rather have a famous parent or be famous yourself? Why?
+K|Would you rather have a pet fish or a pet hamster? Why?
+A|Would you rather be really tall or really short? Why?
+K|Would you rather be a knight or a king? Why?
+A|Would you rather have a boat or an RV? Why?
+K|Would you rather build a sandcastle or a snowman? Why?
+A|Would you rather never eat cheese again or never eat chocolate again? Why?
+K|Would you rather go on a safari or go on a submarine? Why?
+A|Would you rather be a morning person or a night owl? Why?
+K|Would you rather have a backpack that flies or shoes that bounce? Why?
+A|Would you rather have a really loud sneeze or a really loud laugh? Why?
+K|Would you rather eat only pancakes or only waffles? Why?
+A|Would you rather give a speech to a thousand people or sing alone on stage? Why?
+K|Would you rather be a cowboy or an explorer? Why?
+A|Would you rather have no internet for a month or no hot water for a month? Why?
+K|Would you rather have a dog that talks or a cat that cooks? Why?
+A|Would you rather live in a tiny house or a huge old mansion? Why?
+K|Would you rather ride a dolphin or ride a whale? Why?
+A|Would you rather be able to pause time or speed it up? Why?
+K|Would you rather have a secret room or a secret tunnel? Why?
+A|Would you rather travel the world for a year or buy a house? Why?
+K|Would you rather jump in puddles or roll down hills? Why?
+A|Would you rather have a fridge that always has your favorite food or a closet with your favorite clothes? Why?
+K|Would you rather be a scientist or an artist? Why?
+A|Would you rather hike a mountain or kayak a river? Why?
+K|Would you rather wear a cape every day or a crown every day? Why?
+A|Would you rather be great at public speaking or great at writing? Why?
+K|Would you rather be a penguin or a polar bear? Why?
+A|Would you rather have a sunroof or heated seats? Why?
+K|Would you rather eat a rainbow cake or a chocolate cake? Why?
+A|Would you rather have one best friend or many good friends? Why?
+K|Would you rather have a race car bed or a castle bed? Why?
+A|Would you rather be able to fix anything or cook anything? Why?
+K|Would you rather see a real ghost or a real alien? Why?
+A|Would you rather go on a road trip with no music or no snacks? Why?
+K|Would you rather play hide-and-seek or tag? Why?
+A|Would you rather be stuck in an elevator or on a broken-down bus? Why?
+K|Would you rather have a zoo in your backyard or an amusement park? Why?
+A|Would you rather only use stairs or only use elevators forever? Why?
+K|Would you rather be a superhero with a cape or a superhero with a mask? Why?
+A|Would you rather never have another headache or never have another cold? Why?
+K|Would you rather live in a snow globe or a fishbowl? Why?
+A|Would you rather always win at board games or always win at sports? Why?
+K|Would you rather be a chef or a baker? Why?
+A|Would you rather have a voice like a cartoon or a laugh like a villain? Why?
+K|Would you rather swim in chocolate milk or strawberry milk? Why?
+A|Would you rather be able to talk to plants or to machines? Why?
+K|Would you rather have a dog with wings or a cat with wheels? Why?
+A|Would you rather retire early or have a job you never want to leave? Why?
+K|Would you rather visit the North Pole or the jungle? Why?
+A|Would you rather have breakfast in bed or dinner on a rooftop? Why?
+K|Would you rather wear pajamas all day or a costume all day? Why?
+A|Would you rather always know the right thing to say or the right thing to do? Why?
+K|Would you rather have a snow day or a beach day? Why?
+A|Would you rather be able to play any sport or sing any song perfectly? Why?
+K|Would you rather eat with chopsticks forever or with a tiny spoon forever? Why?
+A|Would you rather never have to clean or never have to cook? Why?
+K|Would you rather have a bunk bed or a water bed? Why?
+A|Would you rather have a famous painting or a famous guitar? Why?
+K|Would you rather be a robot or a ghost? Why?
+A|Would you rather visit every country or every state? Why?
+K|Would you rather ride a bike or ride a scooter? Why?
+A|Would you rather spend a day at a spa or a day at an amusement park? Why?
+K|Would you rather be a lion or a shark? Why?
+A|Would you rather only eat food you cook or only eat food from restaurants? Why?
+K|Would you rather have a giant cookie jar or a giant toy box? Why?
+A|Would you rather go on a blind date or a blind vacation? Why?
+K|Would you rather be a fairy or a gnome? Why?
+A|Would you rather have a long commute with great pay or a short commute with okay pay? Why?
+K|Would you rather be stuck in a toy store or a candy store overnight? Why?
+A|Would you rather have no phone for a week or no TV for a month? Why?
+K|Would you rather be able to jump really high or run really fast? Why?
+A|Would you rather live in a world without winter or without summer? Why?
+K|Would you rather eat a pickle popsicle or a broccoli cupcake? Why?
+A|Would you rather be able to remember every dream or control your dreams? Why?
+K|Would you rather have a pet turtle or a pet bunny? Why?
+A|Would you rather work with your best friend or your sibling? Why?
+K|Would you rather live in a lighthouse or a windmill? Why?
+A|Would you rather have a really comfy bed or a really comfy couch? Why?
+K|Would you rather have feet like a duck or ears like an elephant? Why?
+A|Would you rather be a famous chef or a famous athlete? Why?
+K|Would you rather slide down a rainbow or bounce on a cloud? Why?
+A|Would you rather have perfect weather every day or perfect health every day? Why?
+K|Would you rather go to a magic school or a spy school? Why?
+A|Would you rather throw a huge party or have a small dinner? Why?
+K|Would you rather have a talking teddy bear or a walking toy car? Why?
+A|Would you rather go back to high school or start college over? Why?
+K|Would you rather eat spaghetti with your hands or soup with a fork? Why?
+A|Would you rather live on a houseboat or in a treehouse? Why?
+K|Would you rather be a superhero's sidekick or a villain's pet? Why?
+A|Would you rather be able to sing beautifully or dance beautifully? Why?
+K|Would you rather have a lifetime supply of stickers or bubbles? Why?
+A|Would you rather be stuck with one song in your head forever or one smell forever? Why?
+K|Would you rather walk on your hands or hop on one foot all day? Why?
+A|Would you rather have a private jet or a private island? Why?
+K|Would you rather play in a ball pit or a bounce house? Why?
+A|Would you rather never feel embarrassed or never feel nervous? Why?
+K|Would you rather own a pet store or a bakery? Why?
+A|Would you rather go on a cruise or go camping for a week? Why?
+K|Would you rather have a dragon egg or a phoenix feather? Why?
+A|Would you rather be the oldest or youngest sibling? Why?
+K|Would you rather be a clown or a magician? Why?
+A|Would you rather drink only water or only juice for a year? Why?
+K|Would you rather have a giant pet bunny or a tiny pet elephant? Why?
+A|Would you rather work at a theme park or a movie theater? Why?
+K|Would you rather eat cake for breakfast or cereal for dinner? Why?
+A|Would you rather have dinner with a president or a rock star? Why?
+K|Would you rather be a train driver or a pilot? Why?
+A|Would you rather find true love or a million dollars? Why?
+K|Would you rather visit a volcano or a glacier? Why?
+A|Would you rather have a home gym or a home theater? Why?
+K|Would you rather have glasses that see through walls or shoes that walk on water? Why?
+A|Would you rather live in a quiet town or a busy city? Why?
+K|Would you rather have a tea party or a dance party? Why?
+A|Would you rather be able to change your hair color with a thought or your eye color? Why?
+K|Would you rather be a bear in winter or a bird in summer? Why?
+A|Would you rather never use a microwave again or never use an oven again? Why?
+K|Would you rather paint with your feet or write with your elbow? Why?
+A|Would you rather have a long vacation once a year or short trips every month? Why?
+K|Would you rather live in a giant shoe or a giant teapot? Why?
+A|Would you rather be a contestant on a game show or a reality show? Why?
+K|Would you rather have breakfast with a dinosaur or lunch with a robot? Why?
+A|Would you rather always have a full phone battery or always have a full gas tank? Why?
+K|Would you rather ride a camel or ride a horse? Why?
+A|Would you rather have a famous house or a famous car? Why?
+K|Would you rather be a snowflake or a raindrop? Why?
+A|Would you rather be able to stop yourself from blushing or from yawning? Why?
+K|Would you rather have marshmallow pillows or a chocolate fountain? Why?
+A|Would you rather live where it rains all the time or where it never rains? Why?
+K|Would you rather be best friends with a giant or a mermaid? Why?
+A|Would you rather go to a wedding or a birthday party? Why?
+K|Would you rather wear socks on your hands or mittens on your feet? Why?
+A|Would you rather know the end of every movie or never know the end of any book? Why?
+K|Would you rather have a bike with jets or skates with wings? Why?
+A|Would you rather have a lifetime of free pizza or free tacos? Why?
+K|Would you rather jump in a pile of leaves or a pile of snow? Why?
+A|Would you rather spend a night in a haunted house or a night in the woods? Why?
+K|Would you rather have a pet owl or a pet fox? Why?
+A|Would you rather get a new car every year or a new phone every month? Why?
+K|Would you rather go to a birthday party at a farm or at a pool? Why?
+A|Would you rather be a famous inventor or a famous explorer? Why?
+K|Would you rather be able to blow huge bubbles or whistle really loud? Why?
+A|Would you rather have a staycation or a vacation? Why?
+K|Would you rather eat ice cream with a fork or soup with a straw? Why?
+A|Would you rather never see another commercial or never hit another red light? Why?
+K|Would you rather be the tallest tree or the oldest rock? Why?
+A|Would you rather only read the news or never read the news? Why?
+K|Would you rather have a race with a cheetah or a swim with a shark? Why?
+A|Would you rather be stuck on a ski lift or a Ferris wheel? Why?
+K|Would you rather be able to make anything out of clay come alive or anything you draw come alive? Why?
+A|Would you rather have twelve fingers or twelve toes? Why?
+K|Would you rather live in a submarine or a spaceship? Why?
+A|Would you rather be a great listener or a great storyteller? Why?
+K|Would you rather be king of the jungle or queen of the sea? Why?
+A|Would you rather go to the movies alone or to dinner alone? Why?
+K|Would you rather visit the Easter Bunny or the Tooth Fairy? Why?
+A|Would you rather eat the same lunch forever or never eat the same lunch twice? Why?
+K|Would you rather be a garbage truck driver or an ice cream truck driver? Why?
+A|Would you rather run a marathon or climb a mountain? Why?
+K|Would you rather be covered in feathers or covered in fur? Why?
+A|Would you rather have to wear a tuxedo every day or a swimsuit every day? Why?
+K|Would you rather play outside all day or build forts inside all day? Why?
+A|Would you rather lose your keys every day or lose your phone once a week? Why?
+K|Would you rather have a grandparent who is a pirate or a wizard? Why?
+A|Would you rather have a backyard pizza oven or a backyard fire pit? Why?
+K|Would you rather have a long nose like an anteater or long legs like a flamingo? Why?
+A|Would you rather live in a world with no music or no colors? Why?
+K|Would you rather go fishing or go hiking? Why?
+A|Would you rather have a famous recipe named after you or a star named after you? Why?
+K|Would you rather be a dog that can talk or a person who can bark? Why?
+A|Would you rather have a quiet neighbor or a friendly neighbor? Why?
+K|Would you rather go to school on a boat or on a train? Why?
+A|Would you rather always be cold-handed or always be sweaty-handed? Why?
+K|Would you rather have a castle made of snow or a fort made of pillows? Why?
+A|Would you rather have a talent for bargains or a talent for parking? Why?
+K|Would you rather visit a planet made of cheese or a planet made of candy? Why?
+A|Would you rather be able to taste colors or hear smells? Why?
+K|Would you rather be a turtle or a rabbit? Why?
+A|Would you rather go viral for something silly or never go viral at all? Why?
+K|Would you rather have a talking backpack or a singing lunchbox? Why?
+A|Would you rather have a beach house or a ski chalet? Why?
+K|Would you rather be able to stretch like rubber or bounce like a ball? Why?
+A|Would you rather redo your last birthday or skip your next one? Why?
+K|Would you rather live where it's always Halloween or always the Fourth of July? Why?
+A|Would you rather eat a whole lemon or a whole onion? Why?
+K|Would you rather have a cloud you can ride or a rainbow you can slide on? Why?
+A|Would you rather be able to talk to babies or to pets? Why?
+K|Would you rather have a pet that is tiny forever or a pet that grows huge? Why?
+A|Would you rather share a bathroom with five people or share a kitchen with five people? Why?
+K|Would you rather have a mustache made of chocolate or eyebrows made of gummy worms? Why?
+A|Would you rather have a celebrity follow you online or have lunch with one? Why?
+K|Would you rather be able to see in the dark or hear really far away? Why?
+A|Would you rather spend a day as a toddler or as a grandparent? Why?
+K|Would you rather go on a pirate ship or a spaceship? Why?
+A|Would you rather get a handwritten letter or a surprise phone call? Why?
+K|Would you rather sleep under the stars or in a fancy hotel? Why?
+A|Would you rather be the boss or be the best on the team? Why?
+K|Would you rather be best at hopscotch or jump rope? Why?
+A|Would you rather have breakfast for every meal or dessert for every meal? Why?
+K|Would you rather have a fort in the woods or a hideout in the attic? Why?
+A|Would you rather know all the gossip or never hear any gossip? Why?
+K|Would you rather go sledding or ice skating? Why?
+A|Would you rather have a lifetime pass to a theme park or a museum? Why?
+K|Would you rather have a dog that can fly or a fish that can walk? Why?
+A|Would you rather drive a convertible or a monster truck? Why?
+K|Would you rather eat a sandwich as big as you or a cookie as big as a car? Why?
+A|Would you rather have a great memory for names or for faces? Why?
+K|Would you rather live in a world made of paper or a world made of rubber? Why?
+A|Would you rather have a garden full of flowers or a garden full of vegetables? Why?
+K|Would you rather be a superhero who can heal or one who can freeze things? Why?
+A|Would you rather be able to sleep anywhere or eat anything without getting sick? Why?
+K|Would you rather go on a hayride or a pony ride? Why?
+A|Would you rather have a funny boss or a kind boss? Why?
+K|Would you rather wear a giant hat or giant shoes all day? Why?
+A|Would you rather live without air conditioning or without heat? Why?
+K|Would you rather visit grandma's house or a waterpark? Why?
+A|Would you rather have a talent for gift giving or for planning parties? Why?
+K|Would you rather have toes that tickle or fingers that sparkle? Why?
+A|Would you rather be a weather reporter or a sports announcer? Why?
+K|Would you rather be able to hold your breath for an hour or stay awake for a week? Why?
+A|Would you rather have a home with a library or a home with a game room? Why?
+K|Would you rather have a friendly ghost in your house or a friendly monster under your bed? Why?
+A|Would you rather go to a museum or a zoo on a first date? Why?
+K|Would you rather be a puppy or a kitten? Why?
+A|Would you rather have a sports car with no air conditioning or a minivan with a massage seat? Why?
+K|Would you rather climb a beanstalk or swim to an underwater city? Why?
+A|Would you rather be able to see one hour into the future or one day into the past? Why?
+K|Would you rather be able to talk to trees or to rocks? Why?
+A|Would you rather be stuck with hiccups for a day or sneezing for an hour? Why?
+K|Would you rather have a backyard volcano or a backyard waterfall? Why?
+A|Would you rather only be able to text or only be able to call? Why?
+K|Would you rather go on a train ride or a boat ride? Why?
+A|Would you rather give up pizza or give up burgers? Why?
+K|Would you rather have a talking car or a talking house? Why?
+A|Would you rather be a world-famous chef or a world-famous comedian? Why?
+K|Would you rather be a snowman that never melts or a sandcastle that never falls? Why?
+A|Would you rather live by a lake or by the ocean? Why?
+K|Would you rather go to a costume party or a pajama party? Why?
+A|Would you rather have fewer emails or fewer meetings? Why?
+K|Would you rather be best friends with a dinosaur or a dragon? Why?
+A|Would you rather always be overdressed or always be underdressed? Why?
+K|Would you rather eat a giant gummy bear or a giant lollipop? Why?
+A|Would you rather hear your favorite song once more or hear a new favorite song? Why?
+K|Would you rather go to the circus or a magic show? Why?
+A|Would you rather drive across the country or fly around the world? Why?
+K|Would you rather have rainbow-colored teeth or polka-dot fingernails? Why?
+A|Would you rather be really lucky or really talented? Why?
+K|Would you rather be a bird that can swim or a fish that can fly? Why?
+A|Would you rather live in the house you grew up in or your dream house far away? Why?
+K|Would you rather visit a land of giants or a land of tiny people? Why?
+A|Would you rather be great at chess or great at poker? Why?
+K|Would you rather have a magic paintbrush or a magic pencil? Why?
+A|Would you rather have a fancy dinner or a backyard barbecue? Why?
+K|Would you rather live in the clouds or under the ground? Why?
+A|Would you rather find a hidden room in your house or a hidden treasure in your yard? Why?
+K|Would you rather ride a skateboard or roller skates? Why?
+A|Would you rather have breakfast at midnight or dinner at dawn? Why?
+K|Would you rather be able to climb walls like a spider or swing like a monkey? Why?
+A|Would you rather be stuck in a funny movie or a scary movie? Why?
+K|Would you rather have a talking goldfish or a singing frog? Why?
+A|Would you rather be really good at Monopoly or really good at Scrabble? Why?
+K|Would you rather live on a farm or in a big city? Why?
+A|Would you rather go on a trip with your family or with your friends? Why?
+K|Would you rather have a magic hat or magic boots? Why?
+A|Would you rather get a surprise party or plan a surprise party? Why?
+K|Would you rather spend a day as your teacher or as your parent? Why?
+A|Would you rather have a famous sibling or a famous best friend? Why?
+K|Would you rather be a kangaroo or a koala? Why?
+A|Would you rather live in the 1980s or the 1950s? Why?
+K|Would you rather go to bed early or wake up late? Why?
+A|Would you rather have a closet full of shoes or a garage full of tools? Why?
+K|Would you rather visit a chocolate river or a lemonade lake? Why?
+A|Would you rather always smell like cookies or like fresh rain? Why?
+K|Would you rather have a dog that can play soccer or a cat that can play piano? Why?
+A|Would you rather go to a festival or a quiet retreat? Why?
+K|Would you rather go to a birthday party on the moon or underwater? Why?
+A|Would you rather be a great gardener or a great mechanic? Why?
+K|Would you rather be a superhero who flies or one who swims really fast? Why?
+A|Would you rather have dinner cooked for you every night or your house cleaned every day? Why?
+K|Would you rather be a squirrel or a chipmunk? Why?
+A|Would you rather spend a year at sea or a year in space? Why?
+K|Would you rather play with a puppy or a baby goat? Why?
+A|Would you rather wear sweatpants forever or jeans forever? Why?
+K|Would you rather be able to turn into any animal or any object? Why?
+A|Would you rather have a dishwasher or a washing machine if you could only have one? Why?
+K|Would you rather jump over a river or swing across a canyon? Why?
+A|Would you rather be able to sing in the shower perfectly or dance in the kitchen perfectly? Why?
+K|Would you rather visit a dinosaur park or a dragon park? Why?
+A|Would you rather be famous on social media or famous on TV? Why?
+K|Would you rather be a hero in a book or a hero in a movie? Why?
+A|Would you rather have a long life or an exciting life? Why?

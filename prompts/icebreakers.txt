@@ -1,0 +1,404 @@
+K|What's a small thing that always makes your day better? Why that one?
+A|What's the most useless talent you have? Why?
+A|What's your go-to karaoke song? Why?
+K|What's your favorite way to spend a rainy day? Why?
+K|If you could have any animal as a pet, what would it be? Why?
+A|What's the best thing that happened to you this week?
+K|What's your favorite smell in the whole world? Why?
+A|What's a hobby you've always wanted to try? Why?
+K|What's your favorite season and why?
+A|What's the last thing that made you laugh out loud? Why?
+K|What's your favorite color, and has it ever changed? Why?
+A|What's your hidden talent that nobody here knows about? Why?
+K|What's your favorite breakfast food? Why?
+A|What's the best piece of advice you've ever gotten? Why does it stand out?
+K|If you could visit any place tomorrow, where would you go? Why?
+A|What's a skill you're secretly proud of? Why?
+K|What's your favorite game to play with friends? Why?
+A|What's your favorite way to relax after a long day? Why?
+K|What's the best present you've ever gotten? Why does it stand out?
+A|What's one thing on your desk or nightstand right now? Why?
+K|What's your favorite ice cream flavor? Why?
+A|What's the most interesting thing you learned recently? How has it helped you?
+K|What's your favorite holiday? Why?
+A|What's something you're looking forward to this month? Why?
+K|Would you rather be a cat or a dog for a day? Why?
+A|What's your favorite word, and why?
+K|What's your favorite book or story?
+A|What app do you use the most on your phone? Why?
+K|What's the funniest animal you've ever seen? Why does it stand out?
+A|What's a compliment you still remember? Why that one?
+K|What's your favorite thing to do outside? Why?
+A|What's your coffee or tea order? Why?
+K|What's your favorite movie to watch again and again? Why?
+A|What's a food you could eat every day? Why that one?
+K|If you could be any cartoon character, who would you be? Why?
+A|What's the best concert or show you've ever been to? Why does it stand out?
+K|What's your favorite thing about where you live? Why?
+A|What's your favorite way to spend a Saturday morning? Why?
+K|What's your favorite sound? Why?
+A|What's something you've been meaning to learn? Why?
+K|What's your favorite dessert? Why?
+A|What's the best meal you've had this year? Why does it stand out?
+K|Do you like sunrises or sunsets better? Why?
+A|What's a TV show you'd recommend to everyone here? Why that one?
+K|What's your favorite sport to watch or play? Why?
+A|What was your first job? Why?
+K|What would you name a pet goldfish? Why that name?
+A|What's your favorite local restaurant? Why?
+K|What's the silliest joke you know? Why?
+A|What's a habit you're trying to build? Why?
+K|What's your favorite fruit? Why?
+A|What's the best purchase you've made under twenty dollars? Why does it stand out?
+K|If you could fly, where would you go first? Why?
+A|What's a place you've been that surprised you? Why?
+K|What's your favorite thing to draw? Why?
+A|What's your morning routine like? Why?
+K|What's your favorite song to sing along to? Why?
+A|What's something you're really good at cooking? Why?
+K|What's your favorite zoo animal? Why?
+A|What's the best road trip you've taken? Why does it stand out?
+K|What's your favorite pizza topping? Why?
+A|What was the last thing you binge-watched? Why?
+K|What's your favorite day of the week? Why?
+A|What's a hobby you picked up and then dropped? Why that one?
+K|What's the coolest bug you've ever seen? Why does it stand out?
+A|What's your favorite board game? Why?
+K|What's your favorite thing to build? Why?
+A|What's a talent you wish you had? Why that one?
+K|What's your favorite snack? Why?
+A|What's one thing that always cheers you up? Why?
+K|What's your favorite kind of weather? Why?
+A|What's the best thing about your job or school? Why?
+K|What's your favorite holiday treat? Why?
+A|What's a fun fact about you that surprises people? Why that one?
+K|What would your superhero name be? Why that name?
+A|What's the most interesting place you've ever lived? Why does it stand out?
+K|What's your favorite playground game? Why?
+A|What's your favorite podcast or radio show? Why?
+K|What's your favorite animal sound to imitate? Why?
+A|What's something you collect, or used to collect? Why?
+K|What's the best thing you ate today? Why does it stand out?
+A|What's your dream weekend getaway? Why?
+K|What's your favorite thing about winter? Why?
+A|What's your favorite thing about summer? Why?
+K|What's your favorite drink? Why?
+A|What's the last book you really enjoyed? Why?
+K|What's your favorite toy, now or when you were little? Why?
+A|What's a word or phrase you say way too often? Why that one?
+K|What's your favorite thing to do with your family? Why?
+A|How did you meet the person who invited you here?
+K|What's your favorite cereal? Why?
+A|What's your favorite movie snack? Why?
+K|If you had a robot, what chore would it do? Why?
+A|What's your favorite way to exercise? Why?
+K|What's your favorite dinosaur? Why?
+A|What's the best advice you'd give your younger self? Why?
+K|What's your favorite kind of sandwich? Why?
+A|What's your favorite thing to do on a day off? Why?
+K|What's the funniest thing a pet has ever done? Why does it stand out?
+A|What's your favorite holiday tradition? Why?
+K|What's your favorite thing to do at the beach? Why?
+A|What's a small luxury you treat yourself to? Why that one?
+K|What's your favorite candy? Why?
+A|What's a skill you learned from a parent or grandparent? How has it helped you?
+K|What's your favorite thing to see at the zoo? Why?
+A|What's the most adventurous thing you've ever eaten? Why does it stand out?
+K|What's your favorite cartoon? Why?
+A|What's a city you'd love to visit? Why that one?
+K|What's your favorite thing about yourself? Why?
+A|What's your favorite thing to grill? Why?
+K|What's your favorite outdoor game? Why?
+A|What's the most fun party you've ever been to? Why does it stand out?
+K|What's your favorite holiday decoration? Why?
+A|What's a hobby that relaxes you? Why that one?
+K|What's your favorite kind of cookie? Why?
+A|What's your favorite comfort show? Why?
+K|What's your favorite vegetable? Why?
+A|What's your favorite way to celebrate a win? Why?
+K|If you could talk to one animal, which would it be? Why?
+A|What's the best gift you've ever given? Why does it stand out?
+K|What's your favorite thing to do after school or work? Why?
+A|What's your favorite thing about this time of year? Why?
+K|What's your favorite kind of soup? Why?
+A|What's a movie you can quote by heart? Why that one?
+K|What's your favorite shape? Why?
+A|What's your favorite way to spend an evening at home? Why?
+K|What's your favorite number, and why?
+A|What's a hobby you'd do full time if it paid the bills? Why that one?
+K|What's your favorite thing to do in the snow? Why?
+A|What's something you've done that you never thought you would? Why?
+K|What's your favorite thing about your best friend? Why?
+A|What's your favorite smell from your childhood? Why?
+K|What's the coolest thing you've ever built? Why does it stand out?
+A|What's your favorite thing about mornings? Why?
+K|What's your favorite kind of pie? Why?
+A|What's a small goal you have for this week? Why?
+K|What's your favorite bedtime story?
+A|What's the best thing you've ever won? Why does it stand out?
+K|What's your favorite animal at the farm? Why?
+A|What's a skill you taught yourself? How has it helped you?
+K|What's your favorite thing to bake? Why?
+A|What's your favorite kind of music to work to? Why?
+K|If you could shrink down tiny, where would you explore? Why?
+A|What's your favorite outfit you own? Why?
+K|What's your favorite thing about weekends? Why?
+A|What's one thing you always pack for a trip? Why?
+K|What's your favorite park? Why?
+A|What's your favorite way to give back? Why?
+K|What's your favorite bird? Why?
+A|What's the best show you've seen live? Why does it stand out?
+K|What's your favorite kind of pasta? Why?
+A|What's a skill that makes you feel like a pro? Why that one?
+K|What's your favorite thing to collect? Why?
+A|What's your go-to dish to bring to a party? Why?
+K|What's your favorite color of crayon? Why?
+A|What's a funny nickname you've had? Why?
+K|What's your favorite part of a birthday party? Why?
+A|What's your favorite thing to do on vacation? Why?
+K|What's your favorite sea creature? Why?
+A|What's the most beautiful place you've ever seen? Why does it stand out?
+K|What's your favorite thing to do in the car? Why?
+A|What's a little thing you're grateful for today? Why?
+K|What's your favorite kind of cake? Why?
+A|What's your favorite way to get around town? Why?
+K|What's your favorite magic trick? Why?
+A|What's a store you could spend hours in? Why that one?
+K|What's your favorite thing to play at recess? Why?
+A|What's a movie that always makes you happy? Why that one?
+K|What's your favorite thing about your bedroom? Why?
+A|What's your favorite sports memory? Why?
+K|What's your favorite breakfast cereal mascot? Why?
+A|What's your favorite way to start the day? Why?
+K|What's your favorite thing to do at a sleepover? Why?
+A|What's a talent someone in your family has? Why that one?
+K|What's your favorite holiday movie? Why?
+A|What's a hobby you'd like to try this year? Why that one?
+K|What's your favorite way to make someone smile? Why?
+A|What's the best compliment you've ever given? Why does it stand out?
+K|What's your favorite stuffed animal? Why?
+A|What's your favorite thing to order at a diner? Why?
+K|What's your favorite jungle animal? Why?
+A|What's the most useful thing you own? Why?
+K|What's your favorite thing to splash in? Why?
+A|What's your favorite thing about your town? Why?
+K|What would you do with a magic wand for one day?
+A|What's something you're surprisingly competitive about? Why?
+K|What's your favorite sticker or stamp? Why?
+A|What's your favorite card game? Why?
+K|What's your favorite thing to do at a fair? Why?
+A|What's the best thing you've bought at a garage sale? Why does it stand out?
+K|What's your favorite kind of muffin? Why?
+A|What's something new you tried this year? Why?
+K|What's your favorite kind of tree? Why?
+A|What's your favorite way to unwind on Sunday night? Why?
+K|What's your favorite vehicle? Why?
+A|What's your favorite museum? Why?
+K|What's your favorite thing about your school? Why?
+A|What's a fun thing you did last summer? Why?
+K|What's your favorite noise a car makes? Why?
+A|What's a skill you're working on right now? Why?
+K|What's your favorite holiday food? Why?
+A|What's your favorite way to spend a snow day? Why?
+K|What's your favorite farm animal sound? Why?
+A|What's your favorite thing about your best friend? Why?
+K|What's your favorite thing to do with a cardboard box? Why?
+A|What's a movie you watched more than five times? Why that one?
+K|What's your favorite kind of pancake? Why?
+A|What's your favorite thing to do with friends on a Friday night? Why?
+K|What's your favorite thing to find at the beach? Why?
+A|What's your favorite smell in the kitchen? Why?
+K|What's your favorite game on a long car ride? Why?
+A|What's a hobby you think everyone should try? Why that one?
+K|What's your favorite kind of dog? Why?
+A|What's the most interesting job you've ever heard of? Why does it stand out?
+K|What's your favorite kind of cat? Why?
+A|What's a talent you'd love to show off at a talent show? Why that one?
+K|What's your favorite thing to do on your birthday? Why?
+A|What's something you always order at a coffee shop? Why?
+K|What's your favorite rainy day snack? Why?
+A|What's your favorite outdoor spot nearby? Why?
+K|What's your favorite thing about grandparents? Why?
+A|What's your favorite TV channel or streaming service? Why?
+K|What's your favorite thing about the moon? Why?
+A|What's your favorite holiday song? Why?
+K|What's your favorite puzzle? Why?
+A|What's a hobby you'd love to teach someone? Why that one?
+K|What's your favorite thing to wear? Why?
+A|What's your favorite season for travel? Why?
+K|What's your favorite thing to do at the library? Why?
+A|What's a talent you discovered late in life? Why that one?
+K|What's your favorite noise to make? Why?
+A|What's your favorite time of day? Why?
+K|What's your favorite kind of sandwich bread? Why?
+A|What's your favorite restaurant chain? Why?
+K|What's your favorite thing to do with play dough? Why?
+A|What's a sport you'd like to get better at? Why that one?
+K|What's your favorite thing about the ocean? Why?
+A|What's the last thing you got really excited about? Why?
+K|What's your favorite kind of party? Why?
+A|What's your favorite kind of weekend plan: busy or lazy? Why?
+K|What's your favorite game to play with a ball? Why?
+A|What's your favorite outdoor activity in fall? Why?
+K|What's your favorite breakfast drink? Why?
+A|What's something that always makes you feel at home? Why?
+K|What's your favorite boat? Why?
+A|What's your favorite thing to cook for others? Why?
+K|What's your favorite kind of berry? Why?
+A|What's a place you go to think? Why that one?
+K|What's your favorite thing to see in the sky? Why?
+A|What's a gadget you use every day? Why that one?
+K|What's your favorite thing about holidays? Why?
+A|What's your favorite thing about your neighborhood? Why?
+K|If you could make up a holiday, what would it celebrate? Why?
+A|What's your favorite rainy day movie? Why?
+K|What's your favorite animal baby? Why?
+A|What's your favorite food truck meal? Why?
+K|What's your favorite kind of bubble? Why?
+A|What's a hobby you're surprisingly good at? Why?
+K|What's your favorite shoes? Why?
+A|What's the most fun job you've ever had? Why does it stand out?
+K|What's your favorite color for a car? Why?
+A|What's your favorite free activity? Why?
+K|What's your favorite way to play in the leaves? Why?
+A|What's a small win you had recently? Why that one?
+K|What's your favorite thing to do with chalk? Why?
+A|What's your favorite drink at a party? Why?
+K|What's your favorite thing to do at the park? Why?
+A|What's your favorite thing about the people in this room? Why?
+K|What's your favorite noise in nature? Why?
+A|What's your favorite way to learn new things? Why?
+K|What's your favorite kind of hat? Why?
+A|What's the best thing about your morning commute? Why?
+K|What's your favorite thing about spring? Why?
+A|What's your favorite kind of pizza crust? Why?
+K|What's your favorite race to run? Why?
+A|What's your favorite local event each year? Why?
+K|What's your favorite thing to make with blocks? Why?
+A|What's your favorite type of comedy? Why?
+K|What's your favorite thing to do in the bath? Why?
+A|What's a skill you'd trade for another skill? Why that one?
+K|What's your favorite thing to do on a sunny day? Why?
+A|What's your favorite holiday to cook for? Why?
+K|What's your favorite kind of nut? Why?
+A|What's the best thing about your phone? Why?
+K|What's your favorite noise a pet makes? Why?
+A|What's a movie you think is underrated? Why that one?
+K|What's your favorite thing about camping? Why?
+A|What's your favorite kind of vacation? Why?
+K|What's your favorite kind of fish? Why?
+A|What's your favorite thing about being an adult or a kid right now? Why?
+K|What's your favorite dance move? Why?
+A|What's the most fun class you've ever taken? Why does it stand out?
+K|What's your favorite thing to put on toast? Why?
+A|What's your favorite way to stay in touch with friends? Why?
+K|What's your favorite gift to give? Why?
+A|What's your favorite go-to snack at work or school? Why?
+K|What's your favorite thing to play in the pool? Why?
+A|What's a hobby you think is underrated? Why that one?
+K|What's your favorite cozy thing? Why?
+A|What's your favorite smell of a season? Why?
+K|What's your favorite thing to count? Why?
+A|What's your favorite piece of furniture? Why?
+K|What's your favorite holiday character? Why?
+A|What's your favorite thing to do when you can't sleep? Why?
+K|What's your favorite noise a train makes? Why?
+A|What's your favorite sandwich shop? Why?
+K|What's your favorite color of apple? Why?
+A|What's your favorite kind of party game? Why?
+K|What's your favorite outdoor sound in summer? Why?
+A|What's your favorite thing about holidays with friends? Why?
+K|What's your favorite cartoon animal? Why?
+A|What's your favorite thing you've made by hand? Why?
+K|What's your favorite thing about your pet or a pet you'd like? Why?
+A|What's your favorite way to spend a long weekend? Why?
+K|What's your favorite kind of race car? Why?
+A|What's your favorite way to celebrate a birthday? Why?
+K|What's your favorite rhyme or song from when you were little? Why?
+A|What's a store you miss that closed? Why that one?
+K|What's your favorite thing to splash paint on? Why?
+A|What's your favorite brunch food? Why?
+K|What's your favorite thing about the stars? Why?
+A|What's your favorite TV show theme song? Why?
+K|What's your favorite kind of popcorn? Why?
+A|What's your favorite way to spend a gift card? Why?
+K|What's your favorite kind of juice? Why?
+A|What's your favorite piece of art you've seen? Why?
+K|What's your favorite holiday morning? Why?
+A|What's your favorite thing to do with a free hour? Why?
+K|What's your favorite kind of tent or fort? Why?
+A|What's your favorite way to spend a summer evening? Why?
+K|What's your favorite thing about lunch time? Why?
+A|What's your favorite local landmark? Why?
+K|What's your favorite kind of balloon? Why?
+A|What's your favorite kind of story to hear?
+K|What's your favorite bug? Why?
+A|What's the most fun you've had on a rainy day? Why does it stand out?
+K|What's your favorite snow treat? Why?
+A|What's your favorite way to give a compliment? Why?
+K|What's your favorite farm vehicle? Why?
+A|What's your favorite thing about road trips? Why?
+K|What's your favorite thing to do with a friend? Why?
+A|What's a skill you learned on YouTube? How has it helped you?
+K|What's your favorite pajamas? Why?
+A|What's your favorite sport to play for fun? Why?
+K|What's your favorite kind of cracker? Why?
+A|What's your favorite city you've visited? Why?
+K|What's your favorite kind of blanket? Why?
+A|What's your favorite thing about cooking? Why?
+K|What's your favorite holiday smell? Why?
+A|What's your favorite thing about being outdoors? Why?
+K|What's your favorite noise a baby makes? Why?
+A|What's your favorite trivia category? Why?
+K|What's your favorite thing to build in the sand? Why?
+A|What's your favorite thing about your hometown? Why?
+K|What's your favorite thing about fall? Why?
+A|What's your favorite way to surprise someone? Why?
+K|What's your favorite thing to do on a picnic? Why?
+A|What's your favorite inside joke you can share? Why?
+K|What's your favorite kind of truck? Why?
+A|What's your favorite thing to do on a plane? Why?
+K|What's your favorite thing to see at night? Why?
+A|What's a habit that makes your life easier? Why that one?
+K|What's your favorite color of the rainbow? Why?
+A|What's your favorite thing about holidays at home? Why?
+K|What's your favorite thing to jump on? Why?
+A|What's your favorite way to spend a lunch break? Why?
+K|What's your favorite fairy tale? Why?
+A|What's your favorite piece of technology from your childhood? Why?
+K|What's your favorite thing about your teacher or boss? Why?
+A|What's your favorite way to make a new friend? Why?
+K|What's your favorite kind of slide? Why?
+A|What's your favorite holiday dish someone else makes? Why?
+K|What's your favorite thing about the morning? Why?
+A|What's your favorite smell at a bakery? Why?
+K|What's your favorite kind of swing? Why?
+A|What's your favorite thing to do on a long drive? Why?
+K|What's your favorite thing to do when it's hot outside? Why?
+A|What's your favorite way to show someone you care? Why?
+K|What's your favorite thing about your house? Why?
+A|What's your favorite feel-good song? Why?
+K|What's your favorite thing to do when it's cold outside? Why?
+A|What's your favorite go-to party trick? Why?
+K|What's your favorite kind of race? Why?
+A|What's your favorite question to ask someone new? Why?
+A|What's the story behind your name?
+K|If you had a treehouse, what would be inside it? Why?
+A|What's a tiny decision that changed your week? Why that one?
+K|What makes you laugh the hardest? Why?
+A|Which three words would your friends use to describe you? Why that one?
+K|If you could have a pet dinosaur, how would you take care of it?
+A|What's a place you'd happily go back to every year? Why that one?
+A|What's one thing you can't leave the house without? Why?
+K|What's the best thing about being you? Why?
+A|What's a song that instantly takes you back to a moment? Why that one?
+K|If you opened a store, what would you sell? Why?
+A|What's the nicest thing a stranger has done for you? Why?
+K|What would you put in a time capsule? Why?
+A|What's your favorite thing to do the first hour you're awake? Why?
+K|If you could invent a new ice cream flavor, what would it be? Why?
+A|What's a talent you have that's totally useless but fun? Why?
+K|What's something that made you proud this year? Why?
+A|What's the best thing you've learned from a friend? How has it helped you?
+K|If you could be any age for one week, what age would you pick? Why?
+A|What's a hobby that would surprise your coworkers? Why that one?

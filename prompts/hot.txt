@@ -1,0 +1,408 @@
+A|What's a popular food you think is overrated? Why that one?
+A|What's a "rule" of etiquette that should be retired? Why that one?
+A|Which classic movie doesn't hold up? Why that one?
+K|Is cereal a soup? Defend your answer.
+K|Is a hot dog a sandwich? Why or why not?
+A|What's a song everyone loves that you can't stand? Why that one?
+A|What's an overrated holiday? Why that one?
+K|Pineapple on pizza: genius or crime? Why?
+A|What's an underrated food that deserves more love? Why that one?
+K|Are cats smarter than dogs? Why or why not?
+A|What's a trend you hope never comes back? Why that one?
+A|What's the most overrated tourist attraction? Why?
+K|Is ketchup on eggs okay? Why or why not?
+A|What's a TV show everyone loves that you didn't like? Why?
+A|Is breakfast really the most important meal of the day? Why or why not?
+K|Should homework be banned? Why or why not?
+A|What's a common piece of advice that's actually bad? Why that one?
+K|Is the crust the best part of the pizza? Why or why not?
+A|What's an overrated job perk? Why that one?
+A|Should tipping be replaced with higher wages? Why or why not?
+K|Is summer better than winter? Why or why not?
+A|What's a celebrity everyone loves that you don't get? Why that one?
+K|Is water wet? Why or why not?
+A|What's a store everyone loves that you think is overrated? Why that one?
+K|Should dessert come before dinner? Why or why not?
+A|What's the worst way to cook a steak? Why?
+K|Are dogs better pets than cats? Why or why not?
+A|Is it okay to recline your seat on a plane? Why or why not?
+K|Are pancakes better than waffles? Why or why not?
+A|What's a hobby that's more fun to talk about than do? Why that one?
+A|Is it rude to text at the dinner table? Why or why not?
+K|Should every day have recess, even for grown-ups? Why or why not?
+A|What's a fashion trend that should stay in the past? Why that one?
+K|Is chocolate milk better than regular milk? Why or why not?
+A|What's a sport that's boring to watch? Why that one?
+A|Should the Super Bowl be on a Saturday? Why or why not?
+K|Is it better to be early or right on time? Why?
+A|What's an overrated vacation spot? Why that one?
+K|Is mint chocolate chip the best ice cream? Why or why not?
+A|Is it okay to put milk in before cereal? Why or why not?
+A|What's a movie sequel that was better than the original? Why that one?
+K|Should kids be allowed to pick dinner every night? Why or why not?
+A|What's a beloved book you couldn't finish? Why that one?
+A|Is daylight saving time worth it? Why or why not?
+K|Are video games a sport? Why or why not?
+A|What's the best pizza topping that people hate? Why?
+A|Should socks and sandals be allowed? Why or why not?
+K|Is a hot dog a taco? Why or why not?
+A|What's an outdated technology you still prefer? Why that one?
+K|Should every house have a slide? Why or why not?
+A|What's a word that should be banned? Why that one?
+A|Is it okay to wear pajamas in public? Why or why not?
+K|Is it better to be the oldest or the youngest kid? Why?
+A|What's the most overrated cooking show? Why?
+A|Should holiday decorations go up before Thanksgiving? Why or why not?
+K|Are vegetables better raw or cooked? Why?
+A|What's an overrated restaurant chain? Why that one?
+A|Is it okay to bring a laptop to a coffee shop for hours? Why or why not?
+K|Is ranch good on everything? Why or why not?
+A|What's a famous band you think is overrated? Why that one?
+A|Should people clap when the plane lands? Why or why not?
+K|Are cartoons only for kids? Why or why not?
+A|What's an overrated dessert? Why that one?
+A|Is it better to rent or buy a home? Why?
+K|Is the best part of a cupcake the frosting? Why or why not?
+A|What's an annoying phrase people use at work? Why that one?
+A|Is it okay to leave a party without saying goodbye? Why or why not?
+K|Should you eat pizza with a fork? Why or why not?
+A|What's the worst holiday song? Why?
+A|Should voicemail be retired? Why or why not?
+K|Are crunchy tacos better than soft tacos? Why or why not?
+A|What's an overrated city? Why that one?
+A|Is it okay to skip the movie credits? Why or why not?
+K|Should snow days be required every winter? Why or why not?
+A|What's a beverage you think is overrated? Why that one?
+A|Is it okay to wear white after Labor Day? Why or why not?
+K|Are bananas the best fruit? Why or why not?
+A|What's a popular board game that's actually boring? Why that one?
+A|Is it okay to reply all? Why or why not?
+K|Should bedtime be later on weekends? Why or why not?
+A|What's an overrated birthday tradition? Why that one?
+A|Is camping fun or just uncomfortable? Why?
+K|Is the middle of an Oreo the best part? Why or why not?
+A|What's a sports rule that should change? Why that one?
+A|Is it rude to not hold the door? Why or why not?
+K|Are mermaids cooler than unicorns? Why or why not?
+A|What's an overrated smartphone feature? Why that one?
+A|Should cars still have cup holders that small? Why or why not?
+K|Is broccoli secretly delicious? Why or why not?
+A|What's the worst candy to get on Halloween? Why?
+A|Is a burrito a wrap? Why or why not?
+K|Are school uniforms a good idea? Why or why not?
+A|What's a common food combination that's actually gross? Why that one?
+A|Should you shower in the morning or at night? Why?
+K|Is it better to have a pet fish or no pet at all? Why?
+A|What's a famous painting you don't get? Why that one?
+A|Is it okay to eat cold pizza for breakfast? Why or why not?
+K|Should everyone learn to cook? Why or why not?
+A|What's a dating rule that should go away? Why that one?
+A|Is it okay to use your phone in a movie theater? Why or why not?
+K|Is pizza better hot or cold? Why?
+A|What's an overrated wedding tradition? Why that one?
+A|Is buying a new car ever worth it? Why or why not?
+K|Are snakes cute? Why or why not?
+A|What's an overrated workout? Why that one?
+A|Is it okay to wear a hat indoors? Why or why not?
+K|Is winter the best season for fun? Why or why not?
+A|What's a popular podcast you don't like? Why that one?
+A|Should restaurants stop using QR code menus? Why or why not?
+K|Do adults have more fun than kids? Why or why not?
+A|What's an outfit that should never be worn to a wedding? Why that one?
+A|Is a sandwich better cut diagonally or straight? Why?
+K|Should every school have a pool? Why or why not?
+A|What's an overrated fast food item? Why that one?
+A|Is it okay to eat the last slice without asking? Why or why not?
+K|Are pickles the best snack? Why or why not?
+A|What's a classic book that's actually boring? Why that one?
+A|Is it acceptable to put ketchup on a hot dog? Why or why not?
+K|Should we have school year-round? Why or why not?
+A|What's a common household item that's overrated? Why that one?
+A|Is it okay to fly in pajamas? Why or why not?
+K|Is it better to win or to have fun? Why?
+A|What's the most overrated holiday food? Why?
+A|Should stores close on holidays? Why or why not?
+K|Are dinosaurs cooler than sharks? Why or why not?
+A|What's the worst way to eat a cookie? Why?
+A|Is it okay to bring your own snacks to a movie? Why or why not?
+K|Should kids get to vote on family vacations? Why or why not?
+A|What's an overrated sports team? Why that one?
+A|Is it rude to ask how much something cost?
+K|Is ketchup a smoothie? Why or why not?
+A|What's a skill people brag about that isn't impressive? Why that one?
+A|Should every meeting have an agenda? Why or why not?
+K|Are rainy days fun? Why or why not?
+A|What's a beverage that tastes better from a can? Why that one?
+A|Is it okay to fold pizza? Why or why not?
+K|Should you be allowed to eat dessert for breakfast on your birthday? Why or why not?
+A|What's the most overrated TV finale? Why?
+A|Is it okay to wear sweatpants to the store? Why or why not?
+K|Is mac and cheese a side dish or a meal? Why?
+A|What's an overrated pizza place? Why that one?
+A|Should you tip at a counter-service restaurant? Why or why not?
+K|Are teddy bears for all ages? Why or why not?
+A|What's an overrated beach? Why that one?
+A|Is it okay to put pineapple on a burger? Why or why not?
+K|Is it better to share your fries or keep them? Why?
+A|What's the worst type of weather? Why?
+A|Should you make your bed every morning? Why or why not?
+K|Are goldfish crackers better than chips? Why or why not?
+A|What's a famous quote that's overrated? Why that one?
+A|Is it okay to cancel plans last minute? Why or why not?
+K|Should pets be allowed in restaurants? Why or why not?
+A|What's an overrated way to celebrate New Year's Eve? Why that one?
+A|Is it okay to start eating before everyone is served? Why or why not?
+K|Is peanut butter better than jelly? Why or why not?
+A|What's the worst kind of gift to get? Why?
+A|Is a cheeseburger better than a steak? Why or why not?
+K|Is it okay to put syrup on everything? Why or why not?
+A|What's an overrated job? Why that one?
+A|Should every home have a dishwasher? Why or why not?
+K|Are robots going to be our best friends? Why or why not?
+A|What's a phrase that sounds smart but isn't? Why that one?
+A|Is it okay to wear shorts in winter? Why or why not?
+K|Should everyone have a nap time? Why or why not?
+A|What's a common pet peeve you think is silly? Why that one?
+A|Should the national anthem be shorter? Why or why not?
+K|Is it fun to get lost? Why or why not?
+A|What's the worst kind of music to work to? Why?
+A|Is it okay to eat in your car? Why or why not?
+K|Should Halloween be on a weekend every year? Why or why not?
+A|What's an overrated breakfast food? Why that one?
+A|Is it okay to leave dishes to soak overnight? Why or why not?
+K|Is sledding the best winter activity? Why or why not?
+A|What's an overrated kind of pet? Why that one?
+A|Should cell phones be banned at concerts? Why or why not?
+K|Is it better to be a cat person or a dog person? Why?
+A|What's a beloved snack you secretly dislike? Why that one?
+A|Is it okay to wear jeans to a fancy dinner? Why or why not?
+K|Should homework be optional on Fridays? Why or why not?
+A|What's the worst airport you've been to? Why does it stand out?
+A|Is it okay to keep your holiday lights up all year? Why or why not?
+K|Is it okay to eat the toppings off a pizza and leave the rest? Why or why not?
+A|What's an overrated coffee drink? Why that one?
+A|Should all-you-can-eat buffets come back? Why or why not?
+K|Are aliens real? Why or why not?
+A|What's a car brand that's overrated? Why that one?
+A|Is it okay to wear socks to bed? Why or why not?
+K|Should there be a holiday for pets? Why or why not?
+A|What's the most overrated type of cake? Why?
+A|Is it okay to double dip? Why or why not?
+K|Is the best sandwich peanut butter and jelly? Why or why not?
+A|What's an overrated social media platform? Why that one?
+A|Should you wash fruit before eating it, even organic? Why or why not?
+K|Is green the best color? Why or why not?
+A|What's an overrated cocktail? Why that one?
+A|Is it okay to bring up politics at Thanksgiving dinner? Why or why not?
+K|Should cartoons be longer? Why or why not?
+A|What's an overrated hobby? Why that one?
+A|Is it okay to read the last page of a book first? Why or why not?
+A|What's an overrated superhero? Why that one?
+A|Should parking be free everywhere? Why or why not?
+K|Is it better to play outside or inside? Why?
+A|What's a popular song that's actually sad when you listen to the words? Why that one?
+A|Is it okay to wear a band's shirt if you don't know their songs? Why or why not?
+K|Is chocolate the best flavor of everything? Why or why not?
+A|What's an overrated city to live in? Why that one?
+A|Is the snooze button helpful or harmful? Why?
+K|Should dogs wear clothes? Why or why not?
+A|What's an overrated Halloween costume? Why that one?
+A|Is it better to shop online or in person? Why?
+K|Should every family have a game night? Why or why not?
+A|What's an overrated kitchen gadget? Why that one?
+A|Is it okay to put ice in wine? Why or why not?
+K|Should kids have a later bedtime in summer? Why or why not?
+A|What's an overrated sport to play? Why that one?
+A|Is it okay to leave your shopping cart in the parking lot? Why or why not?
+K|Are boots better than sneakers? Why or why not?
+A|What's a famous recipe that's overrated? Why that one?
+A|Should restaurants have kids-free sections? Why or why not?
+K|Is it better to stay up late or wake up early? Why?
+A|What's an overrated travel tip? Why that one?
+A|Is it rude to use speakerphone in public? Why or why not?
+K|Is there such a thing as too much candy? Why or why not?
+A|What's an overrated thing people buy for their homes? Why that one?
+A|Should you clean as you cook? Why or why not?
+K|Are clowns funny or creepy? Why?
+A|What's an overrated award show? Why that one?
+A|Is a cover song ever better than the original? Why or why not?
+K|Should kids have their own holiday? Why or why not?
+A|What's an overrated type of shoe? Why that one?
+A|Is it okay to use emojis at work? Why or why not?
+K|Should every road have a slide next to the stairs? Why or why not?
+A|What's an overrated phone game? Why that one?
+A|Is a Pop-Tart a pastry or a sandwich? Why?
+K|Do fish get bored? Why or why not?
+A|What's an overrated way to propose? Why that one?
+A|Is it okay to call someone without texting first? Why or why not?
+K|Should broccoli be a dessert? Why or why not?
+A|What's an overrated wedding song? Why that one?
+A|Is Wi-Fi a basic human need now? Why or why not?
+K|Are holidays better at grandma's house? Why or why not?
+A|What's an overrated decade for music? Why that one?
+A|Should you tip on takeout? Why or why not?
+K|Is it better to have a big family or a small family? Why?
+A|What's the most overrated board game? Why?
+A|Is it okay to wear shoes inside the house? Why or why not?
+K|Are naps for babies or for everyone? Why?
+A|What's an overrated ice cream flavor? Why that one?
+A|Should you bring a gift to a housewarming? Why or why not?
+K|Is it better to have long hair or short hair? Why?
+A|What's a saying your parents used that was totally wrong? Why that one?
+A|Is it okay to fly with only a carry-on for a week? Why or why not?
+K|Is the best sound a dog barking or a cat purring? Why?
+A|What's an overrated motivational quote? Why that one?
+A|Should every home have a junk drawer? Why or why not?
+K|Should kids get paid for chores? Why or why not?
+A|What's an overrated way to relax? Why that one?
+A|Is it okay to ask for a doggy bag at a fancy restaurant? Why or why not?
+K|Are big dogs better than small dogs? Why or why not?
+A|What's an overrated pasta shape? Why that one?
+A|Is it rude to wear headphones in the office? Why or why not?
+K|Should every day be pajama day? Why or why not?
+A|What's an overrated type of bread? Why that one?
+A|Is it okay to eat dinner at 4 p.m.? Why or why not?
+K|Is soup a drink? Why or why not?
+A|What's a movie everyone quotes that you've never seen? Why?
+A|Should all stores have self-checkout? Why or why not?
+K|Is it better to be fast or strong? Why?
+A|What's an overrated chain coffee shop? Why that one?
+A|Is it okay to unfollow a friend online? Why or why not?
+K|Are fireworks too loud? Why or why not?
+A|What's the most overrated fruit? Why?
+A|Should restaurants list calories on menus? Why or why not?
+K|Should every pool have a giant slide? Why or why not?
+A|What's an overrated summer activity? Why that one?
+A|Is it acceptable to eat a burger with a fork and knife? Why or why not?
+K|Is a whale a fish? Why or why not?
+A|What's an overrated winter activity? Why that one?
+A|Is gift wrapping a waste of time? Why or why not?
+K|Should cookies be a vegetable? Why or why not?
+A|What's an overrated job interview question? Why that one?
+A|Is it okay to buy yourself a birthday gift? Why or why not?
+K|Are bunk beds the best beds? Why or why not?
+A|What's an overrated famous landmark? Why that one?
+A|Should sports games be shorter? Why or why not?
+K|Is spinach really that good for you? Why or why not?
+A|What's an overrated cooking technique? Why that one?
+A|Is a long weekend better than a week-long vacation? Why or why not?
+K|Should pets get birthday parties? Why or why not?
+A|What's an overrated house feature? Why that one?
+A|Is it okay to cut in line if you only have one item? Why or why not?
+K|Is it better to draw or to color? Why?
+A|What's an overrated snack at a party? Why that one?
+A|Should holiday music be allowed before December? Why or why not?
+K|Are carrots better than celery? Why or why not?
+A|What's an overrated pizza style? Why that one?
+A|Is it okay to ghost a group chat? Why or why not?
+K|Should there be a rule against stinky shoes? Why or why not?
+A|What's an overrated beer? Why that one?
+A|Is it okay to bring kids to a fancy restaurant? Why or why not?
+K|Are muffins just cupcakes without frosting? Why or why not?
+A|What's an overrated way to spend money? Why that one?
+A|Is it okay to wear a jersey of a team you don't follow? Why or why not?
+K|Is it better to be loud or quiet? Why?
+A|What's an overrated thing about getting older? Why that one?
+A|Should you warm up your car in winter? Why or why not?
+K|Is it okay to eat dessert first at a restaurant? Why or why not?
+A|What's an overrated thing about being a kid? Why that one?
+A|Is it okay to hum in public? Why or why not?
+K|Should math be more like a game? Why or why not?
+A|What's an overrated thing to splurge on? Why that one?
+A|Is meal prep worth it? Why or why not?
+K|Are trains better than planes? Why or why not?
+A|What's an overrated thing about the holidays? Why that one?
+A|Is it rude to correct someone's grammar? Why or why not?
+K|Should crayons come in more colors? Why or why not?
+A|What's an overrated kind of sandwich? Why that one?
+A|Is it okay to keep the receipt on a gift? Why or why not?
+K|Is a tomato a fruit or a vegetable? Why?
+A|What's an overrated thing about summer? Why that one?
+A|Is a Brewers game more fun than a Packers game? Why or why not?
+K|Is it better to build a fort or a snowman? Why?
+A|What's an overrated thing about winter? Why that one?
+A|Is a cheese curd the perfect food? Why or why not?
+K|Should kids be allowed to drive go-karts on the street? Why or why not?
+A|What's an overrated style of music? Why that one?
+A|Is it okay to put pineapple in salsa? Why or why not?
+K|Is jumping on the bed a good idea? Why or why not?
+A|What's the most overrated food at a fair? Why?
+A|Should more workplaces have nap rooms? Why or why not?
+K|Is the best part of a birthday the cake or the presents? Why?
+A|What's an overrated thing to do on a first date? Why that one?
+A|Is fruitcake actually good? Why or why not?
+K|Should snack time be twice a day? Why or why not?
+A|What's an overrated thing people do on vacation? Why that one?
+A|Is it okay to wear sunglasses inside? Why or why not?
+K|Are rainbows better than sunsets? Why or why not?
+A|What's a beloved childhood toy that was actually boring? Why that one?
+A|Should restaurants stop giving out straws? Why or why not?
+K|Should everyone get a trophy? Why or why not?
+A|What's an overrated thing to collect? Why that one?
+A|Is it okay to eat pizza crust first? Why or why not?
+K|Is the moon cooler than the sun? Why or why not?
+A|What's an overrated store-bought snack? Why that one?
+A|Should cereal be eaten for dinner? Why or why not?
+K|Should playgrounds have zip lines? Why or why not?
+A|What's an overrated car feature? Why that one?
+A|Is it okay to sing happy birthday off-key? Why or why not?
+K|Is it better to have a dog that's big or fluffy? Why?
+A|What's an overrated workplace tradition? Why that one?
+A|Is pumpkin spice season too long? Why or why not?
+K|Should every meal come with a treat? Why or why not?
+A|What's an overrated kind of potato? Why that one?
+A|Is pickle juice good? Why or why not?
+K|Is it better to be on a team or play alone? Why?
+A|What's an overrated restaurant dish? Why that one?
+A|Is leaving a voicemail ever okay anymore? Why or why not?
+K|Should ice cream trucks come every day? Why or why not?
+A|What's an overrated movie snack? Why that one?
+A|Is a cold shower worth it? Why or why not?
+K|Should there be a day where kids run the school? Why or why not?
+A|What's an overrated thing about weddings? Why that one?
+A|Is there a right way to load a dishwasher? Why or why not?
+K|Are cupcakes better than cake? Why or why not?
+A|What's an overrated way to decorate a house? Why that one?
+A|Is it okay to put cheese on apple pie? Why or why not?
+K|Is it okay to skip a bath if you swam in the pool? Why or why not?
+A|What's an overrated famous chef? Why that one?
+A|Should every TV episode be under 30 minutes? Why or why not?
+K|Is the best seat in the car the front or the back? Why?
+A|What's an overrated gift for kids? Why that one?
+A|Is it okay to wear a costume to work on Halloween? Why or why not?
+K|Are bugs more interesting than birds? Why or why not?
+A|What's an overrated way to exercise? Why that one?
+A|Should people stop sending holiday cards? Why or why not?
+K|Should fries be dipped in a milkshake? Why or why not?
+A|What's an overrated mattress feature? Why that one?
+A|Is a backyard better than a balcony? Why or why not?
+K|Is it better to read the book or watch the movie? Why?
+A|What's an overrated small-town tradition? Why that one?
+A|Should Wisconsin's state food be cheese curds? Why or why not?
+K|Is spaghetti better with or without meatballs? Why?
+A|What's an overrated self-care trend? Why that one?
+A|Is it okay to put ketchup on mac and cheese? Why or why not?
+K|Should you eat the crust or leave it? Why?
+A|What's an overrated lunch spot? Why that one?
+A|Is it rude to bring a store-bought dessert to a potluck? Why or why not?
+K|Should everyone have a secret handshake? Why or why not?
+K|Is it better to be the leader or the helper? Why?
+A|What's an overrated thing about owning a house? Why that one?
+K|Should every car have a snack drawer? Why or why not?
+A|Is a ponytail ever not a good idea? Why or why not?
+K|Is hide-and-seek the best game ever invented? Why or why not?
+A|What's an overrated thing about smartphones? Why that one?
+K|Should dogs be allowed at school? Why or why not?
+A|Is a group dinner better than dinner for two? Why or why not?
+K|Is it okay to wear a costume when it's not Halloween? Why or why not?
+A|What's an overrated restaurant trend? Why that one?
+K|Is the best part of a sandwich the bread or the filling? Why?
+A|Should more restaurants serve breakfast all day? Why or why not?
+K|Is it better to have a pet that's cuddly or a pet that's funny? Why?
+A|What's an overrated thing about weekends? Why that one?
+K|Should playgrounds be open at night? Why or why not?
+A|Is it rude to start eating at a party before the host? Why or why not?
+K|Are boxes more fun than the toys inside them? Why or why not?
+A|What's an overrated thing about traveling? Why that one?
+K|Is sticky rice better than regular rice? Why or why not?
+A|Should everyone have to work one year in a restaurant? Why or why not?

@@ -1,0 +1,400 @@
+A|What was your first impression of each other? Why?
+A|What's a date you'd love to repeat? Why that one?
+A|What little thing does your partner do that you love? Why?
+A|Where did you go on your first date? Why?
+A|What's the best trip you've taken together? Why does it stand out?
+A|What song reminds you of your relationship? Why?
+A|What's your partner's most adorable habit? Why?
+A|What's a dream trip you'd take together? Why that one?
+A|What's the funniest moment you've shared? Why does it stand out?
+A|Who said I love you first? Why?
+A|What's your favorite photo of the two of you? Why?
+A|What's a tradition you've started together? Why?
+A|What's your favorite meal to share? Why?
+A|What's something new you'd like to try together? Why?
+A|What's your partner's hidden talent? Why?
+A|What's the best gift your partner ever gave you? Why does it stand out?
+A|What's your favorite way to spend a lazy Sunday together? Why?
+A|What movie best describes your relationship? Why?
+A|What's a goal you'd like to accomplish together? Why that one?
+A|What's the best advice you've gotten about relationships? Why does it stand out?
+A|What's one thing you'd never get tired of doing together? Why?
+A|Who's the better cook? Why?
+A|Who's the better driver? Why?
+A|Who's more likely to get lost? Why?
+A|Who's more likely to cry at a movie? Why?
+A|Who's more likely to fall asleep first? Why?
+A|Who's the bigger planner? Why?
+A|Who's more spontaneous? Why?
+A|Who's the funnier one? Why?
+A|Who's more competitive? Why?
+A|Who's the better dancer? Why?
+A|Who's the better singer? Why?
+A|Who's the neater one? Why?
+A|Who's the bigger night owl? Why?
+A|Who's the early riser? Why?
+A|Who takes longer to get ready? Why?
+A|Who's more likely to forget an anniversary? Why?
+A|Who's more likely to plan a surprise? Why?
+A|Who's the better gift giver? Why?
+A|Who's the better listener? Why?
+A|Who's more adventurous with food? Why?
+A|Who controls the TV remote? Why?
+A|Who picks the restaurant more often? Why?
+A|Who's the better storyteller? Why?
+A|Who's more likely to talk to strangers? Why?
+A|Who's more likely to win a game night? Why?
+A|Who's the bigger kid at heart? Why?
+A|Who's more likely to adopt a pet on a whim? Why?
+A|Who's more likely to sing in the car? Why?
+A|Who's more likely to say sorry first? Why?
+A|What's the most romantic thing your partner has done? Why?
+A|What's a small way your partner shows they care? Why that one?
+A|What's your favorite memory from your first year together? Why?
+A|What's something your partner taught you? How has it helped you?
+A|What's a song you'd dedicate to your partner? Why that one?
+A|What's your partner's best quality? Why?
+A|What's a nickname you have for each other? Why?
+A|What's the best surprise your partner has given you? Why?
+A|What's the best date you've planned? Why does it stand out?
+A|What's a date night idea you haven't tried yet? Why?
+A|What would your perfect date look like?
+A|What's your favorite restaurant as a couple? Why?
+A|What's a movie you both love? Why that one?
+A|What's a show you binge together? Why that one?
+A|What's a hobby you share? Why that one?
+A|What's a hobby you'd like to share? Why that one?
+A|What's your favorite place you've visited together? Why?
+A|What's a place you'd love to go back to together? Why that one?
+A|What's your favorite season together? Why?
+A|What's your favorite holiday together? Why?
+A|What's a holiday tradition you share? Why that one?
+A|What's your favorite inside joke? Why?
+A|What's a word only the two of you understand? Why that one?
+A|What's the funniest argument you've ever had? Why does it stand out?
+A|What's the silliest thing you've disagreed about? Why?
+A|What's your partner's favorite snack? Why?
+A|What's your partner's comfort food? Why?
+A|What's your partner's dream job? Why?
+A|What's your partner's favorite movie? Why?
+A|What's your partner's favorite song? Why?
+A|What's your partner's favorite color? Why?
+A|What's your partner's favorite way to relax? Why?
+A|What's your partner's biggest pet peeve? Why?
+A|What's something your partner is really proud of? Why?
+A|What would your partner order at a coffee shop?
+A|What would your partner pack for a weekend away?
+A|What would your partner do with a free day?
+A|What would your partner buy with a hundred dollars?
+A|What would your partner grab first in a fire drill?
+A|What's a dream home you'd build together? Why that one?
+A|Where would you live if you could live anywhere together? Why?
+A|What's a bucket list item you share? Why that one?
+A|What's a skill you'd love to learn together? Why that one?
+A|What's a class you'd take together? Why that one?
+A|What's an adventure you'd love to have together? Why that one?
+A|What's a challenge you'd like to tackle as a team? Why that one?
+A|What's a day trip you'd love to take together? Why that one?
+A|What's a cozy night in that sounds perfect? Why that one?
+A|What's a perfect summer date? Why that one?
+A|What's a perfect winter date? Why that one?
+A|What's a perfect fall date? Why that one?
+A|What's a perfect spring date? Why that one?
+A|What's a perfect rainy-day date? Why that one?
+A|What's a perfect free date? Why that one?
+A|What's a perfect fancy date? Why that one?
+A|What's a perfect outdoor date? Why that one?
+A|What's a perfect road trip date? Why that one?
+A|What's a perfect breakfast date? Why that one?
+A|What's a perfect dessert date? Why that one?
+A|What would your relationship's theme song be?
+A|What would your relationship's movie title be?
+A|Who would play you two in a movie? Why?
+A|What would a reality show about you two be called?
+A|What would your couple name be? Why that name?
+A|What would your couple Halloween costume be?
+A|What's the best couples costume you've worn or seen? Why does it stand out?
+A|What's a game you love playing together? Why that one?
+A|What's a sport you'd play together? Why that one?
+A|What's a concert you'd love to see together? Why that one?
+A|What's a festival you'd love to attend together? Why that one?
+A|What's a restaurant on your must-try list? Why that one?
+A|What's a dish you'd love to learn to cook together? Why that one?
+A|What's the best meal you've cooked together? Why does it stand out?
+A|What's a kitchen disaster you've had together? Why?
+A|What's the best road trip snack for you two? Why?
+A|What's your go-to takeout order together? Why?
+A|What's the best thing about your routine together? Why?
+A|What's a habit you've picked up from each other? Why?
+A|What's a saying you've picked up from each other? Why?
+A|What's something you do better as a team? Why?
+A|What's a chore you secretly don't mind? Why that one?
+A|Who does the dishes more often? Why?
+A|Who's in charge of the thermostat? Why?
+A|Who's in charge of the playlist? Why?
+A|Who's in charge of the calendar? Why?
+A|Who's in charge of the pets? Why?
+A|What's the funniest thing you've done for each other? Why does it stand out?
+A|What's the kindest thing you've done for each other? Why does it stand out?
+A|What's the bravest thing you've done together? Why?
+A|What's the most spontaneous thing you've done together? Why?
+A|What's the most memorable gift you've exchanged? Why does it stand out?
+A|What's the most memorable holiday you've spent together? Why does it stand out?
+A|What's the most memorable meal you've shared? Why does it stand out?
+A|What's the most memorable concert you've seen together? Why does it stand out?
+A|What's the most memorable trip disaster you laughed through? Why?
+A|What's the most memorable thing you've built or made together? Why does it stand out?
+A|What's a quality you admire in your partner? Why that one?
+A|What's something your partner does that makes you laugh? Why?
+A|What's a compliment you'd give your partner right now? Why that one?
+A|What's a way your partner makes your day easier? Why that one?
+A|What's a way your partner surprises you? Why that one?
+A|What's a way your partner has grown? Why that one?
+A|What's something you've learned about love? How has it helped you?
+A|What's something you've learned about compromise? How has it helped you?
+A|What's something you've learned about each other recently? How has it helped you?
+A|What's a fun fact about your partner others might not know? Why that one?
+A|What did you two do on your most recent date? Why?
+A|What's the next date you'd like to plan? Why?
+A|What's a dream anniversary celebration? Why that one?
+A|What's a dream vacation home for two? Why that one?
+A|What's a dream pet you'd get together? Why that one?
+A|What's a dream car for road trips together? Why that one?
+A|What's a dream weekend getaway together? Why that one?
+A|What's a dream dinner party you'd host together? Why that one?
+A|What's a dream project you'd tackle together? Why that one?
+A|What's a dream hobby you'd pick up together? Why that one?
+A|What would you name a boat you owned together? Why that name?
+A|What would you name a cabin you owned together? Why that name?
+A|What would you name a pet you adopted together? Why that name?
+A|What would you name a restaurant you opened together? Why that name?
+A|What would you name a band you formed together? Why that name?
+A|What would you name your love story if it were a book?
+A|What's a perfect slow dance song? Why that one?
+A|What's a perfect song for a road trip together? Why that one?
+A|What's a perfect movie for a cozy night? Why that one?
+A|What's a perfect game for a game night for two? Why that one?
+A|What's a perfect board game for couples? Why that one?
+A|What's a perfect puzzle or project for two? Why that one?
+A|What's the funniest thing that happened on a date?
+A|What's the most awkward but cute moment you've shared? Why?
+A|What's a time you were proud of your partner?
+A|What's a time your partner made you feel special?
+A|What's a time you laughed so hard together you cried?
+A|What's a time you got lost together?
+A|What's a time you tried something new together?
+A|What's a time you surprised each other?
+A|What's a time you took care of each other?
+A|What's a time you celebrated together?
+A|What's something you'd love to do on your next anniversary? Why?
+A|What's a tradition you'd love to start this year? Why that one?
+A|What's a goal you'd love to reach together this year? Why that one?
+A|What's something you'd like to do more of together? Why?
+A|What's something you'd like to try at home together? Why?
+A|What's something you'd like to try out on the town together? Why?
+A|What's a way you two recharge together? Why that one?
+A|What's a way you two celebrate small wins? Why that one?
+A|What's a way you two handle stress together? Why that one?
+A|What's a way you two make each other laugh on bad days? Why that one?
+A|What's a place that feels like yours together? Why that one?
+A|What's a coffee shop or bar that feels like yours? Why that one?
+A|What's a park or walk that feels like yours? Why that one?
+A|What's a meal that feels like yours? Why that one?
+A|What's a song that feels like yours? Why that one?
+A|What's a movie that feels like yours? Why that one?
+A|What's a TV show that feels like yours? Why that one?
+A|What's a joke that feels like yours? Why that one?
+A|What's a holiday that feels like yours? Why that one?
+A|What's a season that feels like yours? Why that one?
+A|Would you rather go on a beach vacation or a mountain getaway together? Why?
+A|Would you rather have a fancy dinner or a picnic together? Why?
+A|Would you rather take a cooking class or a dance class together? Why?
+A|Would you rather go to a concert or a comedy show together? Why?
+A|Would you rather go on a road trip or a cruise together? Why?
+A|Would you rather go camping or glamping together? Why?
+A|Would you rather have a movie night or game night? Why?
+A|Would you rather stay in or go out on a Friday? Why?
+A|Would you rather travel somewhere new or revisit a favorite? Why?
+A|Would you rather get breakfast in bed or dinner out? Why?
+A|Would you rather receive a love letter or a surprise trip? Why?
+A|Would you rather spend a day hiking or a day at a spa? Why?
+A|Would you rather go to a baseball game or a museum? Why?
+A|Would you rather learn to sail or learn to ski together? Why?
+A|Would you rather redo your first date or plan a brand-new one? Why?
+A|Would you rather have a big anniversary party or a quiet getaway? Why?
+A|Would you rather cook together or have someone cook for you? Why?
+A|Would you rather live in a city apartment or a country house together? Why?
+A|Would you rather have a dog or a cat together? Why?
+A|Would you rather go on a double date or a solo date? Why?
+A|What's your partner's best dance move? Why?
+A|What's your partner's best joke? Why?
+A|What's your partner's best dish? Why?
+A|What's your partner's best outfit? Why?
+A|What's your partner's best advice? Why?
+A|What's your partner's best travel habit? Why?
+A|What's your partner's best morning habit? Why?
+A|What's your partner's best holiday tradition? Why?
+A|What's your partner's best road trip habit? Why?
+A|What's your partner's best game night move? Why?
+A|What would you put in a time capsule for the two of you? Why?
+A|What would you write in a note to open in ten years? Why?
+A|What would you tell your past self about your partner? Why?
+A|What would you say to someone just starting a relationship? Why?
+A|What would you thank your partner for today? Why?
+A|What's a promise you'd make for the next year together? Why that one?
+A|What's a small thing you'd like to do for your partner this week? Why that one?
+A|What's a big thing you'd like to do for your partner someday? Why that one?
+A|What's a moment you'd love to relive together? Why that one?
+A|What's a moment you're looking forward to together? Why?
+A|What's the best thing about being together? Why?
+A|What's the best part of your day together? Why?
+A|What's the best way to spend an anniversary? Why?
+A|What's the best way to celebrate a birthday for your partner? Why?
+A|What's the best way to plan a surprise for your partner? Why?
+A|What's the best way to say sorry in your relationship? Why?
+A|What's the best way to cheer your partner up? Why?
+A|What's the best way to keep things fun? Why?
+A|What's the best way to spend a rainy day together? Why?
+A|What's the best way to spend a snow day together? Why?
+A|What's the most fun thing you've done on a weeknight together? Why does it stand out?
+A|What's the most fun thing you've done on vacation together? Why does it stand out?
+A|What's the most fun thing you've done at home together? Why does it stand out?
+A|What's the most fun thing you've done with friends as a couple? Why does it stand out?
+A|What's the most fun thing you've done with family as a couple? Why does it stand out?
+A|What's the most fun thing you've done on a holiday together? Why does it stand out?
+A|What's the most fun thing you've done outdoors together? Why does it stand out?
+A|What's the most fun thing you've done at a wedding together? Why does it stand out?
+A|What's the most fun thing you've done on a road trip together? Why does it stand out?
+A|What's the most fun thing you've done at a concert together? Why does it stand out?
+A|What's one word to describe your relationship? Why?
+A|What's one word to describe your partner? Why?
+A|What's one word to describe your first date? Why?
+A|What's one word to describe your favorite trip together? Why?
+A|What's one word to describe your home together? Why?
+A|What's one emoji that describes your relationship? Why?
+A|What's one movie quote that describes your relationship? Why?
+A|What's one song lyric that describes your relationship? Why?
+A|What's one food that describes your relationship? Why?
+A|What's one season that describes your relationship? Why?
+A|What's a fun way you'd renew your vows or celebrate a milestone? Why that one?
+A|What's a fun way to celebrate your partner's achievements? Why that one?
+A|What's a fun way to celebrate your relationship on a random Tuesday? Why that one?
+A|What's a fun way to recreate your first date? Why that one?
+A|What's a fun way to spend a long weekend together? Why that one?
+A|What's a fun way to try a new cuisine together? Why that one?
+A|What's a fun way to explore your own town together? Why that one?
+A|What's a fun way to unplug together? Why that one?
+A|What's a fun way to get active together? Why that one?
+A|What's a fun way to be creative together? Why that one?
+A|What's something you two always laugh about? Why?
+A|What's something you two always argue about, playfully? Why?
+A|What's something you two always order? Why?
+A|What's something you two always watch? Why?
+A|What's something you two always do on vacation? Why?
+A|What's something you two always do on holidays? Why?
+A|What's something you two always do on weekends? Why?
+A|What's something you two always say? Why?
+A|What's something you two always forget? Why?
+A|What's something you two always remember? Why?
+A|What's the story of how you met, told in one minute?
+A|What's the story of your first kiss, PG version?
+A|What's the story of your first trip together?
+A|What's the story of your first fight, the funny version?
+A|What's the story of your first holiday together?
+A|What's the story of how you knew they were the one, or special?
+A|What's the story of your proposal or a big milestone?
+A|What's the story of your first home together?
+A|What's the story of your first pet together?
+A|What's the story of your favorite date ever?
+A|Which of you would survive longer on a deserted island? Why that one?
+A|Which of you would win a game show? Why that one?
+A|Which of you would be a better superhero? Why that one?
+A|Which of you would be a better chef on a cooking show? Why that one?
+A|Which of you would be a better reality TV contestant? Why that one?
+A|Which of you would be the better detective? Why that one?
+A|Which of you would be the better pilot? Why that one?
+A|Which of you would be the better comedian? Why that one?
+A|Which of you would be the better teacher? Why that one?
+A|Which of you would be the better boss? Why that one?
+A|What's something you've always wanted to ask your partner? Why?
+A|What's something you've never told your partner, that's sweet? Why?
+A|What's something your partner does that you'd never change? Why?
+A|What's something you'd love your partner to teach you? Why?
+A|What's something you'd love to teach your partner? Why?
+A|What's something you admire about how your partner treats others?
+A|What's something you appreciate that your partner does quietly? Why?
+A|What's something you love about your partner's family? Why?
+A|What's something you love about your partner's friends? Why?
+A|What's something you love about your life together right now? Why?
+A|What's the best thing your partner has ever cooked for you? Why does it stand out?
+A|What's a trip you'd love to plan as a surprise for your partner? Why that one?
+A|What's a habit of yours your partner has learned to love? Why that one?
+A|What's a song you both sing loudly in the car? Why that one?
+A|What's a TV couple you two are most like? Why that one?
+A|What's a movie couple you two are most like? Why that one?
+A|What's a famous couple you'd love to double date with? Why that one?
+A|What's the best compliment someone has given you as a couple? Why?
+A|What's a skill your partner has that you wish you had? Why that one?
+A|What's a skill you have that your partner relies on? Why?
+A|What's a perfect Saturday morning for the two of you? Why that one?
+A|What's a perfect Sunday evening for the two of you? Why that one?
+A|What's a perfect holiday morning for the two of you? Why that one?
+A|What's a perfect birthday for your partner? Why that one?
+A|What's a perfect anniversary dinner? Why that one?
+A|What's a perfect weekend away within driving distance? Why that one?
+A|What's a perfect playlist for a dinner at home? Why that one?
+A|What's a perfect board game night snack? Why that one?
+A|What's a perfect movie marathon lineup for two? Why that one?
+A|What's a perfect picnic menu for two? Why that one?
+A|What's the best piece of furniture you picked out together? Why?
+A|What's the best thing you've bought together? Why does it stand out?
+A|What's the best decision you've made together? Why does it stand out?
+A|What's the best risk you've taken together? Why does it stand out?
+A|What's the best thing you've learned together? How has it helped you?
+A|What's the best book you've both read? Why does it stand out?
+A|What's the best podcast you both enjoy? Why?
+A|What's the best game you both enjoy? Why?
+A|What's the best sports team you both cheer for? Why?
+A|What's the best show you've seen live together? Why does it stand out?
+A|What's the best view you've seen together? Why does it stand out?
+A|What's the best sunset you've watched together? Why does it stand out?
+A|What's the best walk you've taken together? Why does it stand out?
+A|What's the best rainy day you've had together? Why does it stand out?
+A|What's the best snow day you've had together? Why does it stand out?
+A|What's the best road trip stop you've made together? Why does it stand out?
+A|What's the best hotel you've stayed in together? Why does it stand out?
+A|What's the best breakfast spot you've found together? Why does it stand out?
+A|What's the best dessert you've shared? Why does it stand out?
+A|What's the best drink you've shared? Why does it stand out?
+A|Who's more likely to start a dance party in the kitchen? Why?
+A|Who's more likely to forget where they parked? Why?
+A|Who's more likely to binge a whole season in one night? Why?
+A|Who's more likely to plan the next vacation? Why?
+A|Who's more likely to bring home a random souvenir? Why?
+A|Who's more likely to laugh at their own joke? Why?
+A|Who's more likely to take a hundred photos on vacation? Why?
+A|Who's more likely to say yes to a spontaneous adventure? Why?
+A|Who's more likely to cry at a wedding? Why?
+A|Who's more likely to finish the last cookie? Why?
+A|Who's more likely to win an argument about directions? Why?
+A|Who's more likely to start a new hobby? Why?
+A|Who's more likely to rearrange the furniture? Why?
+A|Who's more likely to text a funny meme during the day? Why?
+A|Who's more likely to remember what you wore on your first date? Why?
+A|Who's more likely to get the giggles at the wrong time? Why?
+A|Who's more likely to want dessert first? Why?
+A|Who's more likely to ask for directions? Why?
+A|Who's more likely to sing in the shower? Why?
+A|Who's more likely to talk to the pets like they're people? Why?
+A|What's one thing you hope you're still doing together in 20 years? Why?
+A|What's one thing that always makes your partner smile? Why?
+A|What's one thing you'd love to celebrate this year? Why?
+A|What's one place you'd love to take your partner back to? Why?
+A|What's one adventure you're dying to try together? Why?
+A|What's one meal you'd love your partner to cook again? Why?
+A|What's one memory you'd put in a frame? Why?
+A|What's one silly tradition you never want to end? Why?
+A|What's one way your partner makes home feel like home? Why?
+A|What's one moment you knew this relationship was special? Why?
+A|What's your favorite thing to do together that costs nothing? Why?
+A|What's your favorite thing to do together on a Friday night? Why?

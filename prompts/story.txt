@@ -1,0 +1,407 @@
+A|What's the funniest thing that's ever happened to you at a restaurant?
+K|Tell us about the best surprise you've ever gotten.
+A|What's the most ridiculous thing you've ever bought?
+K|Share a time a pet totally embarrassed you.
+A|What's the silliest way you've ever gotten hurt?
+A|Tell us about the best day of a vacation you've taken.
+K|What's the funniest thing you've ever seen an animal do?
+A|Tell us about a time you laughed so hard you cried.
+K|What's the best birthday you've ever had?
+A|What's the funniest thing that happened on a road trip?
+K|Tell us about the first time you rode a bike.
+A|What's the strangest thing you've ever found?
+K|What's the coolest thing you've ever seen at a museum?
+A|Tell us about a time you met someone famous, or almost did.
+K|What's the funniest thing a little kid has ever said to you?
+A|What's the most fun you've ever had at a wedding?
+K|Tell us about the best snow day you remember.
+A|What's a time you got totally lost but it turned out great?
+K|What's the best thing you've ever made with your hands?
+A|Tell us about your most memorable Halloween costume.
+K|What's the funniest dream you remember?
+A|What's the best compliment you've ever received from a stranger?
+K|Tell us about a time you won something.
+A|What's the most awkward but funny moment you've had at work?
+K|What's the best field trip you ever went on?
+A|Tell us about the best meal you've ever eaten on vacation.
+K|What's the funniest thing that ever happened at school?
+A|What's the most spontaneous thing you've ever done?
+K|Tell us about your favorite day at the beach.
+A|What's a time you totally misheard something?
+K|What's the best present you ever gave someone?
+A|Tell us about your first concert.
+K|What's the biggest fish or bug you've ever seen?
+A|What's the funniest wrong number or text you've ever gotten?
+K|Tell us about a time you made someone really happy.
+A|What's the best thing you've ever found at a thrift store?
+K|What's the funniest thing your family does?
+A|Tell us about a time you tried a food for the first time and loved it.
+K|What's the coolest thing you've ever seen in the sky?
+A|What's the most memorable gift you ever got as a kid?
+K|Tell us about a time you were really brave.
+A|What's the funniest thing you've seen at a sporting event?
+K|What's the best fort you ever built?
+A|Tell us about your most memorable family trip.
+K|What's the silliest thing you've ever done for fun?
+A|What's a time when everything went wrong but you still had fun?
+K|Tell us about a time you got a really good grade or award.
+A|What's the funniest thing that's happened to you at the grocery store?
+K|What's the best costume you've ever worn?
+A|Tell us about your first car.
+K|What's the funniest thing you've seen on the playground?
+A|What's a time you said the wrong name at the worst moment?
+K|Tell us about a time you helped someone.
+A|What's the funniest autocorrect mistake you've ever sent?
+K|What's your favorite memory with a grandparent?
+A|Tell us about a time you pulled off a great prank.
+K|What's the best sleepover you ever had?
+A|What's the most memorable thing that happened at a family reunion?
+K|Tell us about the first time you saw snow or the ocean.
+A|What's the luckiest thing that has ever happened to you?
+K|What's the funniest thing you've ever heard a parent say?
+A|Tell us about a time a plan went hilariously wrong.
+K|What's the best thing that happened to you this year?
+A|What's the funniest thing you've seen at a wedding reception?
+K|Tell us about a time you learned something cool.
+A|What's the best road trip snack story you have?
+K|What's the funniest thing your pet has stolen?
+A|Tell us about your favorite summer job.
+K|What's the best thing you've ever found outside?
+A|What's a time you were mistaken for someone else?
+K|Tell us about a time you laughed at the wrong moment.
+A|What's the best story from your first apartment?
+K|What's the funniest thing you've ever seen on a car ride?
+A|Tell us about a time you surprised yourself.
+K|What's the biggest snowman you ever made?
+A|What's the funniest thing that happened at a holiday dinner?
+K|Tell us about your best day at a park.
+A|What's the most fun you've ever had on a boat?
+K|What's the coolest animal you've ever seen up close?
+A|Tell us about a time you got a fantastic deal.
+K|What's the best treat you've ever gotten?
+A|What's the most memorable thing you've won at a raffle or contest?
+K|Tell us about a time you made a new friend.
+A|What's the funniest thing that ever happened on a first day at a job?
+K|What's the funniest face you've ever made in a photo?
+A|Tell us about a time you got caught singing loudly.
+K|What's the best game you ever played with friends?
+A|What's the most memorable ride you've been on at an amusement park?
+K|Tell us about your favorite holiday morning.
+A|What's a story your family loves to tell about you?
+K|What's the funniest thing you've ever seen a baby do?
+A|Tell us about a time you were the hero of the day.
+K|What's the best trick you ever taught a pet?
+A|What's the funniest thing you've overheard?
+K|Tell us about the biggest wave or hill you've ever seen.
+A|What's the best story from a camping trip?
+K|What's the funniest thing that ever happened at a birthday party?
+A|Tell us about a time you showed up somewhere way overdressed or underdressed.
+K|What's the best thing you've ever done with a cardboard box?
+A|What's the funniest thing that's happened to you in a parking lot?
+K|Tell us about a time you were really excited.
+A|What's the best thing a neighbor has ever done for you?
+K|What's the funniest joke that ever made you laugh?
+A|Tell us about your most memorable flight.
+K|What's the funniest thing that happened in the snow?
+A|What's the most fun you've ever had at a fair?
+K|Tell us about a time you did something nice and no one knew.
+A|What's a time you accidentally ended up on stage or on camera?
+K|What's the best picture you ever drew?
+A|Tell us about the best party you've ever thrown.
+K|What's the funniest thing a teacher ever did?
+A|What's the most memorable concert moment you've seen?
+K|Tell us about your favorite day of summer vacation.
+A|What's the funniest thing that happened to you on public transit?
+K|What's the best thing you ever found in your pocket?
+A|Tell us about a time you couldn't stop laughing in a quiet place.
+K|What's the coolest place you've ever slept?
+A|What's the best story from a holiday gift exchange?
+K|Tell us about a time you made something delicious.
+A|What's a time you nailed something on the first try?
+K|What's the funniest thing you've seen a bird do?
+A|Tell us about the best surprise party you've been to.
+K|What's the best day you've ever had with your family?
+A|What's the funniest misunderstanding you've had with a friend?
+K|Tell us about a time you saw something amazing in nature.
+A|What's the best thing that happened on a rainy day?
+K|What's the funniest thing that happened at the dinner table?
+A|Tell us about a time you met a new friend in a weird way.
+K|What's the best swim you've ever had?
+A|What's the funniest wardrobe malfunction you can share?
+K|Tell us about a time you were super proud of yourself.
+A|What's the best story from your hometown?
+K|What's the coolest thing you've ever seen at a zoo?
+A|Tell us about a time your phone autocorrected something hilarious.
+K|What's the funniest thing that happened at a sleepover?
+A|What's the best story from a work trip?
+K|Tell us about a time you found something you thought was lost forever.
+A|What's the funniest thing that ever happened at a family photo shoot?
+K|What's the best thing you've ever cooked with someone?
+A|Tell us about a time you got way too competitive at a game.
+K|What's the best thing about your favorite day ever?
+A|What's the funniest thing that happened to you on vacation?
+K|Tell us about a time you got a really nice surprise at school.
+A|What's a time you saw something you still can't explain?
+K|What's the funniest thing your sibling or cousin ever did?
+A|Tell us about a time you got upgraded or lucky while traveling.
+K|What's the best tree you ever climbed?
+A|What's the most fun you've had with coworkers?
+K|Tell us about a time you heard a really funny sound.
+A|What's the funniest thing you've seen at a garage sale?
+K|What's the best thing you've ever seen at a parade?
+A|Tell us about the best gift you made for someone.
+K|What's the funniest thing that ever happened at the doctor or dentist?
+A|What's the most memorable dance you've been to?
+K|Tell us about your favorite school day ever.
+A|What's the best story about your favorite pet?
+K|What's the funniest thing that happened when you tried to cook?
+A|Tell us about a time a stranger made your day.
+K|What's the best thing you ever saw at a farm?
+A|What's a time when you were sure you were right and you were totally wrong?
+K|Tell us about the best puddle you ever jumped in.
+A|What's the best story from a sports team you played on?
+K|What's the funniest thing you ever saw at a store?
+A|Tell us about a time you had to improvise and it worked.
+K|What's the best thing about your last birthday?
+A|What's the funniest thing that happened at a restaurant you worked at or visited?
+K|Tell us about a time you made everyone laugh.
+A|What's the best story from your high school days?
+K|What's the coolest bug you ever caught?
+A|Tell us about a time a pet surprised you.
+K|What's the funniest thing that happened when you were little?
+A|What's the most memorable sunset you've seen?
+K|Tell us about a time you found a really cool rock or shell.
+A|What's the funniest thing you've ever done to stay awake?
+K|What's the best day at the pool you can remember?
+A|Tell us about a time you did something on a dare.
+K|What's the funniest thing that happened during a holiday?
+A|What's the best thing that came out of a bad day?
+K|Tell us about your best Halloween night.
+A|What's a story about a time you got the giggles at work?
+K|What's the funniest thing that happened in your car?
+A|Tell us about your favorite memory from a family gathering.
+K|What's the best present you ever unwrapped?
+A|What's the funniest thing you ever saw at a gas station?
+K|Tell us about a time you made a really good friend.
+A|What's the best day trip you've ever taken?
+K|What's the funniest thing you've seen a squirrel do?
+A|Tell us about a time you saw your favorite band or team live.
+K|What's the best treasure you've ever found?
+A|What's the funniest thing that happened at your graduation?
+K|Tell us about the biggest storm you ever saw from inside.
+A|What's a time you accidentally said something hilarious?
+K|What's the best thing you've ever won at a carnival?
+A|Tell us about the best haircut or worst haircut story you have.
+K|What's the funniest thing you've ever heard a grown-up say?
+A|What's the best thing that happened on a first date?
+K|Tell us about a time you finally did something you were scared to do.
+A|What's the most memorable meal you've cooked?
+K|What's the coolest trick you ever learned?
+A|Tell us about a time you couldn't find your car.
+K|What's the funniest thing you've ever seen at the beach?
+A|What's a time you laughed at your own joke too hard?
+K|Tell us about a time you were really silly with friends.
+A|What's the best story about a family pet from your childhood?
+K|What's the best thing that happened on a holiday trip?
+A|Tell us about a time you accidentally waved at someone who wasn't waving at you.
+K|What's the funniest thing that ever happened in your backyard?
+A|What's the best story from your favorite vacation spot?
+K|Tell us about your best day sledding.
+A|What's the funniest thing you've ever seen at a concert?
+K|What's the most fun you've ever had in the rain?
+A|Tell us about a time a recipe went hilariously wrong.
+K|What's the funniest thing you ever saw a dog wear?
+A|What's a fun story from a holiday at your grandparents' house?
+K|Tell us about a time you surprised your family.
+A|What's the funniest thing that happened in a hotel?
+K|What's the best present you ever got from a friend?
+A|Tell us about a time you tried a new sport.
+K|What's the funniest thing you've ever seen at a talent show?
+A|What's the best story from a wedding you attended?
+K|Tell us about the funniest thing that happened in your classroom.
+A|What's a time your GPS took you somewhere ridiculous?
+K|What's the best thing that ever happened on a weekend?
+A|Tell us about a time you got stuck somewhere and made the best of it.
+K|What's the most fun you've ever had at a library?
+A|What's the funniest gift you've ever received?
+K|Tell us about the best vacation day you ever had.
+A|What's the funniest thing that happened when you were babysitting or being babysat?
+K|What's the coolest building you've ever been in?
+A|Tell us about a time you ran into someone you knew in an unexpected place.
+K|What's the best thing you've seen fall from the sky?
+A|What's the funniest thing that happened when you tried to be cool?
+K|Tell us about the funniest family photo you have.
+A|What's the best story about a lost item that came back?
+K|What's the best thing you've ever eaten at a picnic?
+A|Tell us about a time an animal got into your house.
+K|What's the funniest outfit you ever picked out yourself?
+A|What's the funniest thing that happened during a video call?
+K|Tell us about the best show you ever put on for your family.
+A|What's a time you got a song stuck in everyone's head?
+K|What's the coolest vehicle you've ever ridden in?
+A|Tell us about a time you were complimented by someone you admire.
+K|What's the funniest thing you've seen a cat do?
+A|What's the best story from a road trip pit stop?
+K|Tell us about the best snack you've ever had.
+A|What's a story about the most memorable holiday gift you gave?
+K|What's the funniest thing that ever happened while you were playing a game?
+A|Tell us about a time you were really proud of a friend.
+K|What's the coolest thing you've seen at a fireworks show?
+A|What's the most fun night you've had with friends?
+K|Tell us about a time you heard really good news.
+A|What's the funniest thing you've seen at a dog park?
+K|What's the best day you've ever had outside?
+A|Tell us about your most memorable job interview, in a good way.
+K|What's the funniest thing you ever saw at a farm?
+A|What's a time you discovered a hidden gem restaurant?
+K|Tell us about a time you made a really big mess for fun.
+A|What's the funniest thing that happened during a move?
+K|What's the funniest thing you ever heard someone sing?
+A|Tell us about a time a holiday tradition went off the rails.
+K|What's the best thing you remember from when you were five?
+A|What's the most memorable thing you saw on a hike?
+K|Tell us about the funniest thing that happened on a bus.
+A|What's the funniest thing that happened when you learned to drive?
+K|What's the best part of your favorite memory?
+A|Tell us about a time you made friends with someone very different from you.
+K|What's the funniest thing that happened on a holiday morning?
+A|What's a time you laughed so hard you snorted?
+K|Tell us about a time you saw a really big animal.
+A|What's the best story from a game night?
+K|What's the funniest thing you've ever seen in a parade?
+A|Tell us about the most memorable thing you've seen at a farmers market.
+K|What's the best day you ever had with a friend?
+A|What's the funniest name you've ever heard for a pet?
+K|Tell us about a time you won a race.
+A|What's a story from a time the power went out?
+K|What's the funniest thing that ever happened on a walk?
+A|Tell us about a time you finished something you were proud of.
+K|What's the best thing you've ever seen at a pet store?
+A|What's the funniest thing that happened on a holiday road trip?
+K|Tell us about your favorite time at a playground.
+A|What's the best story you have from a sporting event you attended?
+K|What's the funniest thing you've ever seen a fish do?
+A|Tell us about a time you found money somewhere unexpected.
+K|What's the best memory you have from a holiday?
+A|What's the funniest thing that ever happened while you were on the phone?
+K|Tell us about the best gift you ever made.
+A|What's the best story from a time you volunteered?
+K|What's the most fun you ever had at a birthday party?
+A|Tell us about a time you tried to fix something yourself.
+K|What's the funniest thing you've seen at a pool?
+A|What's a time you made a stranger laugh?
+K|Tell us about the best time you ever had with a pet.
+A|What's the funniest story about a kid in your family?
+K|What's the best show or play you've ever seen?
+A|Tell us about a time you got really into a hobby for a while.
+K|What's the funniest thing that happened on a vacation with your family?
+A|What's the best story from a time you went fishing?
+K|Tell us about a time you heard a funny noise at night.
+A|What's the most memorable thing a teacher ever said to you?
+K|What's the best thing you've seen at a fair?
+A|Tell us about a time you were way too excited about something small.
+K|What's the funniest thing that happened when you were learning to swim?
+A|What's the funniest thing that happened at a baby shower or party?
+K|Tell us about the best cookie you ever baked.
+A|What's the best story from your favorite bar, diner or hangout?
+K|What's the funniest thing you've ever seen a horse do?
+A|Tell us about a time you rode a ride you were scared of.
+K|What's the best fun fact you ever learned and told everyone?
+A|What's the funniest name you've ever seen on a business?
+K|Tell us about a time you made up a game.
+A|What's the funniest family argument about something silly?
+K|What's the best treasure hunt you've ever been on?
+A|Tell us about a time you found out a fun secret.
+K|What's the funniest thing you've seen at a hockey or baseball game?
+A|What's the best story from a holiday at work?
+K|Tell us about a time you sang in front of people.
+A|What's the funniest thing that happened in a fitting room?
+K|What's the best thing you saw on a trip?
+A|Tell us about the most fun you've had at a festival.
+K|What's the funniest thing you've seen at a pet show?
+A|What's the funniest thing you've ever seen on a billboard?
+K|Tell us about the best day you ever had at a lake.
+A|What's a time you said yes to something and it turned out awesome?
+K|What's the funniest thing that happened at a family dinner?
+A|Tell us about a time you were the last one to get a joke.
+K|What's the best time you ever had in the car?
+A|What's the funniest story about your first phone?
+K|Tell us about your favorite memory from last summer.
+A|What's the best story involving a vending machine?
+K|What's the funniest thing that ever happened with a balloon?
+A|Tell us about the best birthday surprise you ever pulled off.
+K|What's the best thing you remember from a trip to grandma or grandpa's?
+A|What's a time you got a perfect parking spot at the perfect moment?
+K|Tell us about a time a toy broke in a funny way.
+A|What's the funniest thing that happened during a sleepover as a kid?
+K|What's the best thing you ever saw a magician do?
+A|Tell us about a time you shared an umbrella with a stranger.
+K|What's the funniest thing that happened on picture day?
+A|What's the best story from a holiday light display you saw?
+K|Tell us about a time you made a cool discovery.
+A|What's the funniest story about your name?
+K|What's the funniest thing that ever happened with a hose or sprinkler?
+A|Tell us about a time a game night got way too intense.
+K|What's the coolest thing you've seen in a cave or tunnel?
+A|What's the most memorable thing that happened on a bike ride?
+K|Tell us about the silliest song you ever made up.
+A|What's the funniest thing you've seen someone do to get a free sample?
+K|What's the best memory from your favorite holiday?
+A|Tell us about a time an animal photobombed your picture.
+K|What's the funniest thing that happened when you lost a tooth?
+A|What's the funniest thing that happened when you tried a new hobby?
+K|Tell us about the funniest thing you ever saw a goat do.
+A|What's the best story from your first week at a new job?
+K|What's the best fort or hideout you ever had?
+A|Tell us about a time you got way too into a board game.
+K|What's the funniest thing that happened on a snowy morning?
+A|What's the best thing that happened to you on a Tuesday?
+K|Tell us about a time you made a wish that came true.
+A|What's the funniest thing that happened at a drive-thru?
+K|What's the most fun you ever had in a pile of leaves?
+A|Tell us about the most memorable thing you ever won in a contest.
+K|What's the best bedtime story someone told you?
+A|What's the best thing you've ever seen at a flea market?
+K|Tell us about the funniest thing that happened at recess.
+A|What's a time you got recognized for something you did?
+K|What's the best treat you ever got from a neighbor?
+A|Tell us about the most memorable snowstorm you lived through.
+K|What's the coolest thing you ever saw out a car window?
+A|What's the funniest thing that happened during a holiday cookie bake?
+K|Tell us about the best time you ever had at a sleepaway or day camp.
+A|What's the best story about a car you used to own?
+K|What's the funniest thing you ever saw a duck do?
+A|Tell us about a time you were the only one who showed up in costume.
+K|What's the best thing you ever learned from a grandparent?
+A|What's the funniest story from a family vacation photo?
+K|Tell us about the best sandcastle you ever built.
+A|What's a time you got a pleasant surprise in the mail?
+K|What's the funniest thing that happened when you tried to whistle?
+A|Tell us about a time you found the perfect gift by accident.
+K|What's the best show-and-tell you ever brought?
+A|What's the funniest thing that happened at a tailgate?
+K|Tell us about a time you made a really big splash.
+A|What's the best story from a summer cookout?
+K|What's the funniest noise you ever heard at night?
+A|Tell us about a time you discovered a new favorite song.
+K|What's the best thing that happened at a family party?
+A|What's the funniest thing that happened while shoveling snow?
+K|Tell us about your favorite memory of a pet you've loved.
+A|What's the best story from a road trip with friends?
+K|What's the funniest thing that happened when you got a haircut?
+A|Tell us about a time you fixed something and felt like a genius.
+K|What's the best thing you ever traded with a friend?
+A|What's the funniest thing that happened at a bowling alley?
+K|Tell us about the coolest card or toy you ever got.
+A|What's the best story you have about a family recipe?
+K|What's the funniest thing that ever happened in a grocery cart?
+A|Tell us about a time you got a great surprise at a restaurant.
+K|What's the funniest thing you ever saw a cow do?
+A|What's a story about the best weekend you've had recently?
+K|Tell us about the best paper airplane you ever made.
+A|What's the funniest thing you've seen at a county fair?
+K|What's the best rainy day you ever had?
+A|Tell us about your favorite night under the stars.
+K|What's the funniest thing that happened when you played dress-up?
+A|What's the best story from a time you went to a ballgame?
+K|Tell us about a time you heard a really good joke.

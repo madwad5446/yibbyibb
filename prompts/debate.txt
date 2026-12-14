@@ -1,0 +1,452 @@
+K|Is a hot dog a sandwich? Why or why not?
+K|Should pineapple go on pizza? Why or why not?
+K|Is it better to be a cat person or a dog person? Why?
+K|Is cereal a soup? Why or why not?
+K|Should kids get to stay up as late as they want on weekends? Why or why not?
+A|Is it better to be early or right on time? Why?
+K|Is summer better than winter? Why or why not?
+A|Should you make your bed every morning? Why or why not?
+K|Are pancakes better than waffles? Why or why not?
+A|Is a burrito a sandwich? Why or why not?
+K|Should dessert come before dinner? Why or why not?
+A|Is it okay to wear socks with sandals? Why or why not?
+K|Is it better to have a big family or a small family? Why?
+A|Should tipping be required everywhere? Why or why not?
+K|Are dinosaurs cooler than dragons? Why or why not?
+A|Is a Pop-Tart a ravioli? Why or why not?
+K|Is it better to read the book or watch the movie? Why?
+A|Should toilet paper go over or under? Why?
+K|Is it better to live in the city or the country? Why?
+A|Is it better to rent or own? Why?
+K|Should homework be banned? Why or why not?
+A|Should the work week be four days? Why or why not?
+K|Is it better to be the oldest or the youngest kid? Why?
+A|Is it better to text or call? Why?
+K|Is it better to be really fast or really strong? Why?
+A|Is it better to be a morning person or a night owl? Why?
+K|Is the crust the best part of the pizza? Why or why not?
+A|Is it okay to recline your seat on a plane? Why or why not?
+K|Are cartoons better than movies? Why or why not?
+A|Is it better to watch sports live or on TV? Why?
+K|Is a tomato a fruit or a vegetable? Why?
+A|Is a cucumber a fruit or a vegetable? Why?
+K|Should everyone learn to cook? Why or why not?
+A|Should everyone learn a second language? Why or why not?
+K|Is it better to have a pet fish or a pet hamster? Why?
+A|Is it better to have a dog or no pet at all? Why?
+K|Is snow fun or annoying? Why?
+A|Is winter in Wisconsin a blessing or a curse? Why?
+K|Is it better to be the leader or the helper? Why?
+A|Is it better to be the boss or the employee? Why?
+K|Should every school have a pool? Why or why not?
+A|Should every office have a nap room? Why or why not?
+K|Is chocolate milk better than regular milk? Why or why not?
+A|Is coffee better than tea? Why or why not?
+K|Is ketchup good on everything? Why or why not?
+A|Is ranch good on everything? Why or why not?
+K|Is it better to draw or to paint? Why?
+A|Is it better to cook or to bake? Why?
+K|Is it better to play outside or inside? Why?
+A|Is it better to vacation at the beach or in the mountains? Why?
+K|Is it better to have a treehouse or a fort? Why?
+A|Is it better to have a basement or an attic? Why?
+K|Should kids be allowed to pick their own bedtime? Why or why not?
+A|Should adults have a bedtime? Why or why not?
+K|Is it better to have long hair or short hair? Why?
+A|Is a beard better than no beard? Why or why not?
+K|Is it better to win or to have fun? Why?
+A|Is it better to be lucky or skilled? Why?
+K|Is a whale a fish? Why or why not?
+A|Is a mermaid a fish or a person? Why?
+K|Should robots do our chores? Why or why not?
+A|Should robots drive our cars? Why or why not?
+K|Is ice cream better in a cone or a cup? Why?
+A|Is pizza better hot or cold? Why?
+K|Are bunk beds the best beds? Why or why not?
+A|Is a king bed always better than a queen? Why or why not?
+K|Is hide-and-seek better than tag? Why or why not?
+A|Is Monopoly the best board game or the worst? Why?
+K|Should every day be pajama day? Why or why not?
+A|Should every Friday be casual Friday? Why or why not?
+K|Is it better to go to the zoo or the aquarium? Why?
+A|Is it better to go to a museum or a concert? Why?
+K|Should cats wear clothes? Why or why not?
+A|Should dogs wear clothes? Why or why not?
+K|Is rain better than snow? Why or why not?
+A|Is fall the best season? Why or why not?
+K|Is it better to fly or to be invisible? Why?
+A|Is it better to read minds or see the future? Why?
+K|Should playgrounds have zip lines? Why or why not?
+A|Should parks allow dogs off leash? Why or why not?
+K|Is popcorn the best movie snack? Why or why not?
+A|Is candy better than popcorn at the movies? Why or why not?
+K|Is it better to have a sister or a brother? Why?
+A|Is it better to be an only child? Why or why not?
+K|Is a hot dog a taco? Why or why not?
+A|Is a taco a sandwich? Why or why not?
+K|Should breakfast be the biggest meal of the day? Why or why not?
+A|Is brunch better than breakfast? Why or why not?
+K|Is soup a drink? Why or why not?
+A|Is chili a soup? Why or why not?
+K|Are trains better than planes? Why or why not?
+A|Is driving better than flying? Why or why not?
+K|Should there be a holiday for pets? Why or why not?
+A|Should birthdays be national holidays? Why or why not?
+K|Are boots better than sneakers? Why or why not?
+A|Are slippers better than socks? Why or why not?
+K|Is it better to have a big yard or a big house? Why?
+A|Is it better to have a big kitchen or a big living room? Why?
+K|Is it better to have a long summer or a long winter break? Why?
+A|Is it better to have more vacation days or more money? Why?
+K|Are muffins just cupcakes without frosting? Why or why not?
+A|Is a cupcake just a small cake? Why or why not?
+K|Should kids get paid for chores? Why or why not?
+A|Should kids get an allowance? Why or why not?
+K|Is a sandwich better cut in triangles or rectangles? Why?
+A|Is a burger a sandwich? Why or why not?
+K|Are goldfish crackers better than chips? Why or why not?
+A|Are potato chips better than tortilla chips? Why or why not?
+K|Is it better to sleep with the door open or closed? Why?
+A|Is it better to sleep with a fan on or off? Why?
+K|Is it better to have a dog that's big or small? Why?
+A|Is it better to have one dog or two? Why?
+K|Should we have school all year with more breaks? Why or why not?
+A|Should school start later in the morning? Why or why not?
+K|Is spaghetti better with or without meatballs? Why?
+A|Is pasta better with red sauce or white sauce? Why?
+K|Is it better to play video games or board games? Why?
+A|Is it better to play cards or dice games? Why?
+K|Should pizza be eaten with a fork? Why or why not?
+A|Should you fold your pizza? Why or why not?
+K|Are bananas better green or yellow? Why?
+A|Are avocados worth the hype? Why or why not?
+K|Are clowns funny or creepy? Why?
+A|Are mimes funny or annoying? Why?
+K|Is the moon cooler than the sun? Why or why not?
+A|Is a sunrise better than a sunset? Why or why not?
+K|Should every car have a slide out of the back? Why or why not?
+A|Should every house have a hot tub? Why or why not?
+K|Is it better to have a talking pet or a flying pet? Why?
+A|Is it better to have a robot butler or a robot chef? Why?
+K|Should cookies count as a vegetable? Why or why not?
+A|Should pie count as breakfast? Why or why not?
+K|Is it better to go sledding or ice skating? Why?
+A|Is it better to go skiing or snowmobiling? Why?
+K|Is it better to swim in a lake or a pool? Why?
+A|Is it better to swim in a lake or the ocean? Why?
+K|Is it better to have a cabin or a camper? Why?
+A|Is it better to camp in a tent or an RV? Why?
+K|Is the best part of a birthday the cake or the presents? Why?
+A|Is the best part of the holidays the food or the time off? Why?
+K|Is it okay to eat dessert for breakfast? Why or why not?
+A|Is cold pizza a good breakfast? Why or why not?
+K|Is it better to wear pajamas or sweats at home? Why?
+A|Is it okay to wear sweatpants in public? Why or why not?
+K|Is it better to be a superhero or a wizard? Why?
+A|Is it better to be a famous actor or a famous athlete? Why?
+K|Is the best fruit the apple or the banana? Why?
+A|Is the best fruit the strawberry or the watermelon? Why?
+K|Is it better to be loud or quiet? Why?
+A|Is it better to be an introvert or an extrovert? Why?
+K|Should robots be allowed in school? Why or why not?
+A|Should AI be allowed to write homework? Why or why not?
+K|Is a rainbow better than a shooting star? Why or why not?
+A|Is a thunderstorm relaxing or scary? Why?
+K|Should people clap when a plane lands? Why or why not?
+A|Should you talk to the person next to you on a plane? Why or why not?
+K|Is it better to share fries or keep them? Why?
+A|Is it okay to steal fries from someone's plate? Why or why not?
+K|Is a smoothie a drink or a meal? Why?
+A|Is a milkshake a drink or a dessert? Why?
+K|Should every school have a pet? Why or why not?
+A|Should every office have a pet? Why or why not?
+K|Is it better to have a robot friend or an alien friend? Why?
+A|Is it better to live on Mars or under the ocean? Why?
+K|Is green the best color? Why or why not?
+A|Is blue the best color? Why or why not?
+K|Is it better to have a party or a sleepover for your birthday? Why?
+A|Is it better to have a big party or a quiet dinner for your birthday? Why?
+K|Is a pickle a vegetable? Why or why not?
+A|Is a pickle a snack or a side? Why?
+K|Is it better to have more friends or closer friends? Why?
+A|Is it better to have a big wedding or elope? Why?
+K|Should kids be allowed to drive go-karts? Why or why not?
+A|Should the driving age be higher or lower? Why?
+K|Is it better to have homework or chores? Why?
+A|Is it better to do dishes or laundry? Why?
+K|Is it better to have a beach day or a pool day? Why?
+A|Is it better to have a lake house or a beach house? Why?
+K|Are vegetables better raw or cooked? Why?
+A|Are carrots better raw or cooked? Why?
+K|Is it better to eat the frosting first or the cake first? Why?
+A|Is it better to eat the toppings first or the crust first? Why?
+K|Should we have recess for grown-ups? Why or why not?
+A|Should there be adult recess at work? Why or why not?
+K|Is the best sound a cat purring or a dog barking? Why?
+A|Is the best sound rain on the roof or a crackling fire? Why?
+K|Is it better to have a secret room or a secret tunnel? Why?
+A|Is it better to have a secret passage or a hidden safe? Why?
+K|Is the best season for birthdays summer or winter? Why?
+A|Is it better to have a birthday near a holiday or far from one? Why?
+K|Is a hot dog better with ketchup or mustard? Why?
+A|Is ketchup on a hot dog acceptable? Why or why not?
+K|Should every day start with a dance party? Why or why not?
+A|Should every meeting start with a joke? Why or why not?
+K|Is it better to be on a team or play alone? Why?
+A|Is it better to work on a team or alone? Why?
+K|Is it better to wake up to an alarm or naturally? Why?
+A|Is the snooze button a good invention or a bad one? Why?
+K|Is cheese pizza better than pepperoni? Why or why not?
+A|Is thin crust better than deep dish? Why or why not?
+K|Is the best part of a sandwich the bread or the filling? Why?
+A|Is the best part of a burger the bun or the patty? Why?
+K|Are fireworks better than a parade? Why or why not?
+A|Is the Fourth of July better than New Year's Eve? Why or why not?
+K|Is it better to have a talking car or a flying car? Why?
+A|Is it better to have an electric car or a gas car? Why?
+K|Should every house have a slide? Why or why not?
+A|Should every house have a fireplace? Why or why not?
+K|Is it better to be tall or short? Why?
+A|Is it better to be the tallest or shortest in your family? Why?
+K|Is it better to watch a movie at home or in a theater? Why?
+A|Is it better to stream or buy movies? Why?
+K|Should every kid have a pet? Why or why not?
+A|Should every family have a pet? Why or why not?
+K|Is it better to have a cat that cuddles or a cat that plays? Why?
+A|Is it better to have a lazy dog or an energetic dog? Why?
+K|Is it better to eat with chopsticks or a fork? Why?
+A|Is it better to eat with your hands or utensils? Why?
+K|Is the best breakfast cereal or eggs? Why?
+A|Is the best breakfast sweet or savory? Why?
+K|Is it better to go to bed early or sleep in late? Why?
+A|Is it better to get up early or stay up late? Why?
+K|Is it better to have a big birthday cake or lots of cupcakes? Why?
+A|Is sheet cake better than layer cake? Why or why not?
+K|Is a snow day better than a summer day? Why or why not?
+A|Is a long weekend better than a short vacation? Why or why not?
+K|Is it better to ride a bike or a scooter? Why?
+A|Is it better to walk or bike to work? Why?
+K|Should every library have a slide? Why or why not?
+A|Should libraries have coffee shops? Why or why not?
+K|Is it better to have a robot dog or a real dog? Why?
+A|Is it better to have a smart home or a simple home? Why?
+K|Is a donut better with sprinkles or plain? Why?
+A|Is a glazed donut better than a filled donut? Why or why not?
+K|Should cartoons be longer? Why or why not?
+A|Should movies be shorter? Why or why not?
+K|Is it better to eat breakfast for dinner or dinner for breakfast? Why?
+A|Is breakfast for dinner the best dinner? Why or why not?
+K|Should you be allowed to wear a costume to school any day? Why or why not?
+A|Should costumes be allowed at work any day? Why or why not?
+K|Is the best toy a ball or a doll? Why?
+A|Is the best toy ever a bike or a video game? Why does it stand out?
+K|Is it better to be a pirate or a ninja? Why?
+A|Is it better to be a cowboy or an astronaut? Why?
+K|Should snack time be twice a day? Why or why not?
+A|Should lunch breaks be longer? Why or why not?
+K|Should all pools have giant slides? Why or why not?
+A|Should all parks have splash pads? Why or why not?
+K|Is the best animal the lion or the tiger? Why?
+A|Is the best animal the eagle or the wolf? Why?
+K|Is the best dinosaur the T. rex or the triceratops? Why?
+A|Is a T. rex or a shark the scarier predator? Why?
+K|Is it better to have a fish tank or a bird cage? Why?
+A|Is it better to have a reptile or a mammal as a pet? Why?
+K|Is it better to have a lemonade stand or a cookie stand? Why?
+A|Is it better to have a food truck or a restaurant? Why?
+K|Is a puddle for jumping or for avoiding? Why?
+A|Is mud fun or gross? Why?
+K|Should every road trip have a candy stop? Why or why not?
+A|Should every road trip have a planned route? Why or why not?
+K|Is it better to sing or to dance? Why?
+A|Is it better to be a great singer or a great dancer? Why?
+K|Should there be a rule against stinky shoes? Why or why not?
+A|Should there be a rule against loud chewing? Why or why not?
+K|Is mac and cheese a side dish or a meal? Why?
+A|Is mac and cheese better baked or stovetop? Why?
+K|Is the best day of the week Saturday or Sunday? Why?
+A|Is Friday better than Saturday? Why or why not?
+K|Is the best number seven or ten? Why?
+A|Is the best letter of the alphabet A or Z? Why?
+K|Is it better to have dinner at home or out? Why?
+A|Is it better to cook at home or get takeout? Why?
+K|Is it better to have homework on paper or a computer? Why?
+A|Is it better to read on paper or a screen? Why?
+K|Should every home have a game room? Why or why not?
+A|Should every home have a home theater? Why or why not?
+K|Is it better to win a trophy or a medal? Why?
+A|Is it better to win an award or a prize? Why?
+K|Is a dragon a dinosaur? Why or why not?
+A|Is a bird a dinosaur? Why or why not?
+K|Is it better to have dessert every day or a big dessert once a week? Why?
+A|Is it better to have a little treat daily or a big treat weekly? Why?
+K|Is it better to play in leaves or snow? Why?
+A|Is it better to rake leaves or shovel snow? Why?
+K|Is it better to have a sleepover at your house or a friend's? Why?
+A|Is it better to host or be a guest? Why?
+K|Should you be allowed to bring a pet to school? Why or why not?
+A|Should you be allowed to bring a pet to work? Why or why not?
+K|Is it better to be a dolphin or a shark? Why?
+A|Is it better to be a lion or an eagle? Why?
+K|Is it better to go to a waterpark or a theme park? Why?
+A|Is it better to go to a fair or a festival? Why?
+K|Is the best smell cookies baking or fresh rain? Why?
+A|Is the best smell coffee brewing or bacon cooking? Why?
+K|Is it better to have a secret handshake or a secret code? Why?
+A|Is it better to have a nickname or go by your real name? Why?
+K|Is it better to have a party at the park or at home? Why?
+A|Is it better to have a party in the backyard or at a restaurant? Why?
+K|Is it better to wear a hat or a hood? Why?
+A|Is it better to wear a cap or a beanie? Why?
+K|Should cats be allowed on the table? Why or why not?
+A|Should dogs be allowed on the bed? Why or why not?
+K|Is it better to have homework on weekends or more on weekdays? Why?
+A|Is it better to answer emails on weekends or never? Why?
+K|Should there be a holiday for grandparents? Why or why not?
+A|Should there be a holiday for best friends? Why or why not?
+K|Is a peanut butter and jelly sandwich the best sandwich? Why or why not?
+A|Is a grilled cheese the best sandwich? Why or why not?
+K|Is it better to have long recess or long lunch? Why?
+A|Is it better to have a long lunch or leave early? Why?
+K|Is a snowman better than a sandcastle? Why or why not?
+A|Is a snow day better than a sick day? Why or why not?
+K|Is it better to make cookies or brownies? Why?
+A|Is it better to make bread or pie? Why?
+K|Should toys come with instructions? Why or why not?
+A|Should furniture come assembled? Why or why not?
+K|Is it better to have a picnic or a barbecue? Why?
+A|Is it better to grill with gas or charcoal? Why?
+K|Should we be allowed to eat in the living room? Why or why not?
+A|Should food be allowed in bed? Why or why not?
+K|Is it better to be a king or a knight? Why?
+A|Is it better to be a president or a rock star? Why?
+K|Is it better to be a mermaid or a unicorn? Why?
+A|Is it better to be a wizard or a vampire? Why?
+K|Is it better to have a quiet library or a fun library? Why?
+A|Is it better to work in a quiet office or a busy one? Why?
+K|Should grown-ups have to take naps? Why or why not?
+A|Should naps be mandatory? Why or why not?
+K|Is it better to watch the sunrise or the stars? Why?
+A|Is it better to watch fireworks or a meteor shower? Why?
+K|Is a waffle just a pancake with abs? Why or why not?
+A|Is a crepe just a thin pancake? Why or why not?
+K|Should kids be allowed to vote on dinner? Why or why not?
+A|Should the whole family vote on vacations? Why or why not?
+K|Is it better to win a race or finish with friends? Why?
+A|Is it better to be first or to be best? Why?
+K|Is it better to live in a castle or a spaceship? Why?
+A|Is it better to live in a lighthouse or a treehouse? Why?
+K|Is a cookie better soft or crunchy? Why?
+A|Is a cookie better warm or cold? Why?
+K|Is it better to have a long name or a short name? Why?
+A|Is it better to have a common name or a unique name? Why?
+K|Is it better to have a party with music or games? Why?
+A|Is it better to have a DJ or a live band? Why?
+K|Is it better to have a picnic in the morning or afternoon? Why?
+A|Is it better to exercise in the morning or evening? Why?
+K|Recess should be longer than lunch. For or against, and why?
+A|Every town should have a free summer concert series. For or against, and why?
+K|Dogs make better teammates than cats. For or against, and why?
+A|Board games are better than video games for family night. For or against, and why?
+K|Every school should have a garden. For or against, and why?
+A|Fish fry Fridays should be a national tradition. For or against, and why?
+K|The best superpower is flying. For or against, and why?
+A|Thanksgiving is the best holiday. For or against, and why?
+K|Broccoli is the best vegetable. For or against, and why?
+A|Brunch is the best meal of the week. For or against, and why?
+K|Bedtime stories should never stop, even for grown-ups. For or against, and why?
+A|Road trips are better than flights. For or against, and why?
+K|Every kid should learn to swim. For or against, and why?
+A|Everyone should learn to change a tire. For or against, and why?
+K|Summer vacation should be longer. For or against, and why?
+A|Summer vacation should be shorter with more breaks. For or against, and why?
+K|Penguins are the best birds. For or against, and why?
+A|Owls are the coolest birds. For or against, and why?
+K|Rainy days are the best days for indoor forts. For or against, and why?
+A|Snow days should still happen with remote school. For or against, and why?
+K|The library is the best place in town. For or against, and why?
+A|Every neighborhood should have a little free library. For or against, and why?
+K|Glitter should be banned. For or against, and why?
+A|Confetti cannons should be at every party. For or against, and why?
+K|Sticker charts work. For or against, and why?
+A|Rewards charts work for adults too. For or against, and why?
+K|Everyone should have a pen pal. For or against, and why?
+A|Handwritten letters should make a comeback. For or against, and why?
+K|A good joke is better than a good toy. For or against, and why?
+A|A good story is better than a good gift. For or against?
+K|Peanut butter is better crunchy. For or against, and why?
+A|Cheese curds must squeak to count. For or against, and why?
+K|Spiders are helpful, not scary. For or against, and why?
+A|Bats are misunderstood heroes. For or against, and why?
+K|Robots will make life more fun. For or against, and why?
+A|Smart homes make life easier. For or against, and why?
+K|Playing in the mud is the best. For or against, and why?
+A|Gardening is the best hobby. For or against, and why?
+K|Everyone should get a trophy for trying. For or against, and why?
+A|Participation trophies are a good idea. For or against, and why?
+K|The best pet is a goldfish. For or against, and why?
+A|The best pet is a guinea pig. For or against, and why?
+K|Vacations should always include a pool. For or against, and why?
+A|Hotels should always include breakfast. For or against, and why?
+K|Picnics are better than restaurants. For or against, and why?
+A|Food trucks are better than restaurants. For or against, and why?
+K|The best seat is next to the window. For or against, and why?
+A|The best seat in a car is the driver's seat. For or against, and why?
+K|Superheroes should take vacations. For or against, and why?
+A|Villains are more interesting than heroes. For or against, and why?
+K|Ice skating is easier than roller skating. For or against, and why?
+A|Golf is a real workout. For or against, and why?
+K|Dinosaurs would make great pets. For or against, and why?
+A|Bringing back dinosaurs would be a good idea. For or against, and why?
+K|Every house should have a trampoline. For or against, and why?
+A|Every backyard should have a fire pit. For or against, and why?
+K|The best ice cream topping is sprinkles. For or against, and why?
+A|The best ice cream topping is hot fudge. For or against, and why?
+K|Grandparents should make the rules on holidays. For or against, and why?
+A|The host decides the holiday menu. For or against, and why?
+K|Cartoons are better than live-action shows. For or against, and why?
+A|Animated movies are for adults too. For or against, and why?
+K|Everyone should have a secret hideout. For or against, and why?
+A|Every home needs a junk drawer. For or against, and why?
+K|The best place to read is under a blanket. For or against, and why?
+A|The best place to read is a hammock. For or against, and why?
+K|School should start with a dance party. For or against, and why?
+A|Work should start with a stretch break. For or against, and why?
+K|The best game is tag. For or against, and why?
+A|The best party game is charades. For or against, and why?
+K|Muddy shoes are a sign of a good day. For or against, and why?
+A|A messy house is a sign of a happy home. For or against, and why?
+K|Everyone should try a new food each week. For or against, and why?
+A|Everyone should cook one new recipe a month. For or against, and why?
+K|Paper airplanes are better than kites. For or against, and why?
+A|Model trains are the best hobby. For or against, and why?
+K|The moon is more interesting than Mars. For or against, and why?
+A|Space exploration is worth the cost. For or against, and why?
+K|Napping is a superpower. For or against, and why?
+A|Power naps should be allowed at work. For or against, and why?
+K|Every kid should have a library card. For or against, and why?
+A|Every adult should have a library card. For or against, and why?
+K|Bubbles are the best toy ever. For or against, and why?
+A|The yo-yo is the most underrated toy. For or against, and why?
+K|The best day of the year is your birthday. For or against, and why?
+A|The best day of the year is the first warm day of spring. For or against, and why?
+K|Lemonade stands should be in every neighborhood. For or against, and why?
+A|Kids should start a small business before high school. For or against, and why?
+K|Everyone should know how to whistle. For or against?
+A|Everyone should know how to dance one dance. For or against?
+K|The best meal is breakfast. For or against, and why?
+A|The best meal is a late-night snack. For or against, and why?
+K|Pajama day should be every Friday. For or against, and why?
+A|Sweatpants should be allowed at work. For or against, and why?
+K|Every park should have a splash pad. For or against, and why?
+A|Every city should have bike lanes on every street. For or against, and why?
+K|A hammock is the best place to nap. For or against, and why?
+A|A couch is the best place to nap. For or against, and why?
+K|The best snack is popcorn. For or against, and why?
+A|The best snack is a soft pretzel. For or against, and why?
+K|Cereal tastes better at night. For or against, and why?
+A|Breakfast tastes better at a diner. For or against, and why?
+K|Bugs are cooler than birds. For or against, and why?
+A|Squirrels are the funniest animals. For or against, and why?
+K|The best weather is a warm rain. For or against, and why?
+A|The best weather is a crisp fall morning. For or against, and why?

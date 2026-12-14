@@ -1,0 +1,397 @@
+K|If animals could talk, which would be the rudest? Why?
+A|What would your wrestling entrance song and name be? Why that name?
+K|What would a dog write in a review of your life?
+K|If vegetables had personalities, which would be the bossiest? Why?
+A|If your life had a laugh track, when would it play the most? Why?
+K|What would a cat complain about at a meeting?
+A|If you were a kitchen appliance, which one would you be? Why?
+K|What would a squirrel buy at the grocery store?
+A|What would your pet say about you on a dating profile?
+K|If shoes could talk, what would yours say? Why?
+A|What would be the worst flavor of potato chip? Why?
+K|What would a cow do on vacation?
+A|If you were a sandwich, what kind would you be? Why?
+K|What sound would a giraffe make if it could talk? Why?
+A|What's the worst name for a boat? Why?
+K|What would a penguin wear to a party?
+A|If you were a font, which font would you be? Why?
+K|What would a goldfish think about all day?
+A|What's the worst superpower to have at a dinner party? Why?
+K|What would a dinosaur order at a restaurant?
+A|What would your autobiography be called?
+K|If your bed could talk, what would it say in the morning? Why?
+A|What would be the worst thing to overhear at the next restaurant table? Why?
+K|What would a snowman do in summer?
+A|What would be a terrible name for a restaurant? Why?
+K|What would a spider name its pet?
+A|What would be the worst thing to say on a first date? Why?
+K|What would a chicken do with a million dollars?
+A|What would be the worst job at a circus? Why?
+K|What would a frog's favorite song be?
+A|What would be the worst theme for a wedding? Why?
+K|What would a bear pack for a picnic?
+A|What would be the worst holiday to combine? Why?
+K|What would a horse say if it could text?
+A|What's the worst thing to say when meeting the president? Why?
+K|If your toothbrush could talk, what would it say? Why?
+A|What's the most ridiculous thing you'd pay $5 to see? Why?
+K|What would an octopus do with eight shoes?
+A|What would be the worst Olympic sport? Why?
+K|What would a giraffe do with a scarf?
+A|What would be the worst thing to find in your sandwich? Why?
+K|What would a duck say to a goose?
+A|What would be the worst name for a perfume? Why?
+K|What would a pig do at a spa?
+A|What would be the worst fortune cookie message? Why?
+K|What would a hamster do if it ran a gym?
+A|What's the most ridiculous fear you have? Why?
+K|What would a raccoon do at a fancy dinner?
+A|What would be the worst thing to yell in a library? Why?
+K|What would a goat say at a job interview?
+A|What would be the worst ice cream flavor? Why?
+K|If clouds were made of food, which food would they be? Why?
+A|What would be the worst thing to put on a pizza? Why?
+K|What would a turtle do in a race car?
+A|What would be the worst ringtone in a quiet meeting? Why?
+K|What would a sloth do on a roller coaster?
+A|What would be the worst thing to hear your pilot say? Why?
+K|What would an elephant do in a tiny car?
+A|What would be the worst movie sequel title? Why?
+K|What would a skunk say to apologize?
+A|What would be the worst name for a band? Why?
+K|What would a llama do at a birthday party?
+A|What would be the worst slogan for a dentist? Why?
+K|What would a bat do during the day?
+A|What would be the worst thing to say at a job interview? Why?
+K|What would a shark do at a pool party?
+A|What would be the worst thing to name a pet? Why?
+K|What would happen if cats ran the world?
+A|What would happen if dogs ran the government?
+K|What would happen if fish could walk?
+A|What would happen if babies could talk?
+K|What would happen if the moon was made of cheese?
+A|What would happen if everyone had to sing instead of talk?
+K|What would happen if it rained spaghetti?
+A|What would happen if coffee was illegal for a day?
+K|What would happen if gravity took a day off?
+A|What would happen if everyone woke up with a mustache?
+K|What would happen if your pet became mayor?
+A|What would happen if you swapped voices with your pet?
+K|What would happen if all the colors disappeared?
+A|What would happen if everyone forgot how to whisper?
+K|What would happen if trees could walk?
+A|What would happen if your phone could only play polka?
+K|What would happen if dinosaurs came back for a day?
+A|What would happen if everyone had to wear a costume to work?
+K|What would happen if birds could talk?
+A|What would happen if you could only speak in questions?
+K|What would happen if ice cream never melted?
+A|What would happen if every meal was breakfast?
+K|What would happen if you sneezed glitter?
+A|What would happen if you hiccuped bubbles?
+K|What would happen if you laughed confetti?
+A|What would happen if you yawned musical notes?
+K|What would happen if your hair was made of noodles?
+A|What would happen if your eyebrows could talk?
+K|What would happen if your socks could walk?
+A|What would happen if your fridge could judge you?
+K|What would happen if your shadow ran away?
+A|What would happen if your reflection did its own thing?
+K|What's the silliest thing you can say with a straight face? Why?
+A|What's the most ridiculous thing you've ever argued about? Why?
+K|What's the silliest dance you can do? Why?
+A|What's the silliest thing you've done to avoid someone? Why?
+K|What's the silliest animal name you can make up? Why?
+A|What's the silliest made-up word you use? Why?
+K|What's the funniest noise you can make? Why?
+A|What's the most ridiculous thing you believed as a kid? Why?
+K|What's the silliest hat you'd wear? Why?
+A|What's the most ridiculous outfit you've worn? Why?
+K|What's the silliest food combination you'd try? Why?
+A|What's the most ridiculous food combo you secretly love? Why?
+K|What would you name a dog that's a detective? Why that name?
+A|What would you name a cat that's a lawyer? Why that name?
+K|What would you name a pig that's a chef? Why that name?
+A|What would you name a goat that's a CEO? Why that name?
+K|What would you name a turtle that's a racecar driver? Why that name?
+A|What would you name a horse that's a news anchor? Why that name?
+K|What would you name a bear that's a ballerina? Why that name?
+A|What would you name a hamster that's a bodybuilder? Why that name?
+K|What would you name a frog that's a prince? Why that name?
+A|What would you name a squirrel that's a stockbroker? Why that name?
+K|What would you name a parrot that's a pirate? Why that name?
+A|What would you name a llama that's a librarian? Why that name?
+K|What would a dog's favorite TV show be?
+A|What would a cat's favorite podcast be?
+K|What would a fish's favorite movie be?
+A|What would a bird's favorite band be?
+K|What would a cow's favorite game be?
+A|What would a pigeon's favorite restaurant be?
+K|What would a bug's favorite holiday be?
+A|What would a raccoon's favorite store be?
+K|What would a worm's favorite food be?
+A|What would a moose's favorite sport be?
+K|What would a snail's favorite vacation be?
+A|What would a goose's pet peeve be?
+K|What's the funniest thing a toaster could say? Why?
+A|What's the funniest thing a GPS could say? Why?
+K|What's the funniest thing a vacuum could say? Why?
+A|What's the funniest thing a smoke detector could say? Why?
+K|What's the funniest thing a lamp could say? Why?
+A|What's the funniest thing a scale could say? Why?
+K|What's the funniest thing a mailbox could say? Why?
+A|What's the funniest thing a parking meter could say? Why?
+K|What's the funniest thing a doorbell could say? Why?
+A|What's the funniest thing a vending machine could say? Why?
+K|If you were a cookie, what kind would you be? Why?
+A|If you were a cereal, what kind would you be? Why?
+K|If you were a dinosaur, which would you be? Why?
+A|If you were a dessert, which would you be? Why?
+K|If you were a vegetable, which would you be? Why?
+A|If you were a condiment, which would you be? Why?
+K|If you were a toy, which would you be? Why?
+A|If you were a board game, which would you be? Why?
+K|If you were a candy, which would you be? Why?
+A|If you were a breakfast food, which would you be? Why?
+K|If you were a cartoon, which would you be? Why?
+A|If you were a kitchen utensil, which would you be? Why?
+K|If you were a weather, which would you be? Why?
+A|If you were a season, which would you be? Why?
+K|If you were a shape, which would you be? Why?
+A|If you were a piece of furniture, which would you be? Why?
+K|If you were a musical instrument, which would you be? Why?
+A|If you were a car, which would you be? Why?
+K|If you were a bug, which would you be? Why?
+A|If you were a sound, which would you be? Why?
+K|Everyone: make your best animal noise.
+A|Everyone: do your best impression of someone famous.
+K|Everyone: make the silliest face you can.
+A|Everyone: do your best robot voice.
+K|Everyone: say a tongue twister three times fast.
+A|Everyone: tell the worst joke you know.
+K|Everyone: walk like a penguin.
+A|Everyone: give a dramatic weather report about today.
+K|Everyone: pretend to be a chicken for five seconds.
+A|Everyone: invent a new word and define it.
+K|Everyone: make up a silly song about a sandwich.
+A|Everyone: give a one-sentence movie pitch about a potato.
+K|Everyone: say your name in a pirate voice.
+A|Everyone: describe your morning like a nature documentary.
+K|Everyone: act like your favorite animal.
+A|Everyone: do your best evil villain laugh.
+K|Everyone: make up a dance move and name it.
+A|Everyone: sell the person next to you an imaginary product.
+K|Everyone: say something nice in a monster voice.
+A|Everyone: announce the next card like a sports commentator.
+K|What would a monster be scared of?
+A|What would a ghost be embarrassed about?
+K|What would a vampire eat if not blood?
+A|What would a zombie's hobby be?
+K|What would a witch's favorite snack be?
+A|What would a mummy wear to the beach?
+K|What would Bigfoot's favorite food be? Why?
+A|What would Bigfoot's job be? Why?
+K|What would the Loch Ness Monster do for fun? Why?
+A|What would a yeti do in summer?
+K|What would aliens think of pizza? Why?
+A|What would aliens think of reality TV? Why?
+K|What would aliens think of dogs? Why?
+A|What would aliens think of Wisconsin? Why?
+K|What would aliens think of ice cream? Why?
+A|What would aliens think of traffic jams? Why?
+K|What would aliens think of school? Why?
+A|What would aliens think of taxes? Why?
+K|What would a robot think of tickling?
+A|What would a robot think of hiccups?
+K|What would a cloud say to the sun?
+A|What would the moon say to the sun? Why?
+K|What would a pancake say to a waffle?
+A|What would ketchup say to mustard? Why?
+K|What would a sock say to a shoe?
+A|What would a fork say to a spoon?
+K|What would a pencil say to an eraser?
+A|What would a left shoe say to a right shoe?
+K|What would a cookie say to milk?
+A|What would a coffee mug say on Monday?
+K|What would a tree say to a woodpecker?
+A|What would a lawn say to a lawn mower?
+K|What would a bee say to a flower?
+A|What would a pillow say to a snorer?
+K|What's the weirdest animal you can imagine? Why?
+A|What's the weirdest thing you've seen in a store? Why does it stand out?
+K|What's the weirdest food you'd invent? Why?
+A|What's the weirdest thing you've Googled? Why does it stand out?
+K|What's the weirdest dream you've had? Why does it stand out?
+A|What's the weirdest thing in your fridge right now? Why?
+K|What's the weirdest sound you can make? Why?
+A|What's the weirdest talent you have? Why does it stand out?
+K|What's the weirdest thing you've seen a pet do? Why does it stand out?
+A|What's the weirdest compliment you've ever received? Why does it stand out?
+K|What would happen if your cat got a job?
+A|What would your cat's resume say?
+K|What would happen if your dog went to school?
+A|What would your dog's report card say?
+K|What would happen if your goldfish had a birthday party?
+A|What would be on your goldfish's wish list? Why?
+K|What would happen if a giraffe got a cold?
+A|What would happen if a snake got the hiccups?
+K|What would happen if an elephant sneezed?
+A|What would happen if a skunk wore perfume?
+K|What would happen if a chicken crossed the road on a skateboard?
+A|Why did the chicken really cross the road?
+K|What would a pizza wear to a wedding?
+A|What would a taco wear to a job interview?
+K|What would a banana wear to the beach?
+A|What would a potato wear on a date?
+K|What would a hot dog wear in winter?
+A|What would a donut wear to a gym?
+K|What would a cupcake wear to a dance?
+A|What would a pickle wear to a fancy gala?
+K|What would a carrot wear to school?
+A|What would a cheese curd wear to a Packers game?
+K|What's the silliest rule you'd make if you were in charge? Why?
+A|What's the silliest law you'd pass? Why?
+K|What's the silliest holiday you'd invent? Why?
+A|What's the silliest sport you'd invent? Why?
+K|What's the silliest job you'd invent? Why?
+A|What's the silliest app you'd invent? Why?
+K|What's the silliest invention you can think of? Why?
+A|What's the silliest product you'd sell on TV? Why?
+K|What's the silliest name for a town? Why?
+A|What's the silliest real town name you know? Why?
+K|What's the silliest thing to bring to show-and-tell? Why?
+A|What's the silliest thing to bring to a meeting? Why?
+K|What's the silliest way to say hello? Why?
+A|What's the silliest way to say goodbye? Why?
+K|What's the silliest way to eat spaghetti? Why?
+A|What's the silliest way to eat a burger? Why?
+K|What's the silliest way to get to school? Why?
+A|What's the silliest way to get to work? Why?
+K|What's the silliest way to wake someone up? Why?
+A|What's the silliest way to fall asleep? Why?
+K|What's the funniest thing a baby could say as its first word? Why?
+A|What's the funniest thing a parrot could repeat at a party? Why?
+K|What's the funniest name for a pizza place? Why?
+A|What's the funniest name for a hair salon? Why?
+K|What's the funniest name for a pet store? Why?
+A|What's the funniest name for a car wash? Why?
+K|What's the funniest name for a bakery? Why?
+A|What's the funniest name for a dentist office? Why?
+K|What's the funniest name for a candy? Why?
+A|What's the funniest name for a cocktail? Why?
+K|What's the funniest name for a robot? Why?
+A|What's the funniest name for a Wi-Fi network? Why?
+K|What's the funniest name for a snowman? Why?
+A|What's the funniest name for a houseplant? Why?
+K|What's the funniest name for a hamster? Why?
+A|What's the funniest name for a fantasy football team? Why?
+K|If your teddy bear had a job, what would it be? Why?
+A|If your couch could talk, what would it gossip about? Why?
+K|If your backpack could talk, what would it say about you? Why?
+A|If your car could talk, what would it complain about? Why?
+K|If your pillow could talk, what secrets would it know? Why?
+A|If your phone could talk, what would it beg you to stop doing? Why?
+K|If your fridge could talk, what would it say? Why?
+A|If your closet could talk, what would it say about your style? Why?
+K|If your shoes could talk, where would they say they want to go? Why?
+A|If your wallet could talk, what would it say? Why?
+K|If your lunchbox could talk, what would it say? Why?
+A|If your coffee maker could talk, what would it say at 6 a.m.? Why?
+K|What's the funniest way to sneeze? Why?
+A|What's the funniest laugh you've ever heard? Why does it stand out?
+K|What's the funniest way to walk? Why?
+A|What's the funniest way someone has tripped in front of you? Why?
+K|What would a party for vegetables be like?
+A|What would a party for houseplants be like?
+K|What would a party for robots be like?
+A|What would a party for office supplies be like?
+K|What would a party for bugs be like?
+A|What would a party for socks be like?
+K|What would a school for fish be like?
+A|What would a school for cats be like?
+K|What would a school for dragons be like?
+A|What would a school for pigeons be like?
+K|What would a restaurant for dogs serve?
+A|What would a restaurant for raccoons serve?
+K|What would a restaurant for dinosaurs serve?
+A|What would a restaurant for aliens serve?
+K|What would a hotel for cats have?
+A|What would a hotel for ghosts have?
+K|What would a hospital for toys have?
+A|What would a gym for sloths have?
+K|What would a store for unicorns sell?
+A|What would a store for vampires sell?
+K|What would a zoo for humans look like to animals?
+A|What would animals say about humans at the zoo? Why?
+K|What would you do if you woke up as a pancake?
+A|What would you do if you woke up as a houseplant?
+K|What would you do if you woke up as a puppy?
+A|What would you do if you woke up as your boss?
+K|What would you do if you woke up as a cloud?
+A|What would you do if you woke up as a traffic cone?
+K|What would you do if you woke up as a snowflake?
+A|What would you do if you woke up as a coffee cup?
+K|What would you do if you woke up as a butterfly?
+A|What would you do if you woke up as a garden gnome?
+K|What would you do if you woke up as a banana?
+A|What would you do if you woke up as a doorknob?
+K|What would you do if you woke up as a shoe?
+A|What would you do if you woke up as a parking meter?
+K|What would you do if you woke up as a sock?
+A|What would you do if you woke up as a lawn flamingo?
+K|What would a dog do with a smartphone?
+A|What would a cat post on social media?
+K|What would a cow say on a podcast?
+A|What would a goose say in a job interview?
+K|What would a horse do at a bowling alley?
+A|What would a moose do at a coffee shop?
+K|What would a mouse do in a giant cheese factory?
+A|What would a bear do at a self-checkout?
+K|What would a penguin do in the desert?
+A|What would a camel do in a snowstorm?
+K|What would a kangaroo keep in its pocket?
+A|What would a kangaroo keep in its pocket at work?
+K|What would a crab do at a nail salon?
+A|What would a lobster do at a fancy restaurant?
+K|What would a hedgehog do at a balloon party?
+A|What would a porcupine do at a hug convention?
+K|What would a giraffe do at a movie theater?
+A|What would a giraffe do on an airplane?
+K|What would a zebra do at a barber shop?
+A|What would a leopard do at a clothing store?
+K|What would an owl do at a sleepover?
+A|What would an owl do at a 6 a.m. meeting?
+K|What would a rooster do on a Saturday?
+A|What would a rooster do if it overslept?
+K|What would a beaver build at the beach?
+A|What would a beaver do at a lumber yard?
+K|What would a dolphin do at a water park?
+A|What would a whale do at a swimming pool?
+K|What would a bunny do at a carrot festival?
+A|What would a bunny do at a salad bar?
+K|What would a parrot say at a library?
+A|What would a parrot say at a wedding?
+K|What would a snake do at a hula hoop contest?
+A|What would a snake do at a hat store?
+K|What would a slug do at a race?
+A|What would a slug do at a lettuce farm?
+K|What would a monkey do in a banana store?
+A|What would a monkey do at a library?
+K|What would a cat do at a dog show?
+A|What would a dog do at a cat show?
+K|What would a mosquito say if it could apologize?
+A|What would a fly say about your picnic?
+K|What would a ladybug wear to a party?
+A|What would a firefly do at a concert?
+K|What would a worm do on a rainy day?
+A|What would a seagull do at a beach restaurant?
+K|What would a flamingo do at a dance?
+A|What would a flamingo do at a yoga class?
+K|What would a pig do at a mud spa?
+A|What would a pig do at a truffle festival?
+K|What would a turkey do on Thanksgiving if it could talk?
+A|What would a turkey say at a Thanksgiving parade?
+K|What would a deer do at a bakery?
+A|What would a deer do at a car dealership?
+K|What would a fox do at a henhouse party?
+A|What would a fox do at a job fair?
