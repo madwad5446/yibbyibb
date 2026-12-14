@@ -194,7 +194,7 @@
     const you = opts.noRating ? '' : `<div class="cf-you">${v ? 'Your vote: ' + ({ like: 'Like', dis: 'Dislike', skip: 'Skipped' })[v] + '. Tap a button to change it.' : ''}</div>`;
     el.style.setProperty('--qs', qSize(text, S.font));
     el.innerHTML = `<div class="cf-in">
-      <svg class="cf-crest" viewBox="36 32 168 192" style="--cut:${bgc}" aria-hidden="true"><use href="#mk"/></svg>
+      <svg class="cf-crest" viewBox="0 0 168 192" style="--cut:${bgc}" aria-hidden="true"><use href="#mk"/></svg>
       <div class="cf-cat">${esc(CATS[cat][1])}</div>${rate}
       <div class="cf-q">${esc(text)}</div>${side}${you}</div>`;
   }
