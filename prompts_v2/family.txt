@@ -1,100 +1,100 @@
-K|Who in your family is the worst texter, and what's their signature move?
-K|What family story gets retold every holiday, and how exaggerated is it by now?
-K|Which relative would keep your secret, and which would announce it by dinner?
-K|What's the most chaotic thing that's ever happened at a family gathering?
-K|What childhood family rule makes zero sense now?
-K|Who's the unofficial family tech support, and how much should they be paid?
-K|What's the most dramatic family argument ever started over something tiny?
-K|If your family had a reality show, what would it be called?
-K|What phrase of your parents' have you caught yourself saying, against your will?
-K|Growing up, were you the golden child, the troublemaker, or the one who stayed out of it?
-K|Who in your family sends the most emojis, and do they use them correctly?
-K|Which relative is your family's unofficial news reporter?
-K|What's the funniest thing a grandparent has ever said?
-K|Who in your family takes the longest to leave a party?
-K|What embarrassing photo does your family keep bringing out, and who's in charge of it?
-K|Who is the most competitive game player in your family, and who refuses to play them?
-K|What family tradition started completely by accident?
-K|What's the strangest gift a relative has ever given you?
-K|Who in your family is the worst driver, and who's brave enough to tell them?
-K|What's the funniest family vacation disaster?
-K|What family recipe should be protected by law?
-K|Who in your family asks the most nosy questions at holidays?
-K|What's the most ridiculous thing you were ever grounded for?
-K|What family nickname of yours would you like to retire immediately?
-K|Who in your family would survive a zombie apocalypse, and who goes first?
-K|What's your family group chat really like, honestly?
-K|Who in your family is always late, and how late is "late"?
-K|What's the most unusual pet your family has ever had?
-K|What's the craziest thing a sibling or cousin ever talked you into?
-K|Who in your family thinks they're a great cook, and are they?
+K|Who in your family is the worst texter, and what's their signature move? All caps? One-word replies? Voice-to-text chaos?
+K|What family story gets retold every holiday, and how much bigger is the fish by now?
+K|Which relative would keep your secret, and which one would announce it before dessert?
+K|What's the most chaotic thing that's ever happened at a family gathering, and was anyone banned?
+K|What childhood family rule makes zero sense now that you're old enough to question it?
+K|Who's the unofficial family tech support, and should they start charging by the hour?
+K|What's the most dramatic family argument ever started over something ridiculously tiny?
+K|If your family had a reality show, what would it be called, and would it be a comedy or a horror?
+K|What phrase of your parents' have you caught yourself saying, and did you scream a little inside?
+K|Growing up, were you the golden child, the troublemaker, or the one quietly eating snacks in the corner?
+K|Who in your family uses emojis like they're paid per emoji, and do they know what they mean?
+K|Which relative is the family's unofficial news anchor, breaking stories nobody asked for?
+K|What's the funniest thing a grandparent has ever said, completely on purpose or totally by accident?
+K|Who in your family says "we should get going" and then stays another two hours?
+K|What embarrassing photo of you does your family keep bringing out, and who's in charge of the archive?
+K|Who in your family is so competitive at games that nobody will play with them anymore?
+K|What family tradition started completely by accident and is now sacred law?
+K|What's the strangest gift a relative has ever given you, and did you have to pretend to love it?
+K|Who in your family is the worst driver, and who's brave enough to ride with them?
+K|What family vacation went so wrong it's now the best story you have?
+K|What family recipe is guarded more closely than a bank vault?
+K|Who in your family asks the nosiest questions at holidays, and what's your escape plan?
+K|What's the most ridiculous thing you were ever grounded for, and was it worth it?
+K|What embarrassing family nickname of yours needs to be retired with full honors?
+K|Who in your family would survive a zombie apocalypse, and who would be the first to wander off?
+K|What's your family group chat like, honestly? A peaceful garden or a reality show?
+K|Who in your family is always late, and how many hours does "late" mean for them?
+K|What's the weirdest pet your family has ever had, and who talked who into it?
+K|What's the craziest thing a sibling or cousin ever talked you into, and who got blamed?
+K|Who in your family thinks they're a great cook, and who's brave enough to tell them the truth?
 K|What's the funniest misunderstanding in your family's history?
-K|What family argument has been going on for years?
-K|Who in your family has the loudest laugh?
-K|What did you do as a kid that your parents still bring up?
-K|What's the best excuse you ever gave your parents, and did it work?
-K|Which family member would make the best game show contestant?
-K|Who's your family's storyteller, and how much of it is true?
-K|What's the weirdest family heirloom you know of?
-K|What holiday tradition does your family do that would confuse outsiders?
-K|Who in your family is the most stubborn, and who's a close second?
-K|What's the funniest thing that's ever happened at a family wedding?
-K|What's the strangest rule in your house right now?
-K|What would your family's crest or motto be?
-K|Who in your family will strike up a conversation with absolutely any stranger?
-K|What's the funniest prank someone in your family ever pulled?
-K|What dish does everyone fight over at family dinners?
-K|What would your family go viral for?
-K|What chore did you fight about most as a kid?
-K|Who in your family has the worst sense of direction?
-K|What's the most memorable family road trip moment?
-K|Who in your family gives the best advice, and who gives the worst?
-K|What family inside joke would make zero sense to anyone else?
-K|Who would win a family talent show?
-K|What's the most chaotic birthday party your family ever threw?
-K|Who in your family can never keep a straight face?
-K|What's the funniest way your family has embarrassed you in public?
-K|Who in your family always gets lost in a store?
-K|What's the most dramatic thing a relative has said at a holiday?
-K|What's your family's most-used phrase?
-K|Who in your family is the pickiest eater?
-K|What's the best piece of advice a grandparent gave you, even if it was weird?
-K|Who in your family would make the best detective?
-K|Who in your family always gets the best seat, and how do they pull it off?
-K|What story do your parents tell that you swear never happened?
-K|What's the most fun you've ever had at a family reunion?
-K|Who in your family dances like nobody's watching, even when everybody is?
-K|What was your family's worst attempt at a "fun" activity?
-K|Which family member would be the best roommate, and which would be the worst?
-K|What strange thing does your family do at dinner?
-K|Who in your family is the worst gift wrapper?
-K|What's the funniest thing a younger relative has ever said?
-K|What's the weirdest car your family ever owned?
-K|Who's your family's unofficial photographer, and are the photos any good?
-K|What's the biggest family "I told you so" moment?
-K|Who in your family could win an argument against a lawyer?
-K|What's the most embarrassing nickname a parent called you in public?
-K|Who in your family has the boldest fashion sense?
-K|What's the funniest way someone in your family has gotten hurt?
-K|What does your family do better than any other family?
-K|Who in your family snores the loudest?
-K|What's the funniest holiday photo your family ever took?
-K|Who in your family is the worst at board games, and do they know it?
-K|What family vacation spot do you never want to visit again?
-K|Who is your family's unofficial party planner?
-K|What would your family's theme song be?
+K|What family argument has been going on so long it deserves its own museum?
+K|Who in your family has a laugh so loud it's been heard in other zip codes?
+K|What did you do as a kid that your parents still bring up at every single opportunity?
+K|What's the best excuse you ever gave your parents, and did they buy it?
+K|Which family member would be the funniest game show contestant, and how would they lose?
+K|Who's your family's storyteller, and what percent of their stories are actually true?
+K|What's the weirdest family heirloom you know of, and who has to inherit it?
+K|What holiday tradition does your family do that would make an outsider back slowly out of the room?
+K|Who in your family is the most stubborn, and who's a very close, very stubborn second?
+K|What's the funniest thing that's ever happened at a family wedding, and was it on camera?
+K|What's the strangest rule in your house right now, and who made it up?
+K|What would your family's crest or motto be if it were brutally honest?
+K|Who in your family will strike up a conversation with absolutely any stranger, anywhere?
+K|What's the best prank anyone in your family has ever pulled, and has the victim gotten revenge?
+K|What dish causes an actual fight at family dinners, and who usually wins?
+K|What would your family go viral for, and would it be embarrassing?
+K|What chore caused the most wars in your house growing up?
+K|Who in your family gets lost even with a map, a phone, and a guide dog?
+K|What's the most memorable family road trip moment, and was anyone left at a gas station?
+K|Who in your family gives the best advice, and who gives advice that should come with a warning label?
+K|What family inside joke would get you strange looks from everyone else on Earth?
+K|Who would win a family talent show, and who would be booed off stage lovingly?
+K|What's the most chaotic birthday party your family ever threw? Any injuries?
+K|Who in your family can't keep a straight face, even at the worst possible moment?
+K|What's the most embarrassing way your family has humiliated you in public?
+K|Who in your family wanders off in every store like a lost puppy?
+K|What's the most dramatic thing a relative has ever said at a holiday dinner?
+K|What phrase does your family use so much it should be on a T-shirt?
+K|Who in your family is the pickiest eater, and how many foods are on their "never" list?
+K|What's the weirdest piece of advice a grandparent ever gave you, and did it work?
+K|Who in your family would make the best detective, and who would be the obvious suspect?
+K|Who in your family always snags the best seat, and what's their sneaky strategy?
+K|What story do your parents tell about you that you swear never happened?
+K|What's the funniest thing that's happened at a family reunion?
+K|Who in your family dances like nobody's watching, even when the whole party is filming?
+K|What was your family's worst attempt at a "fun" activity that turned into a disaster?
+K|Which family member would be the best roommate, and which would drive you up the wall in a day?
+K|What strange thing does your family do at dinner that other people find hilarious?
+K|Who in your family wraps gifts like they did it blindfolded in the dark?
+K|What's the funniest thing a younger relative has ever blurted out in public?
+K|What's the weirdest car your family ever owned, and did it have a name?
+K|Who's your family's photographer, and how many photos have the top of everyone's head cut off?
+K|What's your family's biggest "I told you so" moment, and who's still bragging?
+K|Who in your family could win an argument against a lawyer, a judge, and a parrot?
+K|What's the most embarrassing nickname a parent called you in public, loudly?
+K|Who in your family has the boldest fashion sense, and is "bold" the polite word?
+K|What's the funniest way someone in your family has gotten hurt, now that everyone's okay?
+K|What does your family do better than any other family, and what do they do way worse?
+K|Who in your family snores so loudly it sounds like a motorcycle?
+K|What's the funniest holiday photo your family has ever taken, and who ruined it?
+K|Who in your family is terrible at board games but refuses to accept it?
+K|What family vacation spot are you never, ever going back to, and why?
+K|Who's your family's party planner, and are they a genius or a tyrant?
+K|What song would be your family's theme song, and who would sing it worst?
 K|What's the funniest thing ever said in your family group chat?
-K|Who in your family thinks they're way funnier than they are?
-K|What would happen if everyone in your family switched roles for a day?
-K|What old family rule would you bring back?
-K|Who in your family cries at every single movie?
-K|Who in your family is most likely to start a food fight?
-K|What's the most chaotic family photo shoot you've been part of?
-K|Who in your family has the strongest opinions about the thermostat?
-K|What's your family's secret recipe ingredient that's probably just butter?
-K|Who in your family would make the best superhero sidekick?
-K|What family argument ended in laughter?
-K|What's your family's most unusual holiday food?
-K|Who in your family keeps every single thing "just in case"?
+K|Who in your family thinks they're hilarious, and does anyone actually laugh?
+K|What would happen if everyone in your family swapped roles for a day? Who would panic first?
+K|What old family rule would you bring back just to watch everyone suffer?
+K|Who in your family cries at every movie, including cartoons and commercials?
+K|Who in your family would start a food fight at a fancy restaurant?
+K|What's the most chaotic family photo shoot you've ever survived?
+K|Who in your family guards the thermostat like a dragon guarding gold?
+K|What's your family's "secret ingredient" that's definitely just butter?
+K|Who in your family would make the best superhero sidekick, and what's their useless power?
+K|What family argument ended with everyone laughing so hard they forgot what it was about?
+K|What weird food does your family serve at holidays that guests are scared to try?
+K|Who in your family keeps every twist tie, bag, and box "just in case"?
 K|What would your family's reality show drama be about this week?
-K|If your family had a mascot, what would it be?
+K|If your family had a mascot, what would it be, and would it be wearing pajamas?

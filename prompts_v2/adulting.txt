@@ -1,100 +1,100 @@
-A|What adult responsibility did nobody warn you about, and who do you blame?
-A|What do you still not know how to do, but nod along like an expert?
-A|When did you realize nobody actually knows what they're doing, including you?
-A|What "grown-up" purchase cost a fortune and brought you zero joy?
-A|What's your go-to excuse for canceling plans you never wanted to make?
-A|Which bill do you resent paying the most, and why that one specifically?
-A|What phone call will you avoid for weeks to dodge two minutes of talking?
-K|What's the most childish thing you still do on purpose, with zero shame?
-K|What did younger you think adulthood would look like, and how hard should they laugh?
+A|What adult responsibility did nobody warn you about, and who should you sue?
+A|What do you still not know how to do, but nod along like you have a PhD in it?
+A|When did you realize nobody actually knows what they're doing, including the people in charge of things?
+A|What "grown-up" purchase cost a fortune and brought you the joy of a wet paper towel?
+A|What's your go-to excuse for canceling plans you were secretly praying would get canceled?
+A|Which bill do you resent paying the most, and what would you say to it if it had a face?
+A|What phone call will you avoid for three weeks to dodge two minutes of talking?
+K|What's the most childish thing you still do on purpose, and with how much pride?
+K|What did younger you think being a grown-up would be like, and how hard should they laugh?
 A|What "life hack" do you swear by that's really just procrastination in a trench coat?
-A|What's the most exciting purchase you've ever made that was a household appliance?
-A|At what point in life did you start getting excited about a really good sponge?
-A|What do you pretend to understand about cars?
-A|What's the most adult thing you did this week, and do you deserve a trophy?
-A|What chore will you avoid by doing literally any other chore?
-A|What's the longest you've let laundry sit in the dryer, and is it a lifestyle now?
-A|How many unread emails do you have, and are you okay?
-A|What's the worst part of making a doctor's appointment, besides having to call?
-A|What grown-up skill would you pay someone to secretly teach you?
-A|What's the most money you've spent fixing something you broke while trying to save money?
-A|What "fun" adult activity is actually just errands in disguise?
-A|What's the earliest you've gone to bed on a weekend, and were you proud?
-A|What kitchen item makes you feel like a real, legitimate adult?
-A|What's your strategy for pretending you're on top of things?
-A|How many of your passwords are just one password wearing different hats? (Don't tell us the password.)
-A|What did your parents do that you swore you'd never do, and now you do it daily?
-A|What's the most expensive mistake you've made because you didn't read the instructions?
-A|What's the weirdest thing you've searched online because you were too embarrassed to ask a person?
-K|How old do you feel on the inside, and how old do your knees feel?
-A|What noise do you now make when you sit down or stand up?
-A|What do you do instead of going to the gym, and how creative is the excuse?
-A|What's the scariest piece of mail a grown adult can receive?
-A|What five-minute chore have you avoided for five weeks?
-A|What responsibility do you secretly hope someone else notices and handles?
-A|What's your most "I'm an adult now" moment in a hardware store?
-A|What's the hardest part about deciding what's for dinner every single night, forever?
-A|What's your honest relationship with your houseplants, and are they okay?
-A|What grown-up rule do you break regularly just to feel alive?
-A|What's the best thing about being an adult that nobody talks about?
-A|What's the worst thing about being an adult that everyone warns you about and you still underestimate?
-A|What boring purchase made you weirdly, deeply happy?
-A|How do you react when a mechanic says, "So... we need to talk"?
-A|Who's the first person you'd call if your sink exploded, and would they answer?
-A|What "temporary" fix has been holding your house together for years?
-A|What adult skill are you secretly great at, like folding a fitted sheet?
+A|What household appliance purchase made you happier than your last birthday?
+A|At what point in life did you start getting genuinely excited about a really good sponge?
+A|What do you pretend to understand about cars while nodding at the mechanic like a bobblehead?
+A|What's the most adult thing you did this week, and where's your trophy?
+A|What chore will you avoid by doing literally any other chore, including scrubbing grout?
+A|How long has laundry sat in your dryer, and is it officially a dresser now?
+A|How many unread emails do you have, and should someone check on you?
+A|What's the worst part of booking a doctor's appointment, besides having to talk to a human on the phone?
+A|What grown-up skill would you secretly pay someone to teach you in a dark alley?
+A|What did you break while trying to save money that ended up costing triple?
+A|What "fun" adult outing was actually just errands wearing a party hat?
+A|What's the earliest you've gone to bed on a Friday, and did you brag about it?
+A|What kitchen item makes you feel like a real adult, even if you don't know how to use it?
+A|What's your strategy for looking like you have your life together? Asking for everyone.
+A|How many of your passwords are the same password wearing different hats? (Do not tell us the password.)
+A|What did your parents do that you swore you'd never do, and now you do it before breakfast?
+A|What's the most expensive mistake you made because you refused to read the instructions?
+A|What did you search online because you were too embarrassed to ask an actual human?
+K|How old do you feel on the inside, and how old do your knees think you are?
+A|What noise do you now make when sitting down that your younger self would mock?
+A|What do you do instead of going to the gym, and how Oscar-worthy is the excuse?
+A|What's the scariest envelope that can arrive in an adult's mailbox?
+A|What five-minute task have you been avoiding for five weeks, and is it watching you right now?
+A|What responsibility do you hope someone else will notice and quietly handle for you?
+A|What's your most "I'm officially an adult" moment in a hardware store aisle?
+A|What's the hardest part of deciding what's for dinner every single night until you die?
+A|How are your houseplants doing, honestly, and should someone call plant protective services?
+A|What grown-up rule do you break regularly just to feel something?
+A|What's the best part of being an adult that nobody puts on a greeting card?
+A|What's the part of adulthood everyone warns you about that still somehow sneaks up and kicks you?
+A|What boring purchase made you weirdly, embarrassingly happy?
+A|What happens to your soul when a mechanic says, "So, uh... we need to talk"?
+A|Who's the first person you'd call if your sink exploded, and would they even pick up?
+A|What "temporary" fix has been holding your house together for years with tape and hope?
+A|What adult skill are you secretly great at, like folding a fitted sheet without crying?
 A|How many tabs do you have open right now, in your browser and in your brain?
-A|What's your most overdue to-do item, and what's its excuse?
+A|What's your most overdue to-do item, and what excuse is it using this week?
 A|What's the most exhausting part of a "relaxing" vacation?
-A|What's the most awkward part of small talk, and are you any good at it?
-A|What grown-up conversation have you rehearsed in the shower?
-A|What did you think having money would feel like, versus how it actually feels?
-A|How do you reward yourself for doing the bare minimum?
-A|What did you buy because someone on the internet told you to?
-A|What's the most unnecessary meeting in your personal life? The family calendar counts.
-K|What were you allowed to do as a kid that would never fly today?
-A|What's your excuse for not exercising this week, and how award-winning is it?
-A|What's your least favorite thing about grocery shopping?
-A|What's the most childish reason you've ever been late to something?
-A|What's the most passive-aggressive thing you've said to a customer service rep?
-A|What did you have to learn from an online video because nobody ever taught you?
-A|What would your life look like if naps were mandatory?
-A|What's the biggest lie you tell yourself at the start of a new week?
+A|What's the most awkward small talk you've ever had to survive, and did you survive?
+A|What grown-up argument have you already won in the shower three times this week?
+A|What did you think having money would feel like, versus the reality of buying a new water heater?
+A|How do you reward yourself for doing the bare minimum, and is the reward bigger than the effort?
+A|What did you buy only because someone on the internet yelled at you to buy it?
+A|What's the most unnecessary meeting in your personal life? Yes, the family calendar counts.
+K|What were you allowed to do as a kid that would get your parents arrested today?
+A|What was your excuse for skipping exercise this week, and how award-winning was it?
+A|What's the most soul-crushing part of grocery shopping, besides the receipt?
+A|What's the most childish reason you've ever been late to something important?
+A|What's the most passive-aggressive thing you've ever said to a customer service rep?
+A|What did you have to learn from a random internet video because no adult ever taught you?
+A|How different would your life be if naps were legally required?
+A|What's the biggest lie you tell yourself every Sunday night about the week ahead?
 A|What's your "I'll start Monday" project, and how many Mondays has it been?
-A|What New Year's resolution did you break impressively fast?
-A|What adulting win were you way too proud of?
-A|What's the most "adult" snack you've ever eaten, like plain almonds or sadness?
-A|What chore would you hand to a robot first?
-A|What makes you feel old instantly?
-A|What's your strategy when a Monday is already going badly by 8 a.m.?
-A|What's the weirdest thing in your junk drawer, and why is it still there?
-A|What form do you hate filling out, and why does it need to know that?
-A|How many reusable grocery bags do you own, versus how many you remember to bring?
-A|What's the dumbest thing you've done while extremely tired?
-A|What's your secret for looking put-together when you're absolutely not?
-A|What's the most boring thing you've ever been genuinely excited to do?
-A|What grown-up job would you be terrible at, and how are you so sure?
-A|What chore starts the most arguments in your house?
-A|What's your biggest "I should have asked for help" story?
-A|What skill did you learn too late, and now judge everyone who doesn't have it?
-A|Who really runs your calendar, and do they know how much power they have?
-A|What adult milestone happened way earlier or way later than you expected?
-A|What do you buy in bulk that tells everyone exactly who you are?
-A|What do you do when the check engine light comes on? Be honest.
-A|How would you describe your emotional relationship with your alarm clock?
-A|What's the most adult purchase you couldn't wait to show someone?
-A|What decision did you overthink for weeks that ended up not mattering at all?
-A|What household job will you and your partner or roommate never agree on?
-A|What's the most money you've wasted on a subscription you forgot existed?
-A|What would you tell your 18-year-old self, and would they listen? (Spoiler: no.)
-A|What hour of your life will you never get back, thanks to a waiting room or a phone line?
-A|What's your most impressive procrastination achievement?
-A|What's your go-to dinner when you're too tired to be a person?
-A|What's the most grown-up gift you've received that you genuinely loved?
-A|What "simple" home project went completely off the rails?
-A|What do you wish came with an instruction manual?
-A|What's your version of "self-care" that's really just lying very still?
-A|What childhood fear did adult life make way scarier?
-A|How did you know you'd officially become your parents?
-A|What adult luxury do you refuse to give up, no matter how silly it is?
-A|If adulting had a customer service line, what complaint would you file?
+A|What New Year's resolution did you break so fast it set a record?
+A|What tiny adulting win were you way, way too proud of?
+A|What's the most "adult" snack you've ever eaten, like plain almonds or rice cakes or sadness?
+A|What chore would you hand to a robot first, even if the robot might turn evil?
+A|What makes you feel 100 years old instantly?
+A|What's your survival plan when a Monday is already ruined by 8 a.m.?
+A|What's the weirdest thing in your junk drawer, and why does it have tenure?
+A|What form makes you angry to fill out, and why does it need to know your middle name?
+A|How many reusable grocery bags do you own versus how many you actually remember to bring?
+A|What's the dumbest thing you've ever done while so tired you were basically a zombie?
+A|What's your secret for looking put-together when you're held together by coffee and dry shampoo?
+A|What's the most boring thing you've ever been genuinely, embarrassingly excited to do?
+A|What grown-up job would you be hilariously terrible at, and how sure are you?
+A|What chore starts the most arguments in your house, and who's losing?
+A|What's your biggest "I should have just asked for help" disaster story?
+A|What skill did you learn way too late, and now you judge everyone who doesn't have it?
+A|Who really runs your calendar, and do they realize how much power they hold?
+A|What adult milestone happened way too early, or embarrassingly late?
+A|What do you buy in bulk that tells everyone exactly what kind of person you are?
+A|What do you actually do when the check engine light comes on? Be honest, we know.
+A|How would you describe your relationship with your alarm clock? Is it toxic?
+A|What adult purchase were you so excited about you made people come look at it?
+A|What decision did you overthink for weeks that ended up not mattering even a little?
+A|What household job will you and your partner or roommate never, ever agree on?
+A|How much money have you wasted on a subscription you forgot existed, and are you okay?
+A|What would you tell your 18-year-old self, knowing full well they wouldn't listen?
+A|What hour of your life did a phone hold line steal, and do you want it back?
+A|What's your most impressive procrastination achievement? Medals are available.
+A|What's your go-to dinner when you're too tired to be a functioning person?
+A|What grown-up gift did you get that you loved more than any toy as a kid?
+A|What "simple" home project turned into a three-day saga with injuries?
+A|What part of life desperately needs an instruction manual?
+A|What's your version of "self-care" that's really just lying on the floor very still?
+A|What childhood fear did adulthood make way scarier, like the phone ringing?
+A|When did you realize you'd officially turned into one of your parents?
+A|What silly adult luxury will you never give up, no matter what the budget says?
+A|If adulting had a customer service line, what complaint would you file, and would you be on hold?
