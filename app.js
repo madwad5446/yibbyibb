@@ -36,7 +36,7 @@
     'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, c => { const r = Math.random() * 16 | 0; return (c === 'x' ? r : (r & 3 | 8)).toString(16); }));
 
   const S = Object.assign({
-    design: 'northwoods', photo: null, font: 0, text: null, bg: null, sound: true,
+    design: 'deco', photo: null, font: 0, text: null, bg: null, sound: true,
     family: false, topics: null, order: 'random', votes: {}, synced: {}, tipShown: false, deviceId: null
   }, store.get(KEY, {}));
   if (!S.deviceId) S.deviceId = uuid();
@@ -56,7 +56,7 @@
 
   function applyTheme() {
     const T = window.YAK_THEME_COLORS || {};
-    const t = T[S.design] ? S.design : 'burgundy';
+    const t = T[S.design] ? S.design : 'deco';
     document.documentElement.setAttribute('data-theme', t);
     const m = document.querySelector('meta[name=theme-color]');
     if (m && T[t]) m.setAttribute('content', T[t]);
