@@ -3,8 +3,20 @@
   --gold:#D4AF6A;--ivory:#F6EFDD;--sand:#E6CFA0;--ink:#4A0F18;
   --safe-t:env(safe-area-inset-top,0px);--safe-b:env(safe-area-inset-bottom,0px);
 }
+
+/* App themes: each card design brings its own colors. A photo back uses burgundy. */
+[data-theme="northwoods"]{--burg:#1F4A3A;--burg-d:#163A2D;--burg-dd:#0C1F17;--line:#4A7562;--gold:#D4AF6A;--sand:#DCD3AE;--ink:#14302A}
+[data-theme="diner"]{--burg:#7A1F2B;--burg-d:#5E1520;--burg-dd:#2E0A10;--line:#A05058;--gold:#E2C27A;--sand:#F2DCC4;--ink:#4A0F18}
+[data-theme="groovy"]{--burg:#5A2E14;--burg-d:#46230E;--burg-dd:#241208;--line:#8E5733;--gold:#E8A045;--sand:#F0D6B0;--ink:#3A1C0B}
+[data-theme="classic"]{--burg:#1E2A4A;--burg-d:#172139;--burg-dd:#0B1020;--line:#46557C;--gold:#D4AF6A;--sand:#D8D3C2;--ink:#141C33}
+[data-theme="sunburst"]{--burg:#5C1622;--burg-d:#47101A;--burg-dd:#22070C;--line:#8E4048;--gold:#E6BE5A;--sand:#F2D9A8;--ink:#3E0E16}
+[data-theme="flower"]{--burg:#2E4A1E;--burg-d:#233A16;--burg-dd:#111C0A;--line:#5A7A44;--gold:#D4AF6A;--sand:#DDE3C2;--ink:#1C2E12}
+[data-theme="mod"]{--burg:#141414;--burg-d:#232323;--burg-dd:#000000;--line:#5A5A5A;--gold:#D4AF6A;--sand:#E5DDC8;--ink:#141414}
+[data-theme="deco"]{--burg:#17140F;--burg-d:#26201A;--burg-dd:#060504;--line:#6B5833;--gold:#D9B56A;--sand:#E6D5A8;--ink:#17140F}
+[data-theme="atomic"]{--burg:#1D4D4F;--burg-d:#163B3D;--burg-dd:#0A2122;--line:#457A7C;--gold:#D4AF6A;--sand:#D2E2DA;--ink:#12302F}
+[data-theme="vinyl"]{--burg:#3D1A3A;--burg-d:#2E132C;--burg-dd:#150914;--line:#714469;--gold:#D4AF6A;--sand:#E8D4E1;--ink:#2A1028}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{margin:0;height:100%;background:var(--burg);color:var(--ivory);font-family:Lora,Georgia,serif;overscroll-behavior:none}
+html,body{margin:0;height:100%;background:var(--burg);transition:background-color .4s ease;color:var(--ivory);font-family:Lora,Georgia,serif;overscroll-behavior:none}
 button,select,input{font-family:inherit}
 button{cursor:pointer}
 svg{display:block}
@@ -117,7 +129,7 @@ input[type=color]{width:48px;height:34px;border:none;border-radius:8px;backgroun
 .chip-s{font-size:12px;border:1px solid var(--gold);border-radius:14px;padding:4px 11px;color:var(--gold)}
 .counter{text-align:center;font-size:14px;color:var(--sand);font-style:italic;margin-top:auto;padding-top:6px;min-height:26px}
 .stage{position:relative;width:min(84vw,380px,calc((100dvh - 330px) * 120 / 170));aspect-ratio:120/170;margin:10px auto 0;perspective:1000px}
-.deck-shadow{position:absolute;inset:0;border-radius:12px;background:#2A0E14;border:1px solid var(--gold);opacity:.7}
+.deck-shadow{position:absolute;inset:0;border-radius:12px;background:var(--burg-dd);border:1px solid var(--gold);opacity:.7}
 .deck-shadow.s2{transform:translate(7px,7px)}
 .deck-shadow.s1{transform:translate(3.5px,3.5px)}
 .card{position:absolute;inset:0;transition:transform .4s ease,opacity .4s ease}

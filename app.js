@@ -54,6 +54,14 @@
   const frontDesign = () => S.design === 'photo' ? DESIGNS[0] : design();
   const voteVal = v => v === 'like' ? 1 : v === 'dis' ? -1 : 0;
 
+  function applyTheme() {
+    const T = window.YAK_THEME_COLORS || {};
+    const t = T[S.design] ? S.design : 'burgundy';
+    document.documentElement.setAttribute('data-theme', t);
+    const m = document.querySelector('meta[name=theme-color]');
+    if (m && T[t]) m.setAttribute('content', T[t]);
+  }
+
   function show(id) {
     document.querySelectorAll('.screen').forEach(s => s.classList.toggle('active', s.id === id));
   }
@@ -293,7 +301,7 @@
     if (id === 'photo') {
       if (!S.photo || S.design === 'photo') { $('photo-input').click(); return; }
     }
-    S.design = id; save(); renderDesigns(); renderPreview();
+    S.design = id; save(); applyTheme(); renderDesigns(); renderPreview();
   });
   $('photo-input').addEventListener('change', e => {
     const f = e.target.files && e.target.files[0];
@@ -311,7 +319,7 @@
       const prev = { photo: S.photo, design: S.design };
       S.photo = data; S.design = 'photo';
       if (!save()) { Object.assign(S, prev); save(); $('photo-err').textContent = "That photo is too large to save. Try a smaller one."; return; }
-      renderDesigns(); renderPreview();
+      applyTheme(); renderDesigns(); renderPreview();
     };
     img.onerror = () => { URL.revokeObjectURL(url); $('photo-err').textContent = "That photo couldn't be opened. Try another one."; };
     img.src = url;
@@ -462,6 +470,7 @@
     }
   }
 
+  applyTheme();
   renderHome();
   runSplash();
   loadPrompts();
