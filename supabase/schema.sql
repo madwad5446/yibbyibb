@@ -39,7 +39,7 @@ begin
   end if;
 
   for item in select * from jsonb_array_elements(p_votes) loop
-    if (item->>'p')::int < 1 or (item->>'p')::int > 100000 then
+    if (item->>'p')::int < 1 or (item->>'p')::int > 10000000 then
       continue;
     end if;
     if (item->>'v')::int = 0 then
