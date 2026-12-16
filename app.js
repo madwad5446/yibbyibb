@@ -341,7 +341,26 @@
   const dirs = {};
   const card = $('card'), inner = card.querySelector('.inner');
 
-  function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; }
+  // Strong random numbers (crypto) for the shuffle.
+  function rnd(n) {
+    if (window.crypto && crypto.getRandomValues) {
+      const lim = Math.floor(4294967296 / n) * n, b = new Uint32Array(1);
+      do { crypto.getRandomValues(b); } while (b[0] >= lim);
+      return b[0] % n;
+    }
+    return Math.random() * n | 0;
+  }
+  function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = rnd(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+  // Remember which cards this phone has already shown, so new cards come first
+  // and nothing repeats until the whole pool has been seen.
+  function markSeen(id) {
+    if (!S.seenIds) S.seenIds = [];
+    if (S.seenIds[S.seenIds.length - 1] === id) return;
+    const i = S.seenIds.indexOf(id); if (i >= 0) S.seenIds.splice(i, 1);
+    S.seenIds.push(id);
+    if (S.seenIds.length > 5000) S.seenIds.splice(0, S.seenIds.length - 5000);
+    save();
+  }
   function buildDeck() {
     const ts = topicSet();
     let pool = P.filter(p => ts.has(p[1]) && (!S.family || p[2] === 1));
@@ -356,7 +375,17 @@
       const sc = new Map(pool.map(p => [p[0], score(p)]));
       pool.sort((a, b) => sc.get(b[0]) - sc.get(a[0]));
     }
-    return pool;
+    // Unseen cards first; already-seen cards go to the back, oldest-seen first.
+    const seen = new Map((S.seenIds || []).map((id, i) => [id, i]));
+    const fresh = pool.filter(p => !seen.has(p[0]));
+    if (!fresh.length) { // every card in this pool has been seen: start a new cycle
+      const ids = new Set(pool.map(p => p[0]));
+      S.seenIds = (S.seenIds || []).filter(id => !ids.has(id)); save();
+      return pool;
+    }
+    const old = pool.filter(p => seen.has(p[0]));
+    if (S.order === 'random') old.sort((a, b) => seen.get(a[0]) - seen.get(b[0]));
+    return fresh.concat(old);
   }
   function syncSoundIcon() {
     const b = $('play-sound');
@@ -365,6 +394,7 @@
   }
   function renderCard() {
     const p = deck[pos];
+    markSeen(p[0]);
     renderFront($('card-front'), p);
     document.querySelectorAll('#vote button').forEach(b => b.classList.toggle('sel', S.votes[p[0]] === b.dataset.v));
     $('counter').textContent = `Card ${(pos + 1).toLocaleString()} of ${deck.length.toLocaleString()}`;
